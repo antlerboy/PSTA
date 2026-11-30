@@ -142,7 +142,7 @@ groups = OrderedDict()
 for chapter in course['chapters']:
     groups.setdefault(chapter['section'], []).append(chapter)
 toc = ''.join('<section><h2>' + e(section) + '</h2><ul>' + ''.join('<li><a href="/' + chapter['route'] + '/">' + e(chapter['title']) + '</a></li>' for chapter in chapters) + '</ul></section>' for section, chapters in groups.items())
-page(base, 'Commissioning Compass learning guide', 'Read the Commissioning Compass instructions, definitions, questions, factors, worked examples, and eight approaches.', '<p>Read the Public Service Transformation Academy’s Commissioning Compass course without an account. The chapters include the original diagrams, worksheets, and supporting documents. Use the assessment workspace to record your own answers, evidence, and actions.</p>' + source_notice + toc + '<p><a href="/' + base + '/sources/">Sources and acknowledgements</a> · <a href="https://public-service-transformation-academy.teachable.com/l/pdp/commissioning-compass">The original Teachable course</a></p>')
+page(base, 'Commissioning Compass learning guide', 'Read the Commissioning Compass instructions, definitions, questions, factors, worked examples, and eight approaches.', '<p>Read the Public Service Transformation Academy’s Commissioning Compass course without an account. The chapters include the original diagrams, worksheets, and supporting documents. Use the assessment workspace to record your own answers, evidence, and actions.</p>' + source_notice + toc + '<p><a href="/' + base + '/sources/">Sources and acknowledgements</a></p>')
 
 for index, chapter in enumerate(course['chapters']):
     if chapter.get('courseLesson'):
@@ -219,6 +219,19 @@ page(base + '/sources', 'Sources and acknowledgements', 'Source documents and ve
 for relative in ['tools/commissioning-compass/index.html', 'tools/compass/index.html']:
     path = root / relative
     text = path.read_text(encoding='utf-8')
+    if relative == 'tools/commissioning-compass/index.html':
+        text = text.replace(
+            'The Teachable course has further teaching, approaches, cases, and resources beyond the scoring sheet.',
+            'The free Commissioning Compass learning guide contains the teaching, approaches, cases, and resources beyond the scoring sheet.',
+            1,
+        )
+        text = re.sub(
+            r' · <a href="https://public-service-transformation-academy\.teachable\.com/[^"]+">Original course</a>',
+            '',
+            text,
+            count=1,
+        )
+        assert not re.search(r'<a\b[^>]*href="https://public-service-transformation-academy\.teachable\.com/', text), 'Compass landing page still links to the legacy school.'
     marker = 'PSTA_COMPASS_READING_20261105'
     addition = '<!-- ' + marker + ' --><section class="section"><div class="shell"><h2>Read the Commissioning Compass course</h2><p>Read the instructions, eight aspects, worked examples, and eight approaches. The original diagrams and worksheets are included. The approach pages also contain the full June 2023 pre-reading.</p><p><a class="button button-gold" href="/' + base + '/">Read the Commissioning Compass material</a> <a href="/' + base + '/sources/">Sources and acknowledgements</a></p></div></section><!-- /' + marker + ' -->'
     text = re.sub(r'<!-- ' + marker + r' -->.*?<!-- /' + marker + r' -->', '', text, flags=re.S)
