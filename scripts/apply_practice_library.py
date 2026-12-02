@@ -122,7 +122,7 @@ def render(root):
             body = '<article class="practice-resource"><p><a href="' + BASE + 'questions/">All practical questions</a></p><h1>' + e(q['question']) + '</h1><p class="practice-meta">' + e(q['jurisdiction']) + ' · editorial source review ' + e(q['reviewed']) + '</p>' + ''.join('<p>' + e(p) + '</p>' for p in q['answer']) + '<h2>Sources and help</h2>' + sources
             if catalogue:
                 body += '<h2>Read with context and limits</h2><ul>' + ''.join('<li><a href="' + resource_link(r) + '">' + e(r['title']) + '</a></li>' for r in catalogue) + '</ul>'
-            body += '<h2>Related situations</h2><ul>' + ''.join('<li><a href="' + BASE + 'questions/' + i + '/">' + e(by_question[i]['question']) + '</a></li>' for i in neighbours) + '</ul><p><a href="' + BASE + 'contribute/">Correct this answer or suggest public practice evidence</a></p></article>'
+            body += '<h2>Related situations</h2><ul>' + ''.join('<li><a href="' + BASE + 'questions/' + i + '/">' + e(by_question[i]['question']) + '</a></li>' for i in neighbours) + '</ul>' + practical_help(q['id']) + '<p><a href="' + BASE + 'contribute/">Correct this answer or suggest public practice evidence</a></p></article>'
             page(BASE + 'questions/' + q['id'] + '/', q['title'], body, description=q['answer'][0])
     page(BASE + 'coverage/', 'About this edition', '<h1>About this edition</h1><p>This is an initial catalogue of ' + str(len(records)) + ' inspected public resources, with eight reading routes. It isn’t the full historic archive.</p>' + (CONTENT / 'coverage-public.html').read_text(encoding='utf-8'))
     # Add a discoverable route without replacing the existing community content.
@@ -143,6 +143,26 @@ def render(root):
 
 def card(r):
     return '<article class="practice-card"><p class="practice-kicker">' + e(r['type']) + '</p><h3><a href="' + resource_link(r) + '">' + e(r['title']) + '</a></h3><p>' + e(r['summary']) + '</p><p class="practice-meta">' + e(r['organisation']) + '</p></article>'
+
+def practical_help(question_id):
+    # Selected follow-on support, after the answer and sources. Urgent care,
+    # legal, and safety questions retain their operational escalation routes.
+    clinics = {
+        'commissioning-assessment-disagreement', 'systems-different-service-purposes',
+        'systems-challenge-the-boundary', 'systems-shared-decision-no-authority',
+        'unowned-partnership-decision', 'commissioning-partnership-no-decisions',
+        'systems-peer-support-when-practice-is-lonely', 'codesign-decision-rights',
+        'systems-co-design-after-decisions',
+    }
+    team_learning = {
+        'systems-leadership-training-system-change',
+        'consultant-method-without-capability', 'systems-commissioning-an-inquiry',
+    }
+    if question_id in clinics:
+        return '<aside class="practice-contribute" aria-labelledby="practice-help-heading"><h2 id="practice-help-heading">Work on this with colleagues</h2><p><a href="/community/case-clinics/">Read the case-clinic format and request process</a>. A case-holder brings a question they can act on, and colleagues examine the evidence and differing accounts. The page also has host and participant guides for your group.</p><p>A facilitated session needs an agreed scope, date, format, and fee. Its request route prepares an email for you to review and send. Leave identifying case details out of the enquiry.</p></aside>'
+    if question_id in team_learning:
+        return '<aside class="practice-contribute" aria-labelledby="practice-help-heading"><h2 id="practice-help-heading">A programme around your team’s work</h2><p>If you’re considering a team programme around a real service change, <a href="/learning-and-capability/">read about the twelve-week team learning programme</a>. Eight to twelve people work on one change, with time to test ideas and a sponsor who can secure access and decisions.</p><p>Use the page’s contact route to discuss fit, scope, time, and fees. This is a programme enquiry; availability and arrangements need agreeing with the PSTA.</p></aside>'
+    return ''
 
 def contribution(full=False):
     body = '<section class="practice-contribute"><h2>Contribute or ask for peer help</h2><p>Suggest a public resource, correct an attribution, report a broken link, or describe experience of using an approach. <a href="/contribute/">Use the PSTA’s existing contribution route</a>. Proposals go to the editorial team for review; nothing is published automatically.</p><p><a href="/community/case-clinics/">Case clinics</a> offer a facilitated conversation about a live difficulty. Practitioner groups are in development; this library doesn’t have a discussion forum.</p>'

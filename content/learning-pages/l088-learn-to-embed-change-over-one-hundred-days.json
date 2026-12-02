@@ -1,0 +1,62 @@
+{
+  "id": "L088",
+  "slug": "learn-to-embed-change-over-one-hundred-days",
+  "title": "Learn to plan the next hundred days",
+  "category": "Evaluation and follow-through",
+  "question": "How can a team carry workplace learning into action after a programme ends?",
+  "audience": "Teams and sponsors approaching the end of an applied learning programme",
+  "problem": "A programme can finish with a presentation and a long action list, leaving little clarity about who will continue the work or what the organisation must change. Staff return to existing pressures, and the learning record loses its connection to decisions. This application helps participants turn findings into a practical continuation plan. It is for a team and sponsor prepared to choose a manageable set of actions, allocate responsibility, and revisit evidence rather than assume that completing the programme embeds a change.",
+  "outcomes": [
+    "Choose follow-through actions justified by the findings rather than by an unfinished course task.",
+    "Assign ownership, sponsor decisions, evidence, and review points to a hundred-day continuation plan.",
+    "Identify conditions that would lead the team to adapt, stop, or seek further support."
+  ],
+  "content": [
+    {
+      "title": "Review the learning record",
+      "description": "Select what the tests establish, what remains uncertain, and what should not be repeated."
+    },
+    {
+      "title": "Build the continuation plan",
+      "description": "Connect actions to responsible people, dependencies, sponsor decisions, and review evidence."
+    },
+    {
+      "title": "Rehearse the handover",
+      "description": "Test whether those carrying the work can explain the next step and the help they need."
+    }
+  ],
+  "artefact": "A hundred-day continuation plan supported by findings, ownership, and sponsor review commitments.",
+  "application": "Use the plan at a sponsor meeting before programme support ends. Check that each action has an owner with enough authority and time, and that unresolved decisions are assigned to someone able to make them. Preserve the learning record alongside the plan so later colleagues can understand why the actions were chosen. Review progress against useful evidence and changed conditions, including whether continuation is still justified and what the organisation needs to stop.",
+  "prerequisites": "A usable learning or test record and sponsor participation in follow-through decisions.",
+  "proof": "The published team route ends with a plan for the next hundred days. Leading Transformation concludes with integration, simulation, and follow-through.",
+  "faqs": [
+    {
+      "q": "Is support for the whole hundred days included?",
+      "a": "The public route includes agreeing a continuation plan. Any further coaching, facilitated reviews, or delivery support needs to be agreed before booking or added through a separate scope. A plan does not imply ongoing support is already included."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Turn programme findings into a practical hundred-day continuation plan. Discuss team learning, ownership, evidence, and sponsor follow-through with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-evaluate-service-change",
+    "sponsor-transformation-learning",
+    "learn-through-transformation-simulation"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

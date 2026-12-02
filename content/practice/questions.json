@@ -161,9 +161,9 @@
     "title": "We’re closing the phone line because the new online service is cheaper. What needs checking first?",
     "question": "We’re closing the phone line because the new online service is cheaper. What needs checking first?",
     "answer": [
-      "Trace how people who can’t use the proposed online route will complete the task. Test real access conditions: disability, language, money, devices, connectivity, confidence, support, and the consequences of a failed transaction. Include the staff or community organisations currently helping people through the service.",
-      "Give the service owner an end-to-end cost and access note. Count repeat contacts, failed applications, work displaced to other services, and people who simply give up. Test an assisted route before withdrawing the existing one, and agree who funds and operates it. Don’t assume a web-accessibility check proves that everyone can use a digital-only service.",
-      "Bring material unequal effects and alternatives into the equality consideration before the withdrawal decision. State the minimum access that must remain, who may authorise a change, and what evidence would stop or reverse it. Savings claimed by one channel can become costs for residents, carers, and other teams. Check those effects in use, rather than relying only on transactions completed successfully."
+      "Ask the service owner to keep a usable route open while you test the proposed replacement. Identify the next task someone must complete, what happens if they cannot, and who can authorise a temporary alternative. Include people who cannot get as far as the website, alongside staff, carers, and organisations currently helping them. Don’t count an unanswered call or an abandoned application as demand that has disappeared.",
+      "Test the whole transaction under real access conditions: disability, language, connectivity, money, confidence, privacy, and the availability of help. A technically accessible website and assisted digital support address different barriers. Someone may also need an accessible non-digital route. Ask the equality or legal lead to check the service-provider and reasonable-adjustment duties alongside the public-sector equality duty. An equality assessment does not itself establish that the proposed service meets those other duties; a particular adjustment depends on the facts.",
+      "Put a one-page access and cost test before the decision-maker: who would otherwise lose access, the alternative route, its capacity, named operator, funding, and what the trial showed. Include repeat contacts and costs shifted to residents or other services. Record unresolved barriers and a decision about retaining the existing route, changing the proposal, or gathering specific evidence before closure. Set a check after any change that can detect people being excluded, rather than measuring only successful online transactions."
     ],
     "topics": [
       "Equality and inclusion",
@@ -174,16 +174,31 @@
       "Transformation practitioners",
       "Systems changers"
     ],
-    "jurisdiction": "Great Britain equality duty; service-specific duties and local arrangements also apply",
+    "jurisdiction": "Great Britain equality duties; check the service’s statutory requirements and the applicable national arrangements",
     "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/29",
+        "title": "Equality Act 2010, section 29 – services and public functions",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/20",
+        "title": "Equality Act 2010, section 20 – reasonable adjustments",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction",
+        "title": "Service Manual – accessibility across digital and non-digital services",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://www.gov.uk/service-manual/helping-people-to-use-your-service/assisted-digital-support-introduction",
+        "title": "Service Manual – assisted digital support",
+        "checked": "2026-12-02"
+      },
       {
         "title": "Equality Act 2010, section 149",
         "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/149",
-        "checked": "2026-12-01"
-      },
-      {
-        "title": "Putting people at the heart of technology-enabled care",
-        "url": "https://publicservicetransformation.org/news/putting-people-at-the-heart-of-technology-enabled-care/",
         "checked": "2026-12-01"
       }
     ],
@@ -193,16 +208,16 @@
       "equality-thin-data"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "same-offer-different-needs",
     "title": "A manager says fairness means giving everyone the same offer. How do I challenge that usefully?",
     "question": "A manager says fairness means giving everyone the same offer. How do I challenge that usefully?",
     "answer": [
-      "Bring a concrete example of two people trying to achieve the same thing under different conditions. Show where the standard offer enables one person and defeats the other. Ask what outcome the manager is trying to protect: equal access, a common entitlement, consistent cost, or identical treatment. Those aren’t interchangeable.",
-      "Use the relevant equality and service leads to test the actual decision. Section 149 includes attention to disadvantage, different needs, and participation; it doesn’t reduce fairness to an identical process. Don’t improvise a legal conclusion about one person’s entitlement from a general discussion. Put the factual circumstances and the decision that needs authorisation in writing.",
-      "Develop a bounded adjustment or alternative with the person affected, its cost, and a way to review whether it helps. Make the route available through a clear rule or review process so that access doesn’t depend on finding a sympathetic official. Keep sight of people who haven’t applied because the standard offer is unusable; a clean exceptions register alone won’t show them."
+      "Bring an actual access problem to the person who can change the offer. Describe what the person is trying to do, where the standard arrangement defeats them, and what would allow them to complete the task. Ask the manager whether they mean a common entitlement, a consistent process, or identical treatment. Those choices have different consequences.",
+      "Ask the equality or legal lead to identify the duties engaged. Section 149 concerns due regard to equality aims. The services and reasonable-adjustment provisions impose other obligations; completing an equality assessment does not settle an individual access problem. For services, the adjustment duty concerns disabled people generally, so planning cannot depend entirely on waiting for someone to complain. What is reasonable still depends on the circumstances. Where the adjustment duty applies, check section 20’s restriction on charging the disabled person for complying with it.",
+      "Work with the person on an adjustment or alternative, and give the authorised service manager the proposal, cost, and any unresolved concern. If access is needed now, ask who can approve an interim arrangement while the fuller decision is made. Record the decision and explain the review or complaint route in an accessible form. Build the learning into ordinary service arrangements so that the next person does not need a sympathetic official. Check who has never applied because the standard offer is unusable; an exceptions register will not reveal everyone excluded."
     ],
     "topics": [
       "Equality and inclusion",
@@ -213,17 +228,27 @@
       "Transformation practitioners",
       "Systems changers"
     ],
-    "jurisdiction": "Great Britain general equality duty; individual duties need case-specific checking",
+    "jurisdiction": "Great Britain; check the applicable service, individual circumstances, and statutory exceptions",
     "sources": [
       {
-        "title": "Equality Act 2010, section 149",
         "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/149",
-        "checked": "2026-12-01"
+        "title": "Equality Act 2010, section 149 – public-sector equality duty",
+        "checked": "2026-12-02"
       },
       {
-        "title": "Citizen, place, and outcome centred: inquiry questions",
-        "url": "https://publicservicetransformation.org/tools/commissioning-compass/reading/aspect-4/questions/",
-        "checked": "2026-12-01"
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/20",
+        "title": "Equality Act 2010, section 20 – reasonable adjustments",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/29",
+        "title": "Equality Act 2010, section 29 – services and public functions",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/schedule/2",
+        "title": "Equality Act 2010, Schedule 2, paragraph 2 – services and adjustments",
+        "checked": "2026-12-02"
       }
     ],
     "related": [
@@ -232,7 +257,7 @@
       "equality-thin-data"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "provider-gone-bust",
@@ -929,9 +954,9 @@
     "title": "The proposal depends on a specialist method nobody here can use. Should we buy it?",
     "question": "The proposal depends on a specialist method nobody here can use. Should we buy it?",
     "answer": [
-      "Ask what practical work the method would help you do and what competence it requires. Get the supplier to show the proposed task, inputs, facilitation, outputs, and limits using a relevant example. A named framework and an attractive diagram don’t establish that the organisation can use it safely or continue after the contract.",
-      "Identify who will learn through the work, their time, access to the situation, and the decisions the output must inform. Ask how capability will be demonstrated: observing practice, a worked local problem, supported rehearsal, or a handover colleagues can actually use. Compare a simpler approach where the situation doesn’t justify specialist depth.",
-      "Scope the first piece of work so you can examine the quality and usefulness before committing to wider adoption. Keep ownership and reuse permissions clear. Don’t mistake an introductory exercise, including an alpha public method pack, for practitioner competence or accreditation. The purchase should connect to a decision and to people able to carry the work, rather than leaving a technically impressive report with no operational home."
+      "Define the work and who will need to carry it after the supplier leaves before committing to the method. Ask the supplier to work through a representative example: what question does the method address, what evidence and judgement does it require, what will it produce, and what would make it inappropriate? Use public or synthetic material for an initial demonstration, rather than handing over a confidential case to make the pitch convincing.",
+      "Separate technical rehearsal from competent practice. The public systems practice pack explicitly describes its exercises as alpha material without independent specialist pedagogical review. A correct model can expose a technical misunderstanding; it cannot establish that someone can work effectively with contested purposes, power, and consequences. Ask what supervised application and challenge the proposed commission provides.",
+      "Name the local people who will do the work, protect their time, and identify the decisions they can influence. Compare a simpler approach where specialist depth is not justified. Agree a bounded first phase, usable outputs, access, reuse arrangements, and a review before wider adoption. Test retained capability through another relevant task led locally, with support appropriate to its difficulty. Attendance, certification claims, or a supplier’s polished example are insufficient evidence on their own."
     ],
     "topics": [
       "Transformation capability",
@@ -945,14 +970,22 @@
     "jurisdiction": "UK practice – check local duties and decision rights",
     "sources": [
       {
-        "title": "The RedQuadrant Tool Shed",
         "url": "https://redquadrant.com/toolshed/",
-        "checked": "2026-12-01"
+        "title": "The RedQuadrant Tool Shed",
+        "checked": "2026-12-02",
+        "verification": "Public offer and curriculum read; describes a commercial supported-learning arrangement, not independent effectiveness evidence."
       },
       {
-        "title": "Systemic systems methods practice for systems practice",
         "url": "https://transduction.systems/systems-thinking/practice/",
-        "checked": "2026-12-01"
+        "title": "Systemic systems methods practice for systems practice (alpha)",
+        "checked": "2026-12-02",
+        "verification": "Public introduction and scope read; alpha technical exercises explicitly do not establish professional competence or accreditation."
+      },
+      {
+        "url": "https://publicservicetransformation.org/community/case-clinics/",
+        "title": "Case clinics for public service teams",
+        "checked": "2026-12-02",
+        "verification": "Current public service description read; request prepares an email, and scope, facilitator, dates, and fee are agreed before booking."
       }
     ],
     "related": [
@@ -961,7 +994,7 @@
       "systems-what-is-the-map-for"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "frontline-can-fix-but-no-permission",
@@ -1085,9 +1118,10 @@
     "title": "Someone shares a troubling client story in a learning group. How do I respond without turning it into public evidence?",
     "question": "Someone shares a troubling client story in a learning group. How do I respond without turning it into public evidence?",
     "answer": [
-      "Pause the public retelling and clarify the group’s confidentiality and safeguarding arrangements. Ask only what is needed to establish whether there is an immediate concern and who holds the appropriate organisational response. Don’t investigate personal details in the group or invite an online audience to decide what happened.",
-      "Help the person use their employer’s safeguarding, incident, professional, or speak-up route as appropriate. Agree how any immediate action will be followed through, by whom, and what the group needs to know without circulating identifying information. A facilitator shouldn’t promise secrecy they can’t keep or offer authority they don’t hold.",
-      "For subsequent learning, separate the concern’s handling from any proposal to publish a case. Obtain appropriate consent and permissions, remove identifying detail carefully, and preserve what remains uncertain. A powerful story isn’t automatically a verified finding or reusable teaching material. Review the group contract so participants understand the boundaries before the next session. This library’s contribution route is for public resources and agreed accounts, not a confidential case-management service."
+      "Stop the identifying retelling. If you control the recording or transcription, pause it while you establish the next step. Ask only what is needed to recognise immediate danger and get help; don’t investigate the allegation in the group. If someone is in immediate danger, use the emergency response rather than waiting for the session to finish.",
+      "Move the concern to the appropriate safeguarding, professional, or incident lead through a secure route, with a named person checking that it was received. In England, adult safeguarding guidance says professionals must not assume someone else will pass on a serious concern; the local authority or police may need to be told. Use the applicable child or adult safeguarding route, including an escalation outside the employer where that route is implicated or has failed to act. Share necessary information with someone able to respond. The safeguarding lead should involve the affected person where safe and appropriate, and record their wishes. Seeking permission to publish a case is a separate question; it must not delay necessary protection.",
+      "If identifying material is already in a recording, chat, or shared notes, restrict further circulation and alert the responsible information-governance lead. Preserve a controlled incident record and let the authorised lead decide containment, retention, and any notification; don’t circulate the material to explain the problem. Record the concern, action owner, immediate response, and follow-up without putting case details in the public learning record.",
+      "Resume learning only within an agreed boundary. A fictionalised example must be labelled, and any real case needs a separate decision about lawful sharing and publication permissions. The ICO’s emergency-sharing guidance supports necessary, proportionate sharing, while remaining under review. This library is not a safeguarding referral or confidential case-management service."
     ],
     "topics": [
       "Ethics",
@@ -1098,16 +1132,31 @@
       "Transformation practitioners",
       "Systems changers"
     ],
-    "jurisdiction": "UK practice – check local duties and decision rights",
+    "jurisdiction": "UK practice; use the applicable nation’s safeguarding route. The cited Care Act guidance applies in England",
     "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/care-act-2014-supporting-implementation/care-and-support-statutory-guidance",
+        "title": "Care and support statutory guidance – adult safeguarding, paragraphs 14.43 and 14.198–14.200",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://www.gov.uk/report-child-abuse",
+        "title": "GOV.UK – reporting child abuse and immediate risk",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/data-sharing-in-an-urgent-situation-or-in-an-emergency/",
+        "title": "ICO – necessary and proportionate emergency data sharing; guidance under review",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/",
+        "title": "ICO – personal data breaches, containment, assessment, and recording",
+        "checked": "2026-12-02"
+      },
       {
         "title": "Contracting for useful work",
         "url": "https://antlerboy.com/flawfulconsulting/contracting/",
-        "checked": "2026-12-01"
-      },
-      {
-        "title": "Relationships and organisation across the system: inquiry questions",
-        "url": "https://publicservicetransformation.org/tools/commissioning-compass/reading/aspect-2/questions/",
         "checked": "2026-12-01"
       }
     ],
@@ -1117,17 +1166,17 @@
       "commissioning-data-sharing-stalemate"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "ai-summary-confidential-case",
     "title": "Can I paste a confidential case into an AI tool to make the workshop pack?",
     "question": "Can I paste a confidential case into an AI tool to make the workshop pack?",
     "answer": [
-      "Use a synthetic or genuinely public example while you establish the organisation’s authorised route. Don’t paste identifiable case material into a personal or unapproved service simply because it produces a convenient summary. Ask the information-governance and service owners what data, purpose, system, and safeguards have actually been approved.",
-      "Organisational approval does not establish lawful processing. Have the data protection lead check the purpose, applicable lawful basis, any special-category condition needed, minimisation, security, and the proposed supplier arrangements. Consent is not the only possible basis, and removing names does not prove anonymity. The ICO’s AI guidance was checked on 1 December 2026; the ICO marks it as under review following the Data (Use and Access) Act, so confirm the current position for the proposed use.",
-      "Specify the task and the minimum information needed. Check who could access inputs and outputs, retention and onward use, contractual arrangements, and whether removing names would still leave people recognisable. A generated summary can introduce false details, so any permitted use needs a person accountable for checking it against the authorised source.",
-      "For the workshop, keep the reasoning needed for learning while changing or removing unnecessary personal circumstances. Label a fictionalised composite as such; don’t present it as a real outcome. Keep source permissions and private evidence outside a public pack or search index. If the task can be done with public material or a carefully designed synthetic case, that is an immediately workable way to proceed without turning participants’ trust into an experiment."
+      "Use a synthetic case while you establish the authorised route. Don’t upload confidential or identifiable material to a personal or unapproved AI service. A case appearing on a public website does not remove data-protection obligations or grant permission to reproduce it. For a public source, link to it or use a proportionate description until the proposed further use has been checked.",
+      "Give the service owner and information-governance lead a precise request: the task, minimum data, proposed system, who can access inputs and outputs, retention, onward use, and supplier terms. The data-protection lead needs to check the lawful basis, any special-category condition, confidentiality obligations, transparency, and safeguards. Consent is not the only possible basis, organisational approval is not the legal basis, and removing names does not prove anonymity. Rare events and combinations of circumstances can identify someone.",
+      "If material has already been uploaded, stop further uploads and use the organisation’s security or data-incident route promptly. Keep the service, account, time, and categories of information in a controlled record; use the approved channel without copying the whole case again. Have the authorised lead assess containment and any notification. Deleting the visible chat does not establish what copies or logs the supplier retains.",
+      "For an approved use, name someone accountable for checking the output against the authorised source. Keep permissions and private evidence outside the workshop pack and search index. Label a fictionalised composite and do not present it as an observed outcome. The ICO marks relevant AI and transparency guidance as under review following the Data (Use and Access) Act, so confirm the applicable position before processing real case information."
     ],
     "topics": [
       "Ethics",
@@ -1138,18 +1187,8 @@
       "Transformation practitioners",
       "Systems changers"
     ],
-    "jurisdiction": "UK practice – check local duties and decision rights",
+    "jurisdiction": "UK data-protection and confidentiality duties; check the actual data, organisation, system, and proposed use",
     "sources": [
-      {
-        "title": "Contracting for useful work",
-        "url": "https://antlerboy.com/flawfulconsulting/contracting/",
-        "checked": "2026-12-01"
-      },
-      {
-        "title": "Information, insight, and innovation: inquiry questions",
-        "url": "https://publicservicetransformation.org/tools/commissioning-compass/reading/aspect-5/questions/",
-        "checked": "2026-12-01"
-      },
       {
         "title": "ICO – AI security and data minimisation; guidance under review",
         "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/",
@@ -1159,6 +1198,21 @@
         "title": "ICO – lawfulness in AI",
         "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-lawfulness-in-ai/",
         "checked": "2026-12-01"
+      },
+      {
+        "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-be-informed/",
+        "title": "ICO – right to be informed, including public-source data and AI; guidance under review",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/",
+        "title": "ICO – personal data breaches, containment, assessment, and recording",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://www.gov.uk/copyright",
+        "title": "GOV.UK – copyright protection, including web content and reuse",
+        "checked": "2026-12-02"
       }
     ],
     "related": [
@@ -1167,7 +1221,7 @@
       "commissioning-data-sharing-stalemate"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "minimum-useful-inquiry-tomorrow",
@@ -1213,10 +1267,10 @@
     "title": "Patch-based homecare is turning back into the old model",
     "question": "Our patch-based homecare is turning back into the old model. What do I do?",
     "answer": [
-      "Secure essential care today, then follow a small bounded set of actual exceptions: sickness cover, an unfilled visit, a new referral, or a request outside the usual patch. For each, record who decided, what information and capacity they had, which obligation took priority, and what happened next. Include care workers, coordinators, commissioners, and people receiving support; keep identifying information within authorised arrangements.",
+      "Secure essential care today, then follow a small bounded set of actual exceptions alongside a few ordinary decisions: sickness cover, an unfilled visit, a new referral, or a request outside the usual patch. For each, record who decided, what information and capacity they had, which obligation took priority, and what happened next. Include care workers, coordinators, commissioners, and people receiving support; keep identifying information within authorised arrangements.",
       "Distinguish a person’s choice or necessary exception from an avoidable workaround, and from evidence that the patch design needs revising. Zero exceptions is not the objective. Check continuity of known workers, enough time for support and conversation, travel, and flexibility agreed with the person. NICE NG21 supports those checks; it does not establish a universal statutory minimum visit length.",
       "Look at what makes the old arrangement the workable response. If purchasing, rostering, and reporting reward filled calls or short-term cover while the intention is local continuity, people may restore the old pattern while sincerely supporting the new model. Test that explanation against the exceptions; don’t assume lack of commitment is the cause.",
-      "Take the exception-and-decision record to the people who control contracts, rostering, resources, and operational priorities. Agree one bounded change to a rule, resource, discretion, or relationship, alongside immediate cover. Review continuity, missed or changed support, staff burden, and work displaced to others. Change the patch design if the evidence calls for it. Repeating the vision is useful only where misunderstanding is actually part of the problem."
+      "Take the exception-and-decision record to the people who control contracts, rostering, resources, and operational priorities. Agree one bounded change to a rule, resource, discretion, or relationship, alongside immediate cover. Review continuity, missed or changed support, travel, staff burden, and work displaced to families or other services. Change the patch design if the evidence calls for it. At the next cover or staffing pressure, check whether the change holds without the sponsor having to rescue it."
     ],
     "topics": [
       "Demand and flow",
@@ -1244,6 +1298,12 @@
         "url": "https://www.nice.org.uk/guidance/ng21/chapter/recommendations",
         "checked": "2026-12-01",
         "verification": "Indexed official recommendation text was read. Direct opening returned HTTP 403 on 1 December 2026; check the current original before relying on a precise recommendation."
+      },
+      {
+        "url": "https://chosen-path.org/2026/10/18/where-are-the-systems-in-systems-leadership/",
+        "title": "Where are the systems in ‘systems leadership’?",
+        "checked": "2026-12-02",
+        "verification": "Full authored argument read; a critical and practical position, not an effectiveness study of leadership programmes."
       }
     ],
     "related": [
@@ -1610,10 +1670,10 @@
     "title": "When participation routes exclude people",
     "question": "People affected by a change do not attend our workshops or answer our online survey. What should we change?",
     "answer": [
-      "Investigate the route before interpreting the absence. Timing, language, accessibility, caring commitments, previous experiences, trust, and the burden of repeated consultation can make participation impractical or unattractive. Non-attendance does not establish indifference, consent, or a lack of useful knowledge.",
+      "Ask people, or an intermediary they trust, what would make a worthwhile contribution feasible before arranging another event. Timing, language, accessibility, caring commitments, previous experiences, trust, and repeated requests can make participation impractical or unattractive. Non-attendance does not establish indifference, consent, or a lack of useful knowledge.",
       "Clarify what people could actually influence and why their contribution is needed. A request for lived experience becomes extractive if the important decision is closed and that limit is concealed. Explain the purpose, how information will be used, what can change, and how people can disagree or decline. Use existing appropriate arrangements for consent and handling personal information.",
       "Compare several evidence routes with people or groups they trust. A short conversation during ordinary activity, an accessible small-group discussion, an independent representative, or a supported account may be more useful than another large event. Keep the difference between someone speaking for themselves and claiming to represent a wider group explicit. Check interpretations rather than just recording quotations.",
-      "Produce an evidence-and-participation plan naming who is missing, what adjustment will be tried, and which decision the contribution can affect. Preserve the limits of any survey: respondents using an app are not all potential users. If the decision cannot wait, disclose whose knowledge is absent and what risk that creates. A more polished engagement report cannot repair an unchanged opportunity to influence the work."
+      "Produce an evidence-and-participation plan naming who is missing, what needs arranging, who can authorise and fund it, and which decision the contribution can affect. Ask what work you have left participants to organise or pay for: travel, care or assistance, communication support, preparation, or digital access. Resolve those arrangements early. Preserve the limits of any survey: respondents using an app are not all potential users. If the decision cannot wait, give its owner the missing perspectives, the attempts made to reach people, and the consequences of deciding without them."
     ],
     "topics": [
       "Relationships and power",
@@ -1626,14 +1686,16 @@
     "jurisdiction": "UK practice",
     "sources": [
       {
-        "url": "https://transduction.systems/systems-thinking/practice/participative-inquiry/index.html",
-        "title": "Participative inquiry: test who your evidence leaves out",
-        "checked": "2026-12-01"
+        "url": "https://thinklocalactpersonal.org.uk/blog/the-hidden-labour-of-participation/",
+        "title": "The hidden labour of participation",
+        "checked": "2026-12-02",
+        "verification": "Whole first-person article read; unnecessary personal and family details are not reproduced, and its account is not treated as prevalence evidence."
       },
       {
-        "url": "https://antlerboy.com/flawfulconsulting/inquiry/",
-        "title": "Inquiry, discovery, and a shared picture",
-        "checked": "2026-12-01"
+        "url": "https://thinklocalactpersonal.org.uk/resources/inclusive-and-insightful-events/",
+        "title": "Inclusive and insightful events",
+        "checked": "2026-12-02",
+        "verification": "Current landing page read. Linked research methods and selected findings were previously inspected; full practical toolkit not read. Direct PDF retrieval failed in this review, so no new full-report read is claimed."
       }
     ],
     "related": [
@@ -1642,7 +1704,7 @@
       "codesign-decision-rights"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "systems-credible-partnership-commitments",
@@ -1728,10 +1790,10 @@
     "title": "Leadership development and changing conditions",
     "question": "We have trained senior leaders in systems leadership, but the same problems recur. What should happen next?",
     "answer": [
-      "Follow one recurring problem into the arrangements that sustain it. Training may improve a person’s understanding or confidence without changing a referral rule, budget boundary, target, escalation route, or decision right. Those are different claims and require different evidence.",
-      "Ask participants for a concrete example where their new understanding altered a decision or revealed a constraint they could not change. Include operational staff and people affected by the service. Examine how their accounts differ from the leaders’ accounts, and what the programme itself may have encouraged people to notice or overlook.",
-      "Compare the purpose of the development with the work now required. Better leadership within existing arrangements, convening people across them, and changing the arrangements are related activities, but one does not establish the others. A competence framework can describe desirable practice while leaving the mechanism producing a difficulty unexplained.",
-      "Choose an inquiry and a decision-holder rather than automatically commissioning another round of development. The next move might be a bounded operational test, a change in authority, or a negotiation over resources. Retain personal support where it helps people undertake that work, and look for the effects on recurring cases rather than attendance or enthusiasm alone. If no relevant condition changes, report the learning achievement on its own terms instead of calling it evidence of systems transformation."
+      "Follow one recurring problem into the decisions and conditions that reproduce it. Ask participants to show an episode where their learning changed what they noticed, decided, or did. Then ask staff and people affected what changed for them. A leader’s increased confidence, a different conversation, a changed operational rule, and a better service outcome are distinct achievements.",
+      "There can be useful learning without demonstrated system change. The formative evaluation of the Early Years Transformation Academy used interviews and programme data across five local areas. Its publisher reports stronger relationships, shared purpose, and systems understanding, while medium- and longer-term goals had not yet been observed. That supports a limited claim about early learning; it does not show that leadership development caused better public outcomes.",
+      "Reconstruct the next comparable difficulty. Which target, resource allocation, referral condition, contract, or decision right still made the old response sensible or unavoidable? What did the participants themselves help sustain? Compare explanations, including the possibility that the diagnosis or proposed model was wrong. Benjamin P Taylor’s systems-leadership argument asks for inquiry into those recurring conditions; it does not turn a desirable leadership trait into their explanation.",
+      "Choose a decision-holder and a feasible change to investigate, rather than automatically buying another course. Protect time, access, and support for the work, and establish what could challenge the explanation. Look again when the pressure returns and when the facilitator or original sponsor is absent. Retain coaching or peer learning where it helps people do this work. Report learning, retained capability, changed practice, and wider effects separately, using evidence appropriate to each claim."
     ],
     "topics": [
       "Systems leadership",
@@ -1746,12 +1808,20 @@
       {
         "url": "https://chosen-path.org/2026/10/18/where-are-the-systems-in-systems-leadership/",
         "title": "Where are the systems in ‘systems leadership’?",
-        "checked": "2026-12-01"
+        "checked": "2026-12-02",
+        "verification": "Full authored argument read; a critical and practical position, not an effectiveness study of leadership programmes."
       },
       {
-        "url": "https://transduction.systems/reading/systems-leadership-and-action/",
-        "title": "Systems leadership: make inquiry actionable",
-        "checked": "2026-12-01"
+        "url": "https://foundations.org.uk/our-work/publications/evaluation-of-the-early-years-transformation-academy/",
+        "title": "Evaluation of the Early Years Transformation Academy",
+        "checked": "2026-12-02",
+        "verification": "Publisher’s detailed purpose, methods, and findings account read; full linked evaluation report not read. Formative interviews/programme data concern the 2019–20 programme, not causal proof of longer-term outcomes."
+      },
+      {
+        "url": "https://antlerboy.com/flawfulconsulting/learning/",
+        "title": "Contracting for learning",
+        "checked": "2026-12-02",
+        "verification": "Full public chapter read, including its distinction between outputs, learning, capability, and wider outcomes. Worked example is illustrative, not a client result."
       }
     ],
     "related": [
@@ -1760,7 +1830,7 @@
       "systems-choosing-a-method-sequence"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "systems-personal-reflection-and-power",
@@ -2274,10 +2344,10 @@
     "title": "What a pilot result can establish",
     "question": "Waiting times fell after our pilot. What can we responsibly claim caused the change?",
     "answer": [
-      "Begin with the change you observed, using a stable definition and population. A fall after an intervention is evidence worth investigating; timing alone does not establish causation. Demand, case mix, staffing, transfers, reporting changes, and other events may also have contributed.",
-      "Reconstruct what happened before making the causal statement stronger. Check how the intervention was actually used, who received it, who was excluded, and whether difficult work moved elsewhere. Obtain comparable counts and periods. Keep negative and mixed experiences in the analysis rather than removing them because they complicate the story.",
-      "Write the proposed mechanism linking the action to the result and seek evidence that could challenge it. A comparison, a trace through actual cases, or several independent forms of evidence may strengthen the account, depending on the situation and available expertise. Do not imply that a small local exercise supplies the design or competence for every kind of impact evaluation.",
-      "Report a proportionate finding: what changed in the recorded evidence, what participants experienced, what contribution is plausible, and what remains uncertain. Give the decision-holder a next learning action and conditions for continuation or revision. If the analyst designed both the intervention and the measure, arrange a meaningful challenge to that interpretation. A careful finding can support a practical decision without claiming that the pilot caused the whole improvement or would reproduce it everywhere."
+      "First establish what fell. Was waiting measured from the same starting point to the same useful endpoint, for the same population? Check entries, completions, transfers, reopened work, exclusions, staffing, and other changes over the period. A shorter wait for a first contact is different from earlier usable help, and an improved average may conceal a worse experience for some people.",
+      "Set out the explanation you want to test: what changed in the work, through which mechanism, and for whom? Look for cases where that mechanism operated and where it did not, alongside alternative explanations such as demand or case-mix changes. Operational traces and people’s accounts can reveal how a change was implemented. They do not automatically establish what would have happened without it.",
+      "Ask an evaluator to help choose a proportionate design when the decision depends on a causal claim. Comparison quality matters, not just the presence of a comparison group. Foundations’ detailed account of the Family Drug and Alcohol Courts evaluation reports favourable differences but explicitly limits causal attribution because of methodological and comparison-data problems. That is an illustration of evidential restraint, not a design to copy into a waiting-time pilot.",
+      "Report the observed change, implementation evidence, plausible contribution, competing explanations, and important gaps separately. Distinguish this from a prediction that the result will transfer elsewhere or release cash. Give the accountable owner a continuation or revision decision, adverse-effect checks, and the further evidence needed. If the team designed the pilot and its measures, arrange a challenge to its interpretation. A useful local decision can be justified under uncertainty without relabelling a before-and-after result as established causation."
     ],
     "topics": [
       "Learning and evaluation",
@@ -2290,14 +2360,16 @@
     "jurisdiction": "UK practice",
     "sources": [
       {
-        "url": "https://transduction.systems/systems-thinking/practice/evaluation-and-reflexivity/index.html",
-        "title": "Evaluation and reflexivity: test the claim you are tempted to make",
-        "checked": "2026-12-01"
+        "url": "https://foundations.org.uk/our-work/publications/evaluation-of-family-drug-and-alcohol-courts/",
+        "title": "Evaluation of Family Drug and Alcohol Courts",
+        "checked": "2026-12-02",
+        "verification": "Detailed publisher summary, aims, methods, findings, and limitations read; full linked reports not read. Main evaluation used matched quasi-experimental comparison with stated data limitations."
       },
       {
         "url": "https://antlerboy.com/flawfulconsulting/learning/",
         "title": "Contracting for learning",
-        "checked": "2026-12-01"
+        "checked": "2026-12-02",
+        "verification": "Full public chapter read; distinguishes delivered work, learning, capability, and wider effects. Its six-week example is expressly illustrative."
       }
     ],
     "related": [
@@ -2306,7 +2378,7 @@
       "commissioning-prove-outcome-impact"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "systems-meetings-without-learning",
@@ -2629,9 +2701,10 @@
     "title": "The contract expires in three weeks",
     "question": "Our support contract expires in three weeks, and the replacement procurement isn’t ready. What can we responsibly do now?",
     "answer": [
-      "Put the expiry date, notice provisions, available extension clauses, procurement history, and immediate consequences for people on one page today. Bring the service lead, commercial lead, finance, and legal adviser together around that record. Identify who has authority to approve an interim arrangement and who will own continuity while the next decision is made. Don’t ask the incumbent to continue on an informal assurance.",
-      "Establish the applicable regime before selecting a route. Contracts awarded under the previous procurement legislation generally continue to be managed under it; the Procurement Act’s modification guidance isn’t a retrospective permission slip. Health services within England’s Provider Selection Regime need a separate check. An available contractual extension, a lawful modification, and a new award are different propositions requiring different evidence and notices.",
-      "Develop the shortest defensible bridge alongside a realistic replacement timetable. Specify what must continue, the people most exposed to interruption, the staffing and information needed, and how changes will be explained. Obtain written commercial and legal reasoning for the chosen route, with the decision and cost authorised before commitment. Record why the timetable slipped so the bridge doesn’t become the next unplanned expiry. Urgency deserves a prompt decision; it doesn’t establish the lawful route by itself."
+      "Establish which rules govern this decision before choosing a route, and set a decision deadline before the contract expires. Put the end date, any earlier extension deadline, original procurement route, proposed change, and consequences of interruption in front of the service, commercial, finance, and legal leads. Name the people who can authorise an interim arrangement and protect continuity. Don't assure the incumbent it can continue while paperwork catches up.",
+      "For relevant healthcare services procured by a relevant authority in England, check the Provider Selection Regime first. Regulation 29(2) applies its modification rules even to contracts awarded before 1 January 2024. Examine regulation 13 and, where its specific conditions are met, regulation 14. The old award date alone doesn't preserve the old modification rules. Record the applicable PSR basis and its notice requirements rather than assuming an extension is automatically permitted.",
+      "For other contracts, establish the applicable transitional rules: previous procurement legislation can continue to govern management where those rules preserve it. Separate exercising a valid extension, modifying a current contract, and making a new award. Ask the commercial and legal leads to identify the lawful route and notice timetable while the contract is still in force. Don't assume a backdated variation can revive an expired contract.",
+      "If the Procurement Act's extreme and unavoidable urgency ground for direct award is being considered, simply leaving insufficient time for reprocurement doesn't meet that ground. Record the specific basis for the chosen route. Bound the interim scope, cost, and duration by the need and a realistic replacement timetable, with approval before commitment. Keep a continuity plan for those most exposed to interruption, including staffing, information, and communication, and name the owner of the replacement procurement."
     ],
     "topics": [
       "contracts",
@@ -2642,27 +2715,31 @@
       "commissioners",
       "commercial teams"
     ],
-    "jurisdiction": "England",
+    "jurisdiction": "England – establish the applicable procurement regime before choosing a route",
     "sources": [
       {
         "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-plan-phase/guidance-transitional-and-saving-arrangements-html",
-        "title": "Procurement Act guidance: transitional and saving arrangements",
-        "checked": "2026-12-01"
+        "title": "Cabinet Office: transitional and saving arrangements, paragraphs 4–6",
+        "checked": "2026-12-02",
+        "verification": "Current public guidance inspected for continuing management of contracts under their original legislation."
       },
       {
         "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-manage-phase/guidance-contract-modifications-html",
-        "title": "Procurement Act guidance: contract modifications",
-        "checked": "2026-12-01"
+        "title": "Cabinet Office: contract modifications, updated 20 July 2026",
+        "checked": "2026-12-02",
+        "verification": "Scope, modifications during a contract's term, permitted bases, and notice framework inspected."
       },
       {
-        "url": "https://www.england.nhs.uk/commissioning/how-commissioning-is-changing/nhs-provider-selection-regime/provider-selection-regime-frequently-asked-questions/",
-        "title": "NHS England: Provider Selection Regime frequently asked questions",
-        "checked": "2026-12-01"
+        "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-define-phase/direct-award-html",
+        "title": "Cabinet Office: direct award, updated 13 July 2026, paragraphs 35–38",
+        "checked": "2026-12-02",
+        "verification": "Extreme and unavoidable urgency conditions and the explicit example of insufficient time for reprocurement inspected."
       },
       {
         "url": "https://www.legislation.gov.uk/uksi/2023/1348/data.html",
-        "title": "Health Care Services (Provider Selection Regime) Regulations 2023, consolidated text, regulations 1–3",
-        "checked": "2026-12-01"
+        "title": "Health Care Services (Provider Selection Regime) Regulations 2023, regulations 3, 13, 14, and 29(2)",
+        "checked": "2026-12-02",
+        "verification": "Consolidated regulation 29(2) expressly applies PSR modification rules to relevant healthcare contracts including pre-1 January 2024 awards. Regulations 3, 13, and 14 were inspected for scope and modification routes."
       }
     ],
     "related": [
@@ -2671,7 +2748,7 @@
       "self-funders-care-home-closure"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "commissioning-change-contract",
@@ -2955,9 +3032,9 @@
     "title": "A trusted provider is missing its obligations",
     "question": "People trust a local provider, but it repeatedly misses essential contractual obligations. How do we respond without destroying a valuable relationship?",
     "answer": [
-      "Identify the obligation, the evidence of failure, its effect on people, and any immediate safety concern. Speak with the provider about the specific issue and listen to the people affected. Separate a failure within the provider’s control from failures created by referrals, funding, or other partners. Trust is useful evidence about the relationship; it doesn’t cancel an unmet obligation.",
-      "Ask the contract manager and legal adviser to identify the available remedy, notice, improvement, dispute, and termination provisions. Under the Procurement Act, statutory implied termination grounds address particular circumstances; they aren’t a general shortcut around the contract. Check the regime and any reporting requirements before issuing notices or promising that the relationship will continue.",
-      "Agree a dated improvement plan where that is a responsible option. It should state what changes, who can authorise them, what support is available, and the evidence needed to judge progress. Include a credible contingency for people receiving support, with proportionate communication that doesn’t expose private information. Make clear what would trigger escalation and who will decide. If the authority’s arrangements are contributing to the failure, put its actions in the same plan. Avoid an indefinite sequence of friendly meetings with no consequence, or a punitive response that removes useful local capability without a workable replacement."
+      "Identify the unmet obligation, the evidence, its effect on people, and any immediate safety concern. Act on urgent risks through the appropriate service route while investigating the contractual failure. Hear from the provider and people affected, and separate what the provider controls from failures in referrals, funding, or other partners. Ask the contract manager and legal adviser to identify the remedy, notice, improvement, dispute, and termination provisions. Trust doesn't cancel an obligation, and a missed target doesn't establish every legal ground for termination.",
+      "For public contracts governed by the Procurement Act, check section 71's separate breach and poor-performance reporting triggers. They include a breach resulting in partial termination, an award of damages, or a settlement, and unsatisfactory performance that continues after a proper opportunity to improve. The relevant information must be published within 30 days of the trigger. This isn't confined to the annual KPI regime for contracts above £5 million. These breach and poor-performance notice duties exclude light-touch contracts and private utilities; full termination uses a contract termination notice instead. Establish the management and reporting rules applicable to an older contract before applying these Act duties.",
+      "Record the trigger decision and date, and give a named commercial lead responsibility for the correct notice and deadline. An improvement plan doesn't pause a reporting clock that has already started. Where continued delivery is responsible, agree the changes, authority, support, evidence, and escalation date, with the authority's own corrective actions included. Keep a credible continuity plan for people receiving support. Check the facts and any lawful publication restrictions before issuing a notice; informal confidentiality assurances mustn't displace a statutory duty."
     ],
     "topics": [
       "contracts",
@@ -2968,17 +3045,31 @@
       "commissioners",
       "contract managers"
     ],
-    "jurisdiction": "England",
+    "jurisdiction": "England – Procurement Act 2023 public contracts, with transitional rules and stated exceptions",
     "sources": [
       {
-        "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-manage-phase/guidance-contract-termination-html",
-        "title": "Procurement Act guidance: contract termination",
-        "checked": "2026-12-01"
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/71",
+        "title": "Procurement Act 2023, section 71(3)–(7), current revised text",
+        "checked": "2026-12-02",
+        "verification": "Breach and failure-to-improve triggers, 30-day publication duty, and light-touch/private-utility exclusions inspected."
       },
       {
-        "url": "https://publicservicetransformation.org/tools/commissioning-compass/reading/aspect-7/questions/",
-        "title": "Commissioning Compass: commissioning process questions",
-        "checked": "2026-12-01"
+        "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-manage-phase/guidance-contract-performance-notices-html",
+        "title": "Cabinet Office: contract performance notices, updated 20 July 2026, paragraphs 25–38",
+        "checked": "2026-12-02",
+        "verification": "Distinction from the £5 million KPI regime, full-termination notice route, trigger dates, and publication restrictions inspected."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-manage-phase/guidance-contract-termination-html",
+        "title": "Cabinet Office: contract termination, updated 20 July 2026",
+        "checked": "2026-12-02",
+        "verification": "Public termination guidance inspected; statutory grounds don't replace examination of contractual rights."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-plan-phase/guidance-transitional-and-saving-arrangements-html",
+        "title": "Cabinet Office: transitional and saving arrangements, paragraphs 4–6",
+        "checked": "2026-12-02",
+        "verification": "Contracts awarded under previous legislation continue to be managed under that legislation."
       }
     ],
     "related": [
@@ -2987,16 +3078,16 @@
       "commissioning-small-organisations-bid"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "commissioning-social-value-undelivered",
     "title": "The social value promises haven’t appeared",
     "question": "The winning bidder promised local jobs and community activity, but little has happened. What can we do during the contract?",
     "answer": [
-      "Find the actual commitment: the tender response, evaluation record, signed contract, delivery timetable, and reporting requirement. Distinguish a specific obligation from an aspiration in a presentation. Ask the provider for evidence of delivery and talk to the intended beneficiaries or partners without assuming that a count of activities tells you whether those activities were useful.",
-      "Use the contract’s governance and remedy process to address any shortfall. For central government organisations within PPN 002’s scope, social value commitments form part of contract performance management, and the model distinguishes additional social value from the core service. That policy doesn’t automatically impose the same model on every council or every historic contract. Establish which policy and contract terms apply here.",
-      "Agree a practical recovery plan if the contract allows one: what will be delivered, by when, with whose participation, and what evidence will demonstrate it. Don’t accept a different attractive promise as an informal replacement without commercial review. Check whether proposed substitutions would require a lawful contract change. For the next procurement, ask for commitments connected to the service, proportionate to the work, and possible to verify without burdening community organisations with unpaid reporting. Allocate contract-management capacity before awarding marks for benefits that nobody will follow through."
+      "Find the actual commitment in the tender response, evaluation record, signed contract, delivery timetable, and reporting requirements. Distinguish an enforceable obligation from an aspiration in a presentation. Ask for evidence of delivery, and hear from the intended beneficiaries or partners about what happened. Use the contract's governance and remedy process for any shortfall; a policy's publication doesn't itself rewrite the agreed obligations.",
+      "As at 2 December 2026, identify which policy version governed the procurement and any framework. PPN 002 can still be relevant to earlier arrangements. PPN 026 applies to in-scope central-government covered procurements worth at least £1 million including VAT, commenced by publishing a tender notice on or after 1 January 2027, with specified exclusions. Earlier transition is encouraged, but the policy permits the previous model where transition would require disproportionate resources or invalidate earlier market engagement. The guidance gives separate rules for older frameworks. Councils aren't automatically required to adopt this central-government model; check their applicable policy and duties.",
+      "Agree a dated recovery plan where the contract allows one: what is owed, who will deliver it, and what evidence will demonstrate delivery. Don't exchange an unmet commitment for a different attractive promise without commercial review and any necessary lawful variation. For the next procurement, select relevant, proportionate commitments that respect suppliers' legal rights, and resource their management before awarding marks for them. A move to the newer model shouldn't erase an existing shortfall or be imposed retrospectively as an unagreed performance standard."
     ],
     "topics": [
       "social value",
@@ -3008,12 +3099,25 @@
       "commercial teams",
       "contract managers"
     ],
-    "jurisdiction": "England",
+    "jurisdiction": "England – contract management; mandatory central-government policy scope is distinguished",
     "sources": [
       {
         "url": "https://www.gov.uk/government/publications/ppn-002-taking-account-of-social-value-in-the-award-of-contracts/ppn-002-guide-to-using-the-social-value-model-html",
-        "title": "PPN 002: guide to using the social value model",
-        "checked": "2026-12-01"
+        "title": "Cabinet Office: PPN 002 guide to using the social value model, contract management sections",
+        "checked": "2026-12-02",
+        "verification": "Existing model's contractual commitment and performance-management provisions inspected; version retained as historically applicable rather than universally current."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/ppn-026-the-social-value-model/ppn-026-the-social-value-model-html",
+        "title": "Cabinet Office: PPN 026 Social Value Model, updated 28 October 2026, paragraphs 4–11",
+        "checked": "2026-12-02",
+        "verification": "Central-government scope, £1 million including VAT floor, exclusions, tender-notice commencement date, and transition inspected."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/ppn-026-the-social-value-model/guidance-on-using-ppn-026-the-social-value-model-html",
+        "title": "Cabinet Office: guidance on using PPN 026, updated 28 October 2026, sections 1.2 and 2.2",
+        "checked": "2026-12-02",
+        "verification": "Framework-date treatment and the 1 January 2027 pipeline distinction inspected; existing commitments remain separately managed."
       }
     ],
     "related": [
@@ -3022,16 +3126,16 @@
       "commissioning-small-organisations-bid"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "commissioning-health-social-care-regime",
     "title": "The service mixes healthcare and social care",
     "question": "Our joint service includes healthcare, social care, and practical support. Which procurement rules should we use?",
     "answer": [
-      "Make a service map showing the activities to be purchased, their purposes, intended recipients, approximate values, and the authority arranging them. Ask the commercial and legal leads to classify the actual requirement before choosing a procedure. ‘Integrated’ describes an ambition; it doesn’t identify the legal route, and the identity of the present provider doesn’t settle it.",
-      "England’s Provider Selection Regime applies to relevant authorities arranging in-scope healthcare services. NHS England’s guidance distinguishes these from social care and other non-healthcare services, while setting conditions for mixed procurements. A council can be a relevant authority, and a voluntary-sector provider can deliver in-scope healthcare; neither the purchaser’s label nor the provider’s sector is a sufficient test. Check contract history and the rules for any proposed modification separately.",
-      "Record the scope decision and its reasoning, including why activities need to be combined or separated. Explore the practical effects of different packaging: repeated assessments, handovers, workforce requirements, access, and accountability for unresolved needs. Include people receiving support and the teams doing the work. Obtain the required approvals and route-specific transparency before proceeding. Where classification is uncertain, take a precise service description for specialist advice rather than asking a lawyer to bless a preferred process. A sound route should support the intended service while keeping the basis of the award reviewable."
+      "Describe the activities being bought, their purposes, recipients, estimated lifetime values, and the authority arranging them. Have the commercial and legal leads establish whether the purchaser and healthcare services are within the Provider Selection Regime's scope. Social care or practical support doesn't become in-scope healthcare because it sits beside an NHS service. The present provider's sector doesn't decide the route.",
+      "For a mixed procurement, regulation 3 requires both tests to be met. In-scope healthcare must be the main subject matter, determined by whether its estimated lifetime value is higher than that of the other goods or services. The authority must also consider that those other elements couldn't reasonably be supplied under a separate contract. For that second test, it must consider that separation would, or would be likely to, materially impair its ability to follow the procurement principles. Record the values and the specific effect of separation; calling the service integrated doesn't establish the tests.",
+      "If the tests aren't met or classification remains uncertain, obtain a reasoned decision on the appropriate procurement route and packaging before advertising or committing. Examine what separation or combination would mean for repeated assessments, handovers, workforce, access, and responsibility for unresolved needs, with people receiving support and delivery teams involved. Check the history of any existing contract and its modification rules separately. Keep the classification, approvals, and route-specific transparency in the record so the practical service design and lawful award process can be examined together."
     ],
     "topics": [
       "procurement",
@@ -3043,17 +3147,13 @@
       "commercial teams",
       "health leaders"
     ],
-    "jurisdiction": "England",
+    "jurisdiction": "England – NHS Provider Selection Regime classification",
     "sources": [
       {
-        "url": "https://www.england.nhs.uk/commissioning/how-commissioning-is-changing/nhs-provider-selection-regime/provider-selection-regime-frequently-asked-questions/",
-        "title": "NHS England: Provider Selection Regime frequently asked questions",
-        "checked": "2026-12-01"
-      },
-      {
         "url": "https://www.legislation.gov.uk/uksi/2023/1348/data.html",
-        "title": "Health Care Services (Provider Selection Regime) Regulations 2023, consolidated text, regulations 1–3",
-        "checked": "2026-12-01"
+        "title": "Health Care Services (Provider Selection Regime) Regulations 2023, consolidated regulations 1–4",
+        "checked": "2026-12-02",
+        "verification": "Consolidated regulations 1–4 inspected, including England application, relevant authority/service scope, regulation 3 mixed-procurement tests, and regulation 4 principles."
       }
     ],
     "related": [
@@ -3062,7 +3162,7 @@
       "self-funders-care-home-closure"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "commissioning-cross-budget-benefits",
@@ -3232,9 +3332,9 @@
     "title": "The timetable ignores a possible workforce transfer",
     "question": "We’re retendering or bringing a service in-house, and nobody has allowed for a staff transfer. What should happen before the timetable is fixed?",
     "answer": [
-      "Bring HR, employment-law expertise, the commercial lead, and the present and prospective employers into the planning process now. Establish who does the work, how it is organised, what would change, and which staff may be affected. Handle employee information through the authorised process; don’t put individual terms or identities into a general partnership pack.",
-      "Acas explains that TUPE can apply to outsourcing, insourcing, and retendering where the relevant conditions are met. Its application depends on the facts, including the organised grouping and work involved. The commissioner shouldn’t announce that TUPE definitely does or doesn’t apply simply to make the procurement easier. Obtain a reasoned assessment, and identify the responsibilities of each employer and any relevant public-sector transfer protections.",
-      "Build information, consultation, staffing, pensions, payroll, and service-mobilisation tasks into the actual timetable. Acas distinguishes informing affected representatives about a transfer from consultation about proposed measures. Check current requirements and the employers’ plans before promising a date. Ask staff and their representatives what continuity depends on: relationships, rotas, supervision, records, and working arrangements can be as important as the organisation named on the contract. Put unresolved workforce assumptions into the decision paper and cost model. A procurement award doesn’t itself prove that the service is ready to operate on the following Monday."
+      "Bring HR, employment-law expertise, the commercial lead, and the present and prospective employers into planning before fixing the timetable. Establish who performs the work, the organised grouping involved, and what activities and employer would change. TUPE can apply to retendering, outsourcing, or insourcing when the conditions are met; the commissioner shouldn't decide its application simply to fit an award date. Identify the employer responsible for each action and handle employee information through an authorised, secure process.",
+      "If TUPE applies, the outgoing employer normally must provide accurate employee liability information to the incoming employer at least 28 days before transfer and notify subsequent changes. Regulation 11 has a special-circumstances exception where that isn't reasonably practicable; get specific advice if the deadline is at risk rather than treating it as optional. This isn't a 28-day consultation period. There is no fixed TUPE informing-and-consulting period, but the employers must allow enough time before transfer to meet their duties, including any representative election and genuine consultation about proposed measures.",
+      "Work backwards from service commencement with named owners for the application assessment, information exchange, informing and consultation, pensions, payroll, rotas, training, records, and mobilisation. The incoming employer must tell the outgoing employer about proposed measures in time for the workforce process. Ask employees and their representatives what continuity depends on, and check relevant public-sector transfer protections. Put unresolved duties, costs, and dates into the decision paper. If the proposed date can't accommodate the necessary steps, escalate the timetable and continuity decision before award; procurement completion isn't proof of workforce readiness."
     ],
     "topics": [
       "workforce",
@@ -3246,17 +3346,31 @@
       "HR teams",
       "commercial teams"
     ],
-    "jurisdiction": "England",
+    "jurisdiction": "England – workforce-transfer planning under the Great Britain TUPE regulations",
     "sources": [
       {
         "url": "https://www.acas.org.uk/tupe/advice-for-employers-and-employees",
-        "title": "Acas: what a TUPE transfer is",
-        "checked": "2026-12-01"
+        "title": "Acas: what a TUPE transfer is, updated 23 February 2026",
+        "checked": "2026-12-02",
+        "verification": "Service-provider changes, organised grouping, and fact-dependent application inspected."
       },
       {
-        "url": "https://www.acas.org.uk/inform-and-consult-staff-in-a-tupe-transfer/what-you-must-inform-and-consult-about",
-        "title": "Acas: what to inform and consult about in a TUPE transfer",
-        "checked": "2026-12-01"
+        "url": "https://www.legislation.gov.uk/uksi/2006/246/data.html",
+        "title": "Transfer of Undertakings (Protection of Employment) Regulations 2006, consolidated regulations 11 and 13",
+        "checked": "2026-12-02",
+        "verification": "Regulation 11(6)'s 28-day deadline and special-circumstances wording, continuing information duty, and informing/consulting provisions inspected."
+      },
+      {
+        "url": "https://www.acas.org.uk/tupe/advice-for-employers-and-employees/employee-liability-information",
+        "title": "Acas: employee liability information, updated 23 February 2026",
+        "checked": "2026-12-02",
+        "verification": "Information deadline, accuracy/security, updates, and incoming employer's measures information inspected."
+      },
+      {
+        "url": "https://www.acas.org.uk/inform-and-consult-staff-in-a-tupe-transfer/when-you-should-inform-and-consult",
+        "title": "Acas: when to inform and consult, updated 30 October 2026",
+        "checked": "2026-12-02",
+        "verification": "No fixed period, sufficient time before transfer, and representative-election planning inspected."
       }
     ],
     "related": [
@@ -3265,7 +3379,7 @@
       "commissioning-small-organisations-bid"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "commissioning-grant-or-contract",
@@ -3434,8 +3548,9 @@
     "question": "Our place partnership keeps saying data protection prevents shared work. What should we ask before abandoning or expanding data sharing?",
     "answer": [
       "Describe the decision or action the information would support, who needs it, and why the present arrangement fails. Then ask whether the purpose can be achieved with anonymous, aggregated, or less detailed information. Avoid starting with an ambition to create one comprehensive database: it makes the purpose harder to test and the consequences harder to contain.",
-      "Ask the relevant data protection officers and information-governance leads to work through the specific proposal. The ICO’s checklist distinguishes purpose, necessity, legal power, lawful basis, safeguards, and documentation. A data-sharing agreement helps organise responsibilities but doesn’t create a legal power by itself. The ICO flags this guidance as under review following the Data (Use and Access) Act, so current legal advice and updated guidance matter.",
-      "Consider the risks of sharing and of not sharing, including what people would reasonably expect and any confidentiality duties. Agree access, retention, accuracy, security, transparency, and a route for correcting mistakes. Use synthetic information to test the process before exposing live records. Record the authorised decision and its reasoning whether it permits, limits, or refuses sharing. If a narrow, lawful exchange can support the immediate work, don’t hold it hostage to a much larger system proposal. Equally, a useful purpose doesn’t authorise every partner to see every detail."
+      "Ask the relevant data protection officers and information-governance leads to work through the specific proposal. The ICO’s checklist distinguishes purpose, necessity, legal power, lawful basis, safeguards, and documentation. A data-sharing agreement helps organise responsibilities but doesn’t create a legal power by itself. For planned sharing under the UK GDPR, have the controller check whether a data protection impact assessment (DPIA) is required, with advice from its data-protection lead. Processing likely to result in a high risk to people’s rights and freedoms requires one before it starts; check whether an existing assessment covers the proposal or a specific exemption applies. The ICO flags this guidance as under review following the Data (Use and Access) Act, so current legal advice and updated guidance matter.",
+      "Consider the risks of sharing and of not sharing, including what people would reasonably expect and any confidentiality duties. Agree access, retention, accuracy, security, transparency, and a route for correcting mistakes. Use synthetic information to test the process before exposing live records. Record the authorised decision and its reasoning whether it permits, limits, or refuses sharing. If a narrow, lawful exchange can support the immediate work, don’t hold it hostage to a much larger system proposal. Equally, a useful purpose doesn’t authorise every partner to see every detail.",
+      "In a genuine emergency, use the appropriate protective route and share only what is necessary and proportionate. The ICO says to document the action afterwards if it cannot be recorded at the time. A project deadline alone does not make an emergency."
     ],
     "topics": [
       "data",
@@ -3452,7 +3567,17 @@
       {
         "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/annex-a-data-sharing-checklist/",
         "title": "ICO: data sharing checklist",
-        "checked": "2026-12-01"
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/when-do-we-need-to-do-a-dpia/",
+        "title": "ICO – when a DPIA is required, timing, existing assessments, and exceptions; guidance under review",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/data-sharing-in-an-urgent-situation-or-in-an-emergency/",
+        "title": "ICO – necessary and proportionate emergency sharing and recording; guidance under review",
+        "checked": "2026-12-02"
       }
     ],
     "related": [
@@ -3461,16 +3586,17 @@
       "systems-sharing-practice-without-private-material"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "commissioning-paying-contributors",
     "title": "People can’t afford to join the co-design work",
     "question": "People with lived experience say they can’t afford the time or costs of our co-design meetings. How should we respond?",
     "answer": [
-      "Ask what participation would cost people before setting the meeting arrangements. Consider travel, childcare, replacement care, communication support, digital access, and time. Offer ways to contribute beyond a daytime committee meeting, and explain what influence contributors will have. If the budget can’t support participation, revisit the scale and design of the work rather than asking people to subsidise it.",
-      "Agree the organisation’s approach to expenses, involvement payments, and administration in advance. NHS England’s current partnership policy gives one public example of explicit support and payments for specified roles; it isn’t a universal tariff for other bodies. Check your own policy and finance requirements, and arrange access to independent welfare-rights or tax advice where payment could affect someone’s circumstances. Don’t offer an assurance about benefits that you aren’t qualified to give.",
-      "Keep participation voluntary and separate it from decisions about a person’s own support. Explain privacy, recording, use of contributions, and the review process in accessible language. Ask people how they would prefer to be named or remain unnamed, without promising confidentiality beyond what the organisation can honour. Pay and reimburse promptly through an agreed process. Afterwards, show what changed, what didn’t, and who decided. Attendance and a payment receipt don’t establish shared power; people need a practical way to challenge how their contribution has been used."
+      "Ask what people would have to pay or give up before asking them to attend. List travel, caring, communication support, digital access, and time. Have the budget holder and involvement lead agree what the organisation will fund, who can authorise it, and how people will receive it. If the budget cannot support participation, change the scope or format before recruiting.",
+      "Where possible, book and pay for access support, travel, personal assistance, or replacement care directly, with the person’s agreement. Test the payment process with someone who cannot advance the money, lacks a bank account in their own name, or relies on informal care without conventional receipts. Ask finance to resolve those barriers through an authorised arrangement. A promise to reimburse later does not make an unaffordable meeting accessible.",
+      "Keep expenses, payment for time, and any employment or contracting arrangement distinct. Arrange independent benefits or tax advice where needed, without promising that payments or vouchers are consequence-free. The HRA’s policy is one organisational example, not a universal tariff; it also records exclusion risks arising from banking, receipts, and payment timing. Don’t copy its mechanism without checking whether it works for these participants.",
+      "Produce a short accessible offer covering influence, support, payment method and timing, recording, privacy, and a contact for problems. Keep participation voluntary and separate from decisions about the person’s own care. Agree how people can challenge the use of their contribution, then show what changed and who decided. If an administrative barrier remains, tell the decision owner whose knowledge the process is excluding."
     ],
     "topics": [
       "co-design",
@@ -3482,17 +3608,22 @@
       "commissioners",
       "engagement teams"
     ],
-    "jurisdiction": "England",
+    "jurisdiction": "England practice; the HRA policy applies to its own public-involvement work",
     "sources": [
       {
-        "url": "https://www.england.nhs.uk/long-read/policy-on-working-in-partnership-with-people-and-communities/",
-        "title": "NHS England policy on working in partnership with people and communities",
-        "checked": "2026-12-01"
+        "url": "https://www.hra.nhs.uk/about-us/governance/publication-scheme/our-policies-and-procedures/policy-payments-arising-involvement-public-work-hra/",
+        "title": "HRA public-involvement payment policy – scope, direct costs, and recognised exclusion risks; updated 14 July 2026",
+        "checked": "2026-12-02"
+      },
+      {
+        "url": "https://www.scie.org.uk/co-production/what-how/",
+        "title": "SCIE – co-production, power, accessibility, reciprocity, and resources",
+        "checked": "2026-12-02"
       },
       {
         "url": "https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research",
-        "title": "Service Manual: getting informed consent for user research",
-        "checked": "2026-12-01"
+        "title": "Service Manual – voluntary informed participation, data use, and recording",
+        "checked": "2026-12-02"
       }
     ],
     "related": [
@@ -3501,7 +3632,7 @@
       "codesign-decision-rights"
     ],
     "status": "reviewed-public",
-    "reviewed": "2026-12-01"
+    "reviewed": "2026-12-02"
   },
   {
     "id": "commissioning-frontline-workarounds",
@@ -3801,8 +3932,9 @@
     "sources": [
       {
         "url": "https://www.gov.uk/government/publications/care-act-2014-supporting-implementation/care-and-support-statutory-guidance",
-        "title": "Care and support statutory guidance – provider failure, paras 5.4–5.7, 5.22, and 5.25–5.33",
-        "checked": "2026-12-01"
+        "title": "Care and support statutory guidance – chapter 4: market shaping and commissioning, paragraphs 4.1–4.7",
+        "checked": "2026-12-02",
+        "verification": "Selected chapter 4 body inspected for whole-population market shaping, diversity, and the inclusion of direct-payment and self-funded support. Answer text is unchanged."
       },
       {
         "url": "https://publicservicetransformation.org/tools/commissioning-compass/reading/aspect-3/questions/",

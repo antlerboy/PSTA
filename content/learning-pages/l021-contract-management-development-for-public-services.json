@@ -1,0 +1,60 @@
+{
+  "id": "L021",
+  "slug": "contract-management-development-for-public-services",
+  "title": "Develop your public-service contract management practice",
+  "description": "Develop public-service contract management practice with the PSTA. Explore practical learning, workplace application, and the appropriate programme route.",
+  "category": "Contract management",
+  "question": "Which development route helps me manage a public-service contract?",
+  "audience": "People responsible for public-service contracts, commissioning, procurement, or provider relationships.",
+  "problem": "A contract manager may need to negotiate, interpret evidence, handle performance concerns, and prepare future decisions while keeping a service relationship workable. Those tasks connect across the contract lifecycle, but the learning need can be difficult to specify. This page helps a participant or sponsor examine the existing Contract Management Development Programme against actual responsibilities. Bring a contract question and identify where practice, judgement, or a more useful conversation would help. Current individual availability and the final cohort arrangements must be confirmed.",
+  "outcomes": [
+    "Map your development need to responsibilities across the contract lifecycle.",
+    "Select a live contract question for practical application.",
+    "Agree what evidence would show that the learning has been used."
+  ],
+  "content": [
+    {
+      "title": "Map responsibilities",
+      "description": "Locate where you contribute to risk, evaluation, mobilisation, relationships, measures, and future decisions in the contracts you manage."
+    },
+    {
+      "title": "Choose an application",
+      "description": "Select one task where rehearsal or inquiry could help, and distinguish it from an issue requiring specialist advice."
+    },
+    {
+      "title": "Define useful evidence",
+      "description": "Describe what you could bring back after practice, such as a revised conversation, review question, or decision record."
+    }
+  ],
+  "artefact": "A contract-management learning brief tied to a live application.",
+  "application": "Use the brief in a conversation with the programme contact and your manager before booking. Confirm the actual content, dates, participant commitment, and access to a suitable application. During the programme, compare the work you produce with the need described in the brief and revise it where necessary. Completion of development sessions is not proof that a contract improved. Keep any claim about performance tied to the evidence and the decisions made in the service.",
+  "format": "The existing Contract Management Development Programme combines expert-led development, practical work, and a final application session. Ask Sarah Johnston about current places or a bespoke cohort through the main contact route.",
+  "time": "A bespoke cohort has six 90-minute online development sessions and a three-hour application session, with preparation and practice materials. Ask Sarah Johnston about current cohort availability, future dates, and the timetable for a bespoke group.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public Contract Management Development Programme lists risk, stakeholder co-design, bid evaluation, mobilisation, negotiation, relationships, measures, difficult conversations, social value, and evidence. Detailed exercises and current delivery need confirmation with the programme contact.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/contract-management-development/"
+  ],
+  "faqs": [
+    {
+      "q": "When can I join the programme?",
+      "a": "Ask Sarah Johnston about current places or future cohorts. For a bespoke organisational group, agree the dates, participant number, preparation, and application time in the written proposal."
+    },
+    {
+      "q": "Is there an organisational option?",
+      "a": "The public page describes a bespoke cohort of up to 16 with six 90-minute online development sessions and a three-hour application session. Scope, fee, dates, and participation require written confirmation."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "public-service-contract-negotiation-learning",
+    "poor-contract-performance-conversations",
+    "in-house-contract-management-cohort"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

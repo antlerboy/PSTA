@@ -1,0 +1,61 @@
+{
+  "id": "L015",
+  "slug": "commissioning-influence-and-authority",
+  "title": "Practise convening a commissioning change with providers",
+  "description": "Prepare to convene a change in provision with providers and partners. Examine authority, consequences, and commitments through commissioning learning.",
+  "category": "Commissioning leadership",
+  "question": "How do we convene providers and partners around a proposed change in provision?",
+  "audience": "Commissioners whose proposed change in provision requires explicit contributions from providers and partner organisations.",
+  "problem": "A commissioner may identify a better way of meeting need while depending on providers and partners who cannot simply be instructed to adopt it. The proposed provision may change workloads, relationships, incentives, or responsibilities that those organisations must consider for themselves. This learning application prepares a specific convening conversation about that change. Participants examine the other parties’ positions, the commissioning choices still open, and the commitments needed for a next step. The purpose is an informed agreement or clearer disagreement within actual authority.",
+  "outcomes": [
+    "Map the provider and partner contributions required by a proposed change in provision.",
+    "Explain the consequences each organisation needs to consider before committing.",
+    "Rehearse a convening conversation that records decisions, commitments, and unresolved constraints."
+  ],
+  "content": [
+    {
+      "title": "Specify the provision change",
+      "description": "Describe what would change for people using the service and what providers or partners would have to do differently."
+    },
+    {
+      "title": "Examine each position",
+      "description": "Compare responsibilities, practical consequences, and assumed incentives with evidence from the relevant organisations."
+    },
+    {
+      "title": "Prepare the convening agreement",
+      "description": "Rehearse a conversation that distinguishes shared inquiry from commitments requiring separate organisational decisions."
+    }
+  ],
+  "artefact": "A provider-and-partner contribution map and a rehearsed agreement about a proposed change in provision.",
+  "application": "Prepare the conversation using a commissioning question that participants are authorised to discuss. Test assumptions about what providers and partners can contribute, then record what each party can decide and what needs another route. Use the learning group to rehearse disagreement before the live conversation. No new contractual obligation or procurement authority arises from the exercise; the result is a clearer commissioning choice and next-step agreement, with formal commitments left to their proper owners.",
+  "format": "This application can be discussed within the existing commissioning and innovation programme: facilitated challenge groups, practical exercises, mapping, peer challenge, and work between sessions. A final cohort design and fee need agreement.",
+  "time": "Three facilitated programme days with light activity over about two months. In-person, virtual, or blended delivery is publicly described; confirm the actual arrangement.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public commissioning and innovation programme describes field inquiry, systems mapping, citizen outcomes, evidence, experiments, and authority across its three days. These topics support this enquiry, without establishing a separate bookable course.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-and-innovation/"
+  ],
+  "faqs": [
+    {
+      "q": "Is this leadership training or commissioning training?",
+      "a": "The public commissioning and innovation programme includes formal authority, influence, professional judgement, and convening. This page applies that learning to a commissioning decision rather than offering a separate general leadership course."
+    },
+    {
+      "q": "What if there is no agreement?",
+      "a": "A useful result may be a clearer disagreement, a decision boundary, or evidence that another route is needed. Agreement is not a guaranteed outcome of the learning."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "commissioning-leadership-development",
+    "co-production-in-commissioning-learning",
+    "commissioning-systems-mapping-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "source_checked_on": "2026-12-01",
+  "publication_approved_on": "2026-12-02"
+}

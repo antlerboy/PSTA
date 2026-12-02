@@ -1,0 +1,61 @@
+{
+  "id": "L014",
+  "slug": "commissioning-systems-mapping-learning",
+  "title": "Use systems mapping for a commissioning challenge",
+  "description": "Use systems mapping to examine a commissioning challenge. Discuss practical learning, workplace outputs, and programme fit with the PSTA.",
+  "category": "Commissioning leadership",
+  "question": "How do we map the other services and decisions shaping a commissioning result?",
+  "audience": "Commissioners and partners facing a problem that repeatedly escapes a single contract or service boundary.",
+  "problem": "A commissioning problem can be described as a failing service while the conditions producing it sit across referrals, access rules, budgets, provider relationships, and other agencies. A map is useful when it changes the questions and conversations, rather than merely arranging familiar organisations on a page. This learning application supports an inquiry into those connections and the different accounts people hold. Bring a specific difficulty and access to colleagues who can challenge the first picture. The map should expose uncertainty, including the mapper’s own boundary choices.",
+  "outcomes": [
+    "Draw a map connecting decisions, relationships, and consequences around a named challenge.",
+    "Compare at least two accounts of where the relevant system begins and ends.",
+    "Select a question or conversation that could test the map."
+  ],
+  "content": [
+    {
+      "title": "Start from the difficulty",
+      "description": "Describe what keeps happening and for whom, then trace the decisions and relationships that may shape it."
+    },
+    {
+      "title": "Change the viewpoint",
+      "description": "Ask how a provider, resident, or partner would draw the situation differently and record what the first map excluded."
+    },
+    {
+      "title": "Test the picture",
+      "description": "Choose one connection or assumption to investigate through an authorised conversation, observation, or small workplace test."
+    }
+  ],
+  "artefact": "A commissioning challenge map with alternative perspectives and an inquiry question.",
+  "application": "Use the map as an invitation to correction. Ask people in different roles where it misrepresents their work and which consequences they see that you cannot. Revise it as evidence changes, rather than defending it as the whole system. Then choose a practical next conversation or test. The programme supports learning to inquire; it does not produce an authoritative model of a place or an independent diagnostic by implication.",
+  "format": "This application can be discussed within the existing commissioning and innovation programme: facilitated challenge groups, practical exercises, mapping, peer challenge, and work between sessions. A final cohort design and fee need agreement.",
+  "time": "Three facilitated programme days with light activity over about two months. In-person, virtual, or blended delivery is publicly described; confirm the actual arrangement.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public commissioning and innovation programme describes field inquiry, systems mapping, citizen outcomes, evidence, experiments, and authority across its three days. These topics support this enquiry, without establishing a separate bookable course.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-and-innovation/",
+    "https://publicservicetransformation.org/programmes/national-commissioning-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Do we need specialist mapping software?",
+      "a": "The public programme describes systems mapping but does not require a particular platform. Start with a form people can inspect and change; confirm any materials or software requirements with the programme contact."
+    },
+    {
+      "q": "Will the map tell us where to intervene?",
+      "a": "It may help identify a useful question or possible move. The group still needs evidence, judgement, permission, and a way to observe consequences; a diagram does not make those decisions."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "commissioning-influence-and-authority",
+    "commissioning-innovation-experiments",
+    "provider-market-development-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

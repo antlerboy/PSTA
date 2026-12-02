@@ -1,0 +1,62 @@
+{
+  "id": "L099",
+  "slug": "learn-strategic-provision-choices",
+  "title": "Learn to connect strategy with provision choices",
+  "category": "Applied transformation",
+  "question": "How can leaders examine whether their provision choices match the outcomes they seek?",
+  "audience": "Leaders and managers developing judgement about a real service provision decision",
+  "problem": "A strategy can state an ambition while leaving provision choices to inherited arrangements or separate projects. Participants may discuss purpose, resources, and delivery in different meetings without connecting the consequences. This application helps leaders examine one real choice and its assumptions. It is for a team able to compare alternatives, hear different accounts, and identify the authority needed for a decision, without treating a learning exercise as a procurement recommendation or a commitment to a preferred provider.",
+  "outcomes": [
+    "Trace a strategic aim into the work, relationships, and provision choices expected to support it.",
+    "Compare alternatives using stated assumptions about outcomes, capability, dependencies, and consequences.",
+    "Prepare a decision inquiry that identifies evidence gaps, authority, and the next test or discussion."
+  ],
+  "content": [
+    {
+      "title": "Trace intent into provision",
+      "description": "Examine how one strategic aim depends on arrangements for doing the work."
+    },
+    {
+      "title": "Compare consequential choices",
+      "description": "Consider alternatives and identify effects on people, organisational capability, and connected services."
+    },
+    {
+      "title": "Prepare the decision inquiry",
+      "description": "Develop questions and evidence needs that the authorised decision makers can use in the next step."
+    }
+  ],
+  "artefact": "A strategic provision options inquiry with assumptions, consequences, evidence needs, and decision responsibilities.",
+  "application": "Choose a live question where participants can access the strategic intent and relevant service evidence. Compare more than the currently favoured option and state what each alternative requires others to do. Ask people affected by the choice to challenge the account through appropriate routes. Take the inquiry to the existing sponsor or decision forum. Record what was decided, what remains uncertain, and whether a bounded test can usefully inform the next choice.",
+  "prerequisites": "A current provision question, appropriate evidence access, and a sponsor who can explain the decision route.",
+  "proof": "The public curriculum links strategy, commissioning, and provision choices and includes Patterns of Strategy as optional depth. Specific method use must be agreed.",
+  "faqs": [
+    {
+      "q": "Will this recommend a provider or procurement route?",
+      "a": "The learning develops participants’ inquiry and judgement. Supplier selection, procurement advice, formal option appraisal, and contractual commitments need an authorised scope and the relevant organisational processes. No provider arrangement is recommended by this page."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Connect strategic intent with real provision choices and their consequences. Discuss options, evidence, and a practical decision inquiry with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "clarify-transformation-purpose",
+    "learn-to-build-change-business-cases",
+    "learn-to-work-with-devolution-decisions"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

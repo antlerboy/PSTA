@@ -1,0 +1,61 @@
+{
+  "id": "L006",
+  "slug": "citizen-insight-for-commissioners",
+  "title": "Use citizen insight to shape a commissioning brief",
+  "description": "Learn to use citizen insight before shaping a commissioning brief. Plan a field inquiry and test what it changes in the proposed service requirements.",
+  "category": "Outcomes and evidence",
+  "question": "What should citizen experience change in the brief for a future commissioned service?",
+  "audience": "Commissioners preparing a future service brief, with room to reconsider intended outcomes and requirements before the brief is settled.",
+  "problem": "A future service brief can reproduce the current specification while its authors assume that satisfaction scores tell them enough about people’s experience. This learning application focuses on the commissioner’s decision about what the future service should help people achieve. Participants prepare a short field inquiry or structured conversation and compare the findings with the outcomes and requirements being proposed. The work belongs before the brief is settled, while the commissioner can still explain what evidence would change it and what remains outside their authority.",
+  "outcomes": [
+    "Frame a citizen-experience question that could alter a future commissioning brief.",
+    "Plan a proportionate field inquiry and compare its findings with proposed outcomes.",
+    "Record a justified revision to the brief or the evidence still needed before making one."
+  ],
+  "content": [
+    {
+      "title": "Inspect the proposed brief",
+      "description": "Identify the assumptions about people’s purpose and experience that the future service requirements currently contain."
+    },
+    {
+      "title": "Design a field inquiry",
+      "description": "Choose a proportionate question, suitable contributors, and agreed participation and information arrangements."
+    },
+    {
+      "title": "Revise the commissioning account",
+      "description": "Show what the findings change in the intended outcomes or requirements, and what cannot be inferred from them."
+    }
+  ],
+  "artefact": "A citizen-inquiry plan and an evidence note proposing revisions to a future commissioning brief.",
+  "application": "Use the inquiry only after agreeing participation, consent, and information arrangements through the organisation. Bring appropriately anonymised findings back to the commissioning group and compare them with the proposed brief. Record which requirement or outcome should change, which remains justified, and whose experience is still missing. The learning supports a better commissioning judgement; a small inquiry is not representative research, a complete needs assessment, or authority to alter an approved commissioning decision.",
+  "format": "This application can be discussed within the existing commissioning and innovation programme: facilitated challenge groups, practical exercises, mapping, peer challenge, and work between sessions. A final cohort design and fee need agreement.",
+  "time": "Three facilitated programme days with light activity over about two months. In-person, virtual, or blended delivery is publicly described; confirm the actual arrangement.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public commissioning and innovation programme describes field inquiry, systems mapping, citizen outcomes, evidence, experiments, and authority across its three days. These topics support this enquiry, without establishing a separate bookable course.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-and-innovation/"
+  ],
+  "faqs": [
+    {
+      "q": "Is this a research qualification?",
+      "a": "No qualification is promised for this application. It draws on the public programme’s field inquiry and citizen-outcomes work. Specialist research design or formal evaluation should be agreed separately."
+    },
+    {
+      "q": "Can we work with an existing engagement report?",
+      "a": "Yes, it can be a starting point. Examine whose accounts it contains, how they were gathered, how old it is, and what further question is needed before using it for a current decision."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "co-production-in-commissioning-learning",
+    "learning-outcomes-based-commissioning",
+    "commissioning-systems-mapping-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "source_checked_on": "2026-12-01",
+  "publication_approved_on": "2026-12-02"
+}

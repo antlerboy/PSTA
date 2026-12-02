@@ -1,0 +1,61 @@
+{
+  "id": "L050",
+  "slug": "positive-deviance-learning",
+  "title": "Learning to investigate Positive Deviance",
+  "description": "Investigate a promising exception without turning it into a universal recipe. Discuss Positive Deviance within an agreed learning programme with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "What can we learn from people who achieve a better result under similar constraints?",
+  "audience": "Practitioners interested in strengths-based learning within public service change.",
+  "problem": "A service may spend most of its time explaining failure while overlooking people who obtain a better result with apparently similar resources. Positive Deviance is named in the published Leading Transformation curriculum. This proposed focus asks how to investigate a difference without turning an attractive anecdote into a universal recipe. Participants need to examine what the result means, whether the conditions are comparable, and whose knowledge explains the practice before discussing what others could learn from it.",
+  "outcomes": [
+    "Define the result and comparison used to identify a promising exception.",
+    "Investigate whether the apparent difference has a credible explanation.",
+    "Propose a learning exchange that respects the people whose practice is involved."
+  ],
+  "content": [
+    {
+      "title": "Find a credible exception",
+      "description": "Check the result, comparison, and conditions before declaring a practice successful."
+    },
+    {
+      "title": "Learn from the practice",
+      "description": "Ask the people involved what they actually do and what enables it."
+    },
+    {
+      "title": "Consider transfer",
+      "description": "Identify what another setting would need to understand or adapt rather than simply copy."
+    }
+  ],
+  "artefact": "A documented inquiry into a promising exception and its conditions.",
+  "application": "Bring an example that can be investigated with the people involved and without exposing private records. Compare the evidence of its result with the conditions in other cases, then ask what the practitioners themselves believe matters. Use that inquiry to propose a learning exchange or further investigation. The application should preserve uncertainty and local knowledge; it doesn’t establish that an exceptional practice will work elsewhere or justify imposing it on another team.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes Positive Deviance and strengths. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Can we copy a successful example immediately?",
+      "a": "The proposed learning examines its conditions and limits before considering whether and how another setting could learn from it."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a documented inquiry into a promising exception and its conditions. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "behavioural-insight-for-change-leads",
+    "appreciative-inquiry-learning",
+    "citizen-perspective-in-transformation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

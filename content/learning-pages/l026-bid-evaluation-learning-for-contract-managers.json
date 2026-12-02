@@ -1,0 +1,60 @@
+{
+  "id": "L026",
+  "slug": "bid-evaluation-learning-for-contract-managers",
+  "title": "Practise judgement in public-service bid evaluation",
+  "description": "Explore practise judgement in public-service bid evaluation through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Contract management",
+  "question": "How can contract managers prepare for bid evaluation?",
+  "audience": "Public-service professionals who contribute to evaluating bids and need to connect evidence with a justified judgement.",
+  "problem": "A bid can sound credible without providing the evidence an evaluator needs. Conversely, an evaluator can bring assumptions from delivery experience that are not part of the agreed question or method. This learning application gives participants a setting to examine evidence, reasons, and the limits of a judgement. It is grounded in the existing programme’s published bid-evaluation topic. Detailed procurement content and the learning exercise must be confirmed; it is not legal advice, a procurement qualification, or authorisation to change a live evaluation process.",
+  "outcomes": [
+    "Distinguish a bid assertion from evidence relevant to an agreed question.",
+    "Record reasons for a practice evaluation judgement and its limits.",
+    "Identify where a delivery assumption should be tested rather than silently added."
+  ],
+  "content": [
+    {
+      "title": "Inspect the evidence",
+      "description": "Use a suitable practice extract to identify the claim, supporting detail, and information still missing from the answer."
+    },
+    {
+      "title": "Make a judgement",
+      "description": "Apply an agreed practice question and explain the reasoning without importing unstated requirements or personal preferences."
+    },
+    {
+      "title": "Compare accounts",
+      "description": "Discuss differences between participants’ judgements and revise the reasons where the evidence or question has been misunderstood."
+    }
+  ],
+  "artefact": "A practice evaluation record with explicit evidence and reasons.",
+  "application": "Use the learning to prepare for the responsibilities your organisation assigns to evaluators. Check the actual evaluation method, confidentiality, and decision process with the procurement lead. A synthetic or historic practice case is preferable where a live submission is unnecessary. The cohort exercise should not become an informal moderation of an active tender. Any participation in a real evaluation must follow the authorised procedure and current specialist advice.",
+  "format": "The existing Contract Management Development Programme combines expert-led development, practical work, and a final application session. Ask Sarah Johnston about current places or a bespoke cohort through the main contact route.",
+  "time": "A bespoke cohort has six 90-minute online development sessions and a three-hour application session, with preparation and practice materials. Ask Sarah Johnston about current cohort availability, future dates, and the timetable for a bespoke group.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public Contract Management Development Programme lists risk, stakeholder co-design, bid evaluation, mobilisation, negotiation, relationships, measures, difficult conversations, social value, and evidence. Detailed exercises and current delivery need confirmation with the programme contact.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/contract-management-development/"
+  ],
+  "faqs": [
+    {
+      "q": "Can we bring live tender submissions?",
+      "a": "Do not assume that is appropriate. Agree confidentiality and purpose with the authorised procurement lead and programme contact first; use a synthetic or historic extract where possible."
+    },
+    {
+      "q": "Will this provide a scoring method?",
+      "a": "This page does not supply or approve a method for a live procurement. The learning can practise evidence and judgement within an agreed exercise; actual evaluation requirements remain with the responsible organisation."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "contract-mobilisation-learning",
+    "contract-risk-and-co-design-learning",
+    "contract-management-development-for-public-services"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

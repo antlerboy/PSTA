@@ -1,0 +1,62 @@
+{
+  "id": "L093",
+  "slug": "learn-from-community-strengths",
+  "title": "Learn to work with community strengths",
+  "category": "Neighbourhood and place",
+  "question": "How can service staff notice community strengths without turning them into unpaid service capacity?",
+  "audience": "Community-facing practitioners and service managers developing a live local inquiry",
+  "problem": "A service account can describe a place mainly through needs and deficits, missing relationships and activity that already matter to people. An assets exercise can make the opposite mistake by treating those relationships as resources the service may recruit. This application helps participants inquire into strengths and context while examining their own purpose and authority. It is for staff able to work through appropriate local relationships, hear what people want to protect, and avoid promising a programme of community development from a classroom exercise.",
+  "outcomes": [
+    "Describe a community strength in its own setting and identify whose account supports that description.",
+    "Distinguish an existing relationship or practice from an assumption about its availability to services.",
+    "Develop a small inquiry or invitation that respects local purpose and tests a service assumption."
+  ],
+  "content": [
+    {
+      "title": "Examine the service’s account",
+      "description": "Identify where a problem description overlooks existing relationships, practices, or examples of better experience."
+    },
+    {
+      "title": "Inquire into what already works",
+      "description": "Use strengths-oriented questions to learn what sustains a useful local practice and what might damage it."
+    },
+    {
+      "title": "Test a respectful next step",
+      "description": "Design an invitation or service adjustment with clear limits, consent, and feedback to those involved."
+    }
+  ],
+  "artefact": "A strengths inquiry and a bounded next-step proposal that records local purpose and limits.",
+  "application": "Start with a question staff are authorised to explore through existing relationships. Ask what people value about an activity or connection before considering its relevance to a service aim. Check the account with those involved and retain differences in interpretation. Use a small agreed next step to test a service assumption, then review who benefited, who carried extra work, and whether the activity’s own purpose was respected in practice.",
+  "prerequisites": "A suitable local inquiry, appropriate community relationships, and willingness to examine the service’s own assumptions.",
+  "proof": "Leading Transformation includes strengths, community assets, co-production, and Positive Deviance. Local examples, permissions, and materials require cohort-specific agreement.",
+  "faqs": [
+    {
+      "q": "Will this give us a community assets database?",
+      "a": "A directory may be useful in some settings, but it cannot establish the meaning or availability of relationships. This learning application develops inquiry and judgement; a maintained database or wider community research project would need a separate scope."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Help service staff inquire into community strengths and local purpose. Discuss respectful participation and a practical workplace learning route with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-convene-neighbourhood-work",
+    "learn-to-design-co-production",
+    "learn-to-design-relational-services"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "L060",
+  "slug": "citizen-perspective-in-transformation-learning",
+  "title": "Learn to scrutinise citizen evidence in transformation proposals",
+  "description": "Help sponsors examine how existing citizen evidence supports a transformation proposal. Compare accounts, omissions, and implications before authorising change.",
+  "category": "Systems and leadership",
+  "question": "How should a sponsor judge the citizen evidence used to justify a transformation proposal?",
+  "audience": "Transformation sponsors and decision makers reviewing existing citizen evidence before authorising a proposal.",
+  "problem": "A transformation proposal can claim to reflect citizen experience while drawing on a narrow or dated set of accounts. A sponsor needs to understand what that evidence supports, whose experience is absent, and how the proposed change follows from it. This learning focus concerns critical use of existing insight at an authorisation decision. It develops the sponsor’s judgement without asking them to design a new field inquiry or treating the presence of a quotation in a business case as evidence that the proposal serves people’s purposes.",
+  "outcomes": [
+    "Identify the citizen purpose and evidence used to justify a proposal.",
+    "Explain whose experience the existing evidence covers and what its limits mean.",
+    "Record a reasoned authorisation question, condition, or request for further evidence."
+  ],
+  "content": [
+    {
+      "title": "Trace the claim",
+      "description": "Follow a proposal’s statement about citizen experience to the evidence and interpretation behind it."
+    },
+    {
+      "title": "Examine coverage and omissions",
+      "description": "Compare whose experience is represented, when it was gathered, and which accounts might challenge the conclusion."
+    },
+    {
+      "title": "Prepare the sponsor decision",
+      "description": "State what the evidence justifies and what should be clarified before the proposal proceeds."
+    }
+  ],
+  "artefact": "A sponsor’s citizen-evidence scrutiny note for a transformation authorisation decision.",
+  "application": "Bring a proposal and the existing citizen evidence its owner is authorised to share. Examine the chain from experience to interpretation to recommended action, and ask the decision owner what would change the recommendation. Use the resulting note in the sponsor discussion, recording any condition or additional evidence required. This application develops the quality of authorisation; it does not collect new resident information or replace the people responsible for designing and conducting further engagement.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes the citizen perspective and insight. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Does the programme supply resident data or recruitment?",
+      "a": "That isn’t assumed. Evidence, engagement, permissions, and any additional support need explicit agreement."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a sponsor’s citizen-evidence scrutiny note for a transformation authorisation decision. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "behavioural-insight-for-change-leads",
+    "service-perspective-in-transformation-learning",
+    "integrating-five-perspectives-in-transformation"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "source_checked_on": "2026-12-01",
+  "publication_approved_on": "2026-12-02"
+}

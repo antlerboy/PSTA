@@ -1,0 +1,61 @@
+{
+  "id": "L013",
+  "slug": "commissioning-innovation-experiments",
+  "title": "Learn to test a proposed commissioning change",
+  "description": "Learn to test commissioning ideas in practice. Discuss a workplace experiment, learning outcomes, and an appropriate programme with the PSTA.",
+  "category": "Outcomes and evidence",
+  "question": "How can commissioners and providers test a proposed change in meeting need before a wider commitment?",
+  "audience": "Commissioners preparing an agreed test of a change in provision with the providers or partners needed to make it possible.",
+  "problem": "A commissioning idea can sound convincing before anyone has tried it with the people and organisations affected. Moving directly from the idea to a large specification can lock in assumptions that a smaller inquiry would have exposed. This learning application helps participants choose a bounded change, decide what they need to observe, and learn from what happens. Bring a real question with enough room for a practical test. The sponsor must agree authority, access, and constraints before any workplace experiment begins.",
+  "outcomes": [
+    "State a testable assumption behind one commissioning idea.",
+    "Design a bounded test with evidence criteria and a review point.",
+    "Use observations to justify continuing, changing, or stopping the proposed approach."
+  ],
+  "content": [
+    {
+      "title": "Expose the assumption",
+      "description": "Describe how the idea is expected to help and identify the part of that explanation with the weakest evidence."
+    },
+    {
+      "title": "Design a small test",
+      "description": "Choose a change that can answer a useful question within the permissions, resources, and relationships available."
+    },
+    {
+      "title": "Review what happened",
+      "description": "Compare observations with expectations, including effects the group did not intend, and decide what the evidence supports."
+    }
+  ],
+  "artefact": "A commissioning test agreement linking a provision assumption, partner contributions, evidence, and a next commissioning decision.",
+  "application": "Use a proposed change in how need is met and identify the providers, partners, and people whose contributions the test would require. Agree the purpose, boundaries, and organisational permissions before acting. Bring the findings to the commissioning learning group and distinguish what they imply for a future commissioning choice from what they cannot establish. The application concerns commissioning judgement and partner commitments; it differs from building a service representation or running a team’s operational experiment.",
+  "format": "This application can be discussed within the existing commissioning and innovation programme: facilitated challenge groups, practical exercises, mapping, peer challenge, and work between sessions. A final cohort design and fee need agreement.",
+  "time": "Three facilitated programme days with light activity over about two months. In-person, virtual, or blended delivery is publicly described; confirm the actual arrangement.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public commissioning and innovation programme describes field inquiry, systems mapping, citizen outcomes, evidence, experiments, and authority across its three days. These topics support this enquiry, without establishing a separate bookable course.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-and-innovation/"
+  ],
+  "faqs": [
+    {
+      "q": "Must we already have a solution?",
+      "a": "No. A question about a repeated difficulty may be a better starting point. Participants can use inquiry and design work to identify a small change worth trying."
+    },
+    {
+      "q": "Is an experiment automatically safe because it is small?",
+      "a": "No. Size alone does not establish permission or acceptable consequences. Agree the people affected, constraints, oversight, and stop conditions through your organisation before trying the change."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "citizen-insight-for-commissioners",
+    "commissioning-systems-mapping-learning",
+    "action-learning-for-commissioners"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "source_checked_on": "2026-12-01",
+  "publication_approved_on": "2026-12-02"
+}

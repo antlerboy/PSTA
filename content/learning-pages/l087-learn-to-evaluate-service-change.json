@@ -1,0 +1,62 @@
+{
+  "id": "L087",
+  "slug": "learn-to-evaluate-service-change",
+  "title": "Learn to evaluate service change",
+  "category": "Evaluation and follow-through",
+  "question": "How can participants judge what a service change achieved and what remains uncertain?",
+  "audience": "Change leads and sponsors planning proportionate evaluation alongside live work",
+  "problem": "Evaluation can be left until a programme ends, when the original question, starting conditions, and reasons for decisions are difficult to reconstruct. A positive story then stands in for evidence. This application helps participants connect purpose, observations, learning, and judgement from the start. It is for a team that can keep a working record, seek different accounts of the change, and discuss what the evidence can support without treating every improvement as caused by the intervention.",
+  "outcomes": [
+    "Connect an evaluation question to the purpose, decisions, and people affected by a change.",
+    "Distinguish a change in a measure from evidence about why it changed.",
+    "Present findings with limitations and explain their implication for the next decision."
+  ],
+  "content": [
+    {
+      "title": "Plan the judgement",
+      "description": "Identify what the sponsor needs to decide and what evidence would make that judgement better informed."
+    },
+    {
+      "title": "Gather contrasting evidence",
+      "description": "Compare records, experience, and cases that challenge the expected account of the change."
+    },
+    {
+      "title": "Write the findings",
+      "description": "Separate observations, explanation, limitations, and recommended action in a concise evaluation note."
+    }
+  ],
+  "artefact": "A proportionate evaluation plan and findings structure linked to a real service decision.",
+  "application": "Choose evaluation questions while the team can still collect useful starting evidence. Agree how the inquiry will include people who experience the work differently and how information will be handled. As tests proceed, preserve changes to the design and the reasons for them. At review, examine alternative explanations and evidence gaps. Use the findings to inform continuation, adaptation, or a separate evaluation where the sponsor needs stronger assurance than the learning record can provide.",
+  "prerequisites": "A live change, a named evaluation decision, and access to proportionate evidence and relevant perspectives.",
+  "proof": "The team route keeps decisions and findings that can inform a separate evaluation. Leading Transformation includes delivering, evaluating, and embedding change.",
+  "faqs": [
+    {
+      "q": "Does the programme provide independent impact evaluation?",
+      "a": "The learning record can support evaluation, but participants are involved in the work they examine. Independent impact evaluation, causal assurance, or an external evaluation report needs a separately agreed design, evidence base, and role."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Learn to connect service change, evidence, and evaluation decisions. Discuss a proportionate learning application and its evidence limits with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-review-test-evidence",
+    "learn-to-use-measures-for-learning",
+    "learn-to-embed-change-over-one-hundred-days"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

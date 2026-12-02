@@ -1,0 +1,62 @@
+{
+  "id": "L096",
+  "slug": "learn-to-improve-decision-escalation",
+  "title": "Learn to improve decision escalation",
+  "category": "Governance and decisions",
+  "question": "How can teams raise a decision they cannot make without losing responsibility for the work?",
+  "audience": "Operational managers, programme leads, and sponsors facing repeated escalations",
+  "problem": "Escalation can mean passing a problem upwards, copying more people into an email, or waiting for a meeting that has no clearer authority. The original team may lose contact with the issue while senior colleagues receive a request they cannot answer. This application develops a practical escalation routine around a recurring situation. It is for people who can examine the decision, evidence, and responsibility on both sides and test a clearer working agreement with the relevant sponsor.",
+  "outcomes": [
+    "Distinguish an information update, a request for help, and a decision requiring different authority.",
+    "Present an escalation with evidence, options, consequences, and a clear decision request.",
+    "Agree how the decision returns to the work and how unresolved cases are reviewed."
+  ],
+  "content": [
+    {
+      "title": "Reconstruct an escalation",
+      "description": "Follow a recent issue and identify where authority, information, ownership, or response was unclear."
+    },
+    {
+      "title": "Prepare the decision request",
+      "description": "State what the team has tried, what it cannot decide, and the consequences of delay."
+    },
+    {
+      "title": "Rehearse the return",
+      "description": "Practise how the receiving role responds and how the team resumes action with a recorded decision."
+    }
+  ],
+  "artefact": "An escalation working agreement and a rehearsed decision request for a recurring service situation.",
+  "application": "Choose a pattern that staff and sponsors recognise rather than invent a new reporting channel. Test the proposed request with the person expected to receive it and ask what they need to decide. Use the agreement on a bounded live issue, then review the elapsed time, clarity of response, and effect on responsibility. Record issues that reveal a wider authority gap so they can go through the existing governance route.",
+  "prerequisites": "A recurring decision difficulty and participation from both the escalating and receiving roles.",
+  "proof": "The team route includes sponsor decisions and reviews. The curriculum covers responsibility, authority, coordination, and organisational viability.",
+  "faqs": [
+    {
+      "q": "Should every difficult decision go to the sponsor?",
+      "a": "The application helps distinguish what the team can decide from what requires another authority. Escalating every uncertainty can create new delay; leaving a decision with someone lacking authority can do the same. The working agreement needs to fit the actual roles."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Learn to raise decisions clearly and return them to the work. Discuss evidence, authority, sponsor response, and practical escalation learning with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learning-through-shadow-consulting",
+    "sponsor-transformation-learning",
+    "learn-cross-boundary-governance"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

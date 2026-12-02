@@ -1,0 +1,60 @@
+{
+  "id": "L024",
+  "slug": "contract-performance-measures-learning",
+  "title": "Choose useful measures for contract reviews",
+  "description": "Learn to choose useful measures for contract reviews. Discuss evidence, practical learning, and programme fit with the PSTA.",
+  "category": "Contract management",
+  "question": "What should we measure in a public-service contract?",
+  "audience": "Contract managers and commissioners examining the information used to review a current service relationship.",
+  "problem": "A contract review can accumulate reporting without making decisions clearer. The measures may describe activity while the service purpose, people’s experience, and the provider’s practical constraints remain elsewhere in the discussion. This learning application helps a contract manager examine what a selected measure is for, what it can support, and how it shapes behaviour. Bring a small authorised example. The work supports learning about evidence and judgement within the published contract-management programme, rather than promising a complete replacement performance framework.",
+  "outcomes": [
+    "Explain the decision a proposed contract measure is meant to support.",
+    "Identify what that measure misses and how it might affect behaviour.",
+    "Draft a review question or measure with an explicit evidence limit."
+  ],
+  "content": [
+    {
+      "title": "Start with a decision",
+      "description": "Identify a real review decision and ask what information would help the parties make it responsibly."
+    },
+    {
+      "title": "Inspect a measure",
+      "description": "Trace how the measure is produced, what it counts, and whether a good result can coexist with an unhelpful service experience."
+    },
+    {
+      "title": "Revise the review",
+      "description": "Develop a clearer question or measure and state how the parties would use it, including the limits of interpretation."
+    }
+  ],
+  "artefact": "A contract-measure critique and a revised evidence question for a review.",
+  "application": "Test the revised question with a delivery colleague and the authorised contract owner. Ask whether the evidence is available, timely, proportionate, and relevant to a decision. Consider whether a change would create extra work or alter incentives. Use your organisation’s process for any contractual amendment. The learning does not validate a dataset or remove existing reporting obligations; it helps the participant make a more explicit, evidence-based case for a change.",
+  "format": "The existing Contract Management Development Programme combines expert-led development, practical work, and a final application session. Ask Sarah Johnston about current places or a bespoke cohort through the main contact route.",
+  "time": "A bespoke cohort has six 90-minute online development sessions and a three-hour application session, with preparation and practice materials. Ask Sarah Johnston about current cohort availability, future dates, and the timetable for a bespoke group.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public Contract Management Development Programme lists risk, stakeholder co-design, bid evaluation, mobilisation, negotiation, relationships, measures, difficult conversations, social value, and evidence. Detailed exercises and current delivery need confirmation with the programme contact.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/contract-management-development/"
+  ],
+  "faqs": [
+    {
+      "q": "Will we receive standard indicators?",
+      "a": "The application begins with your service purpose and decision. A standard list may miss the context or encourage unhelpful behaviour. Discuss any sector-specific content separately rather than assuming a universal indicator set."
+    },
+    {
+      "q": "Can we stop collecting a measure after the course?",
+      "a": "Only through the relevant authorised process. Check contractual, statutory, and organisational requirements and the effect on other users of the information before changing collection or reporting."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "performance-framework-commissioning-simulation",
+    "learning-outcomes-based-commissioning",
+    "contract-evidence-for-future-commissioning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

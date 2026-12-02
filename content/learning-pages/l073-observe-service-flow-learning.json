@@ -1,0 +1,62 @@
+{
+  "id": "L073",
+  "slug": "observe-service-flow-learning",
+  "title": "Learn to observe how service work flows",
+  "category": "Service flow",
+  "question": "How can our team see the work behind a service process map?",
+  "audience": "Managers and practitioners who can observe a service together",
+  "problem": "A process map may describe the expected route while actual work depends on interruptions, judgement, informal help, and repeated checks. Staff know parts of that reality, but a diagram made away from the work can miss it. This application develops observation and inquiry around a real service. It helps a team compare the formal process with what happens, respect the people doing the work, and identify one practical question to test rather than rushing from a map to a redesign.",
+  "outcomes": [
+    "Distinguish the documented process from observed work, including exceptions and informal coordination.",
+    "Identify waiting, repeat handling, and useful judgement in a specific service sequence.",
+    "Explain a proposed test using observations and alternative explanations rather than a diagram alone."
+  ],
+  "content": [
+    {
+      "title": "Observe with a purpose",
+      "description": "Agree a question and observation boundaries with colleagues before following a piece of work."
+    },
+    {
+      "title": "Compare accounts",
+      "description": "Bring together the formal route, staff explanations, and the experience of the person using the service."
+    },
+    {
+      "title": "Develop an A3 inquiry",
+      "description": "Summarise the problem, current evidence, hypothesis, test, and next review in a compact working record."
+    }
+  ],
+  "artefact": "An observation-based flow account and A3 inquiry for one service question.",
+  "application": "Choose a manageable service sequence and arrange observation with the people responsible for it. Record the work and context without turning staff into a ranking exercise. Use the findings to challenge the team’s first explanation, then test one change with clear limits. At review, examine whether the account still explains what happened and whether the test improved a useful result or merely moved effort out of sight.",
+  "prerequisites": "Access to observe actual work, staff agreement, and a live service question.",
+  "proof": "Leading Transformation includes service design, lean, flow, A3 inquiry, and operational tools, applied with respect for those doing the work.",
+  "faqs": [
+    {
+      "q": "Do we need specialist mapping software?",
+      "a": "The inquiry needs a usable account of work and evidence. Discuss existing tools and access arrangements with the PSTA; this application does not depend on buying a new mapping platform or promise a software licence."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Learn to observe the work behind a service process and frame a useful flow inquiry. Discuss applied team learning and workplace practice with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "understand-avoidable-demand-learning",
+    "improve-service-handovers-learning",
+    "learn-to-choose-change-methods"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

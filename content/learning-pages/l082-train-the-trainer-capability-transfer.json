@@ -1,0 +1,62 @@
+{
+  "id": "L082",
+  "slug": "train-the-trainer-capability-transfer",
+  "title": "Develop people who can teach transformation practice",
+  "category": "Capability transfer",
+  "question": "How can our organisation develop people who can help colleagues learn transformation practice?",
+  "audience": "Learning sponsors and experienced practitioners considering internal teaching or facilitation as part of an organisational academy.",
+  "problem": "An organisation may want learning to continue after an external programme ends, but assigning participants to teach the materials is not enough. They need suitable experience, opportunities to practise teaching, feedback, permitted materials, and an agreed boundary to what they can offer. The public Transformation Academies page lists train-the-trainer work as one possible format. This enquiry helps a sponsor define a responsible capability-transfer requirement without assuming that attendance confers teaching competence, a licence, accreditation, or the right to reproduce course content.",
+  "outcomes": [
+    "Define the internal teaching practice, audience, and limits the organisation wants to develop.",
+    "Prepare a teaching-practice plan with feedback and evidence of participant understanding.",
+    "Identify the materials, permissions, continuing support, and quality review needed before internal use."
+  ],
+  "content": [
+    {
+      "title": "Specify the teaching task",
+      "description": "Choose an actual topic and learner need, and state the experience an internal practitioner would require to teach it responsibly."
+    },
+    {
+      "title": "Practise and receive feedback",
+      "description": "Design a bounded teaching rehearsal that allows peers or agreed faculty to examine explanation, participation, and learner application."
+    },
+    {
+      "title": "Agree ongoing use",
+      "description": "Clarify materials rights, version control, support, and what the organisation must review before repeating the learning internally."
+    }
+  ],
+  "artefact": "A capability-transfer brief and proposed teaching-practice and materials-permission plan.",
+  "application": "Identify the work colleagues need to learn and the practitioners who may be suited to support it. Discuss the requirement with the PSTA before copying or adapting any teaching material. Agree a practice and feedback process, the permitted scope of internal use, and how quality will be reviewed after the programme. Keep the proposed teaching record distinct from a licence or qualification. No right to train others, certify learners, or reuse proprietary material follows from completing a learning package.",
+  "prerequisites": "A defined internal learning need, practitioners with relevant experience, and a sponsor prepared to agree teaching boundaries, materials permissions, support, and review.",
+  "proof": "The public Transformation Academies page names train-the-trainer work and capability transfer. It does not establish a trainer qualification, a licence to reproduce materials, or automatic approval to teach another provider’s methods.",
+  "faqs": [
+    {
+      "q": "Does attending a programme authorise us to teach its materials?",
+      "a": "No. Confirm ownership, permitted use, adaptation, copying, and teaching arrangements explicitly before any internal reuse. The learning and the rights agreement are separate requirements."
+    },
+    {
+      "q": "Will participants become accredited trainers?",
+      "a": "No trainer accreditation is promised here. Any assessment, recognition, or permission to represent a method or organisation must be agreed and verified for the specific provision."
+    },
+    {
+      "q": "Can this help learning continue after the external programme?",
+      "a": "That is the proposed purpose. A useful design specifies who will support internal learners, how teaching will be practised and reviewed, what materials can be used, and what continuing support is actually included."
+    }
+  ],
+  "description": "Explore train-the-trainer work within a transformation academy. Agree teaching scope, materials rights, practice, feedback, and support with the PSTA.",
+  "format": "Train-the-trainer work is a listed option within Transformation Academies. The teaching rehearsal, feedback, and transfer arrangements described here are proposed for an agreed organisational design. The PSTA must confirm faculty, materials rights, support, assessment if any, and the permitted scope of internal use before booking.",
+  "time": "Agree preparation, teaching practice, feedback, and ongoing support time against the actual teaching task.",
+  "source_urls": [
+    "https://publicservicetransformation.org/transformation-academies/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "commission-organisational-transformation-academy",
+    "transformation-development-pathway",
+    "learn-to-design-facilitation"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

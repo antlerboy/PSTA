@@ -1,0 +1,61 @@
+{
+  "id": "L048",
+  "slug": "four-dynamics-and-role-learning",
+  "title": "Learning about roles and relationships through the Four Dynamics",
+  "description": "Explore role tensions through the Four Dynamics within Leading Transformation. Agree the materials, teaching, and a practical organisational inquiry with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How can we examine role tensions without reducing them to individual behaviour?",
+  "audience": "Managers and transformation leads reconsidering roles, authority, and organisational relationships.",
+  "problem": "A recurring disagreement can be explained as a personality problem before anyone examines what the roles ask people to do. Leading Transformation introduces the Four Dynamics and later applies them to organisation design. This proposed focus would use the agreed method to examine a bounded role relationship, its authority, and the expectations surrounding it. Participants must compare their interpretation with the people involved. The work avoids diagnosing colleagues from a label or treating a framework as proof of their motives.",
+  "outcomes": [
+    "Describe a recurring role tension using observed interactions.",
+    "Apply the agreed Four Dynamics materials to generate design questions.",
+    "Prepare a revised role agreement that those involved can challenge."
+  ],
+  "content": [
+    {
+      "title": "Describe the relationship",
+      "description": "Separate what the roles require from the intentions you attribute to their holders."
+    },
+    {
+      "title": "Use the method",
+      "description": "Apply confirmed teaching materials to question authority, expectations, and the work between roles."
+    },
+    {
+      "title": "Check the agreement",
+      "description": "Discuss a proposed change with the people who would have to use it."
+    }
+  ],
+  "artefact": "A role-relationship inquiry and a draft agreement for review.",
+  "application": "Choose a role relationship that can be examined with the knowledge and consent of those involved. Use examples of work rather than judgements about personality, and compare your account with theirs. The resulting agreement may clarify expectations, escalation, or a dependency that needs a manager’s decision. It remains a proposal until the appropriate authority agrees it. Confirm the method materials and faculty before booking this depth topic.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes the Four Dynamics and organisation design. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Can participants use this to diagnose another person?",
+      "a": "The proposed learning examines work and role relationships; it doesn’t provide a personal diagnostic assessment."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a role-relationship inquiry and a draft agreement for review. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "viable-system-model-learning",
+    "decision-autonomy-and-coordination",
+    "management-perspective-in-transformation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

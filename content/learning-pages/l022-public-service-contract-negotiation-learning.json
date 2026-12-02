@@ -1,0 +1,60 @@
+{
+  "id": "L022",
+  "slug": "public-service-contract-negotiation-learning",
+  "title": "Practise public-service contract negotiation",
+  "description": "Explore practise public-service contract negotiation through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Contract management",
+  "question": "How do I practise negotiating with a public-service provider?",
+  "audience": "Contract managers and commissioners preparing a negotiation within an existing or proposed service relationship.",
+  "problem": "A negotiation can be approached as a contest over a position before the participants have clarified what they can decide, what the evidence supports, or what the service needs. Preparation must connect the formal responsibilities with the relationship and practical consequences. This learning application gives a contract manager a question to prepare and an exchange to rehearse. It sits within the existing programme’s published negotiation topic. It does not provide legal advice or imply that a participant is authorised to vary contractual terms.",
+  "outcomes": [
+    "Prepare a negotiation brief with purpose, evidence, constraints, and decision rights.",
+    "Rehearse questions that test a provider’s position and your own assumptions.",
+    "Record a possible agreement and the approvals it would require."
+  ],
+  "content": [
+    {
+      "title": "Prepare the ground",
+      "description": "State what needs to change, what evidence supports the request, and where your authority to agree terms begins and ends."
+    },
+    {
+      "title": "Practise the exchange",
+      "description": "Rehearse the conversation with a peer taking a provider role, and examine the questions that open or close useful inquiry."
+    },
+    {
+      "title": "Check the agreement",
+      "description": "Write what the parties appear to have agreed, what remains disputed, and what must be confirmed before any commitment."
+    }
+  ],
+  "artefact": "A negotiation preparation brief and a rehearsed conversation record.",
+  "application": "Use the brief with the person who owns the negotiation or approval before entering a live discussion. Revise it when a provider supplies information that changes the situation. Keep a record of commitments and avoid treating an informal understanding as an authorised contract change. The learning can support preparation and judgement, but the actual negotiation remains subject to the organisation’s contract, procurement, financial, and legal arrangements.",
+  "format": "The existing Contract Management Development Programme combines expert-led development, practical work, and a final application session. Ask Sarah Johnston about current places or a bespoke cohort through the main contact route.",
+  "time": "A bespoke cohort has six 90-minute online development sessions and a three-hour application session, with preparation and practice materials. Ask Sarah Johnston about current cohort availability, future dates, and the timetable for a bespoke group.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public Contract Management Development Programme lists risk, stakeholder co-design, bid evaluation, mobilisation, negotiation, relationships, measures, difficult conversations, social value, and evidence. Detailed exercises and current delivery need confirmation with the programme contact.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/contract-management-development/"
+  ],
+  "faqs": [
+    {
+      "q": "Will we work on our actual negotiation?",
+      "a": "An authorised, appropriately redacted question can support practical learning. Agree what can be discussed and whether rehearsal should use a synthetic case to avoid disclosing sensitive terms or positions."
+    },
+    {
+      "q": "Does the programme certify negotiation competence?",
+      "a": "No specific qualification or competence guarantee is established by this page. It describes an application within the published contract-management learning; confirm any assessment or certificate separately."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "commissioner-provider-relationship-skills",
+    "poor-contract-performance-conversations",
+    "contract-risk-and-co-design-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

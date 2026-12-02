@@ -1,0 +1,62 @@
+{
+  "id": "L098",
+  "slug": "learn-through-transformation-simulation",
+  "title": "Learn through a transformation simulation",
+  "category": "Learning practice",
+  "question": "How can a team rehearse its change judgement before the next difficult situation?",
+  "audience": "Teams bringing several strands of transformation learning together",
+  "problem": "Participants may understand separate methods yet struggle to choose what to notice or do when a service situation changes. A simulation can make those choices discussable, provided it has a useful purpose and a careful review. This application brings a team’s learning into an agreed scenario. It is suited to people willing to examine decisions, relationships, and assumptions during practice, rather than treat a simulation score as proof that they are ready for every situation they may face.",
+  "outcomes": [
+    "Explain the purpose and limits of a simulation drawn from relevant service work.",
+    "Make and record decisions using evidence, role responsibility, and an explicit view of the situation.",
+    "Use the debrief to identify a change in practice and a next workplace learning action."
+  ],
+  "content": [
+    {
+      "title": "Agree the scenario",
+      "description": "Select a situation that tests relevant judgement without exposing confidential cases or pretending to predict events."
+    },
+    {
+      "title": "Rehearse decisions and interactions",
+      "description": "Work through the scenario, recording information, assumptions, responsibility, and choices as conditions change."
+    },
+    {
+      "title": "Debrief into practice",
+      "description": "Compare accounts of what happened and choose a workplace action or inquiry to follow the rehearsal."
+    }
+  ],
+  "artefact": "A scenario decision record, reflective debrief, and a practical follow-through action.",
+  "application": "Agree the learning purpose and scenario with the PSTA and sponsor before choosing the format. Use synthetic or suitably protected information so the team can practise responsibly. During the exercise, record decisions and the reasoning participants are prepared to share. In the debrief, compare different accounts and distinguish the simulation’s conditions from real work. Carry one practical change into the team’s next test or hundred-day plan and review what happens.",
+  "prerequisites": "Relevant prior learning, agreed participation, and a scenario that fits the team’s responsibilities and access.",
+  "proof": "Leading Transformation concludes with integration and simulation, followed by a hundred-day plan. Scenario, materials, facilitation, and time require agreement for the cohort.",
+  "faqs": [
+    {
+      "q": "Is the simulation an assessment or qualification?",
+      "a": "This page proposes a learning application. It does not establish an assessment standard or promise a qualification. Agree any assessment purpose, criteria, materials, and recognition explicitly before booking rather than infer them from the use of simulation."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Bring transformation learning together through a relevant simulation. Discuss the scenario, decisions, debrief, and workplace follow-through with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-embed-change-over-one-hundred-days",
+    "learn-to-choose-change-methods",
+    "scope-live-transformation-challenge"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

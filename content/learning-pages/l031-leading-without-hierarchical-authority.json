@@ -1,0 +1,62 @@
+{
+  "id": "L031",
+  "slug": "leading-without-hierarchical-authority",
+  "title": "Learning to lead without hierarchical authority",
+  "description": "Develop your practice in leading change across reporting lines. Prepare a dependency map and working agreement through an agreed learning programme with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How can I lead an internal change when colleagues answer to different managers?",
+  "audience": "Internal programme leads and managers whose change needs contributions from several teams with separate reporting lines.",
+  "problem": "An internal programme asks you to lead a change, but the colleagues needed to make it happen answer to different managers. Meetings produce attendance while workload and priority decisions return to separate teams. This proposed focus examines how you can secure a useful internal contribution agreement. Participants trace a real dependency, the authority each manager retains, and the information needed to coordinate the work. Stronger personal influence is not assumed to overcome an unresolved conflict about priorities or capacity.",
+  "outcomes": [
+    "Distinguish three decisions you can take, negotiate, or only influence.",
+    "Prepare an agreement naming each party’s contribution and limits.",
+    "Review one conversation for evidence of commitment or unresolved disagreement."
+  ],
+  "content": [
+    {
+      "title": "Trace a dependency",
+      "description": "Follow one blocked change through the people and permissions required to move it."
+    },
+    {
+      "title": "Rehearse an invitation",
+      "description": "Practise inviting a colleague around a decision they have a reason to help make."
+    },
+    {
+      "title": "Check an agreement",
+      "description": "Compare what each person heard, promised, and remains free to decline."
+    }
+  ],
+  "artefact": "An internal team-dependency map and a contribution agreement for one cross-team change.",
+  "application": "Bring an internal change that needs contributions from at least two reporting lines. Prepare a conversation with the relevant colleagues and managers, then record the responsibilities, time, and decision limits actually agreed. Review whether that arrangement changed the next piece of work and where a priority conflict remains for management. The application develops coordination within the organisation; it is distinct from negotiating a commissioning change with external providers or forming a cross-organisational leadership cohort.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes distributed leadership and convening across organisations. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Will this change our managers’ formal decision rights?",
+      "a": "No. The learning helps participants prepare internal contribution and coordination agreements. Any formal change to authority remains an organisational decision."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is an internal team-dependency map and a contribution agreement for one cross-team change. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "holding-competing-perspectives",
+    "power-and-political-sponsorship",
+    "cross-organisation-leadership-cohort"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "source_checked_on": "2026-12-01",
+  "publication_approved_on": "2026-12-02"
+}

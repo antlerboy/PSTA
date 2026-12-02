@@ -1,0 +1,61 @@
+{
+  "id": "L056",
+  "slug": "selecting-leading-transformation-modules",
+  "title": "Selecting Leading Transformation modules for a real need",
+  "description": "Choose Leading Transformation modules around the work participants need to do. Compare the sequence, current materials, support, and application with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "Which modules should we choose for the change our people are doing?",
+  "audience": "Learning sponsors comparing parts of the published twenty-four-module curriculum.",
+  "problem": "A curriculum list makes it easy to choose familiar topics and harder to see what a participant needs next. A team may request a method when the unresolved question concerns purpose, authority, or citizen experience. This proposed learning-design focus helps a sponsor make a reasoned selection from Leading Transformation. It connects each proposed module to the participant’s work, checks the dependencies between topics, and asks what facilitated support is needed. Published curriculum coverage doesn’t itself confirm that every revised material is ready.",
+  "outcomes": [
+    "Connect each selected module to a specific work question.",
+    "Identify preparation or dependencies that affect the selection.",
+    "Specify the application and support needed to use the modules."
+  ],
+  "content": [
+    {
+      "title": "Start from the work",
+      "description": "Describe what participants need to decide or do before choosing module titles."
+    },
+    {
+      "title": "Compare a sequence",
+      "description": "Check how the proposed topics build on one another and where a gap remains."
+    },
+    {
+      "title": "Confirm delivery",
+      "description": "Ask which materials and support are available for the proposed selection."
+    }
+  ],
+  "artefact": "A reasoned module selection with applications and delivery questions.",
+  "application": "Choose a small number of actual participant challenges and use them to compare the proposed module sequence. Discuss the result with the PSTA and confirm current materials, facilitation, timing, and access before booking. Keep a reason for each choice so the sponsor can review whether the learning addressed the need. The application is a better learning decision, rather than a claim that completing more modules automatically produces greater capability.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes the published twenty-four-module curriculum. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Are all twenty-four revised modules guaranteed ready for delivery?",
+      "a": "No. Current materials and the delivery mix must be confirmed for the agreed package or cohort."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a reasoned module selection with applications and delivery questions. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "individual-leading-transformation-package",
+    "transformation-development-pathway",
+    "integrating-five-perspectives-in-transformation"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

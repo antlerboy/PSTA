@@ -1,0 +1,62 @@
+{
+  "id": "L080",
+  "slug": "commission-organisational-transformation-academy",
+  "title": "Commission a transformation academy for your organisation",
+  "category": "Organisational learning",
+  "question": "When do we need an organisational transformation academy rather than a set of separate courses?",
+  "audience": "Organisational sponsors and learning leads who need a sustained cohort developing capability through real transformation projects.",
+  "problem": "An organisation may have several change projects and many people attending training without a clear connection between the two. A transformation academy can provide a common development route, practical application, and sponsor attention over time. The PSTA’s public Transformation Academies page describes that option and several ways of combining learning. This buying application helps a sponsor decide what capability needs to remain in the organisation, who should take part, and which work will let participants demonstrate it before a programme is agreed.",
+  "outcomes": [
+    "Describe the capability needed through the work participants will be responsible for doing.",
+    "Select live projects and a cohort whose learning needs connect to that work.",
+    "Prepare a sponsor brief with application evidence, support, and continuation requirements."
+  ],
+  "content": [
+    {
+      "title": "Define retained capability",
+      "description": "Specify what people should be able to do after the programme and how their work could demonstrate it."
+    },
+    {
+      "title": "Connect projects and learning",
+      "description": "Compare candidate projects with participant responsibility, available evidence, and opportunities to practise together."
+    },
+    {
+      "title": "Agree the organisational contribution",
+      "description": "Set out sponsor decisions, protected time, manager support, and the conditions for applying learning."
+    }
+  ],
+  "artefact": "A brief linking capabilities to projects, participants' inquiry and test records, and a recorded sponsor review of demonstrated learning and continuing support.",
+  "application": "Ask David Mason for an organisational design using the work participants will actually be responsible for. Send the sponsor, capability needs, candidate projects, participant roles, and available time. Agree how managers will support application and what evidence will demonstrate learning. Compare a wider academy with the existing team programme or a focused learning design. If external delivery capacity is required, scope it separately with RedQuadrant or another provider. The academy enquiry should identify what participants need to learn and the work through which they can practise it.",
+  "prerequisites": "A sponsor able to connect learning with live projects, potential participants with application opportunities, and agreement about the capability the organisation needs to retain.",
+  "proof": "The public Transformation Academies page describes organisational learning through live work, a published guide scope, and a range of possible formats. It does not establish current availability of every option or transfer teaching rights.",
+  "faqs": [
+    {
+      "q": "How is this different from the twelve-week team programme?",
+      "a": "The published twelve-week route works with one team of eight to twelve on a change in its own service. This enquiry concerns a broader organisational cohort and live transformation projects. The appropriate design depends on the capability and work, not on buying the longer option."
+    },
+    {
+      "q": "Must we buy the full published guide scope?",
+      "a": "Discuss the capability, available time, and project needs with the PSTA. The public route lists several formats, but a different mix, duration, or cohort size needs an agreed proposal."
+    },
+    {
+      "q": "Does an academy give us a qualification framework?",
+      "a": "No new qualification or progression framework is established by this page. Any recognition, assessment, or permitted teaching use needs explicit, verified agreement."
+    }
+  ],
+  "description": "Plan an organisational transformation academy around live projects. Clarify capability needs, cohort design, support, and review with the PSTA.",
+  "format": "The public Transformation Academies route offers a mix agreed around capability and available time. Its current guide scope is up to 20 participants, six development days, four action-learning sessions, sponsor scoping, and review of live transformation projects. Other listed options include modules, simulations, shadow consulting, and train-the-trainer work; inclusion requires agreement.",
+  "time": "The published guide scope runs over six months. The actual mix, duration, preparation, workplace application, and review time are agreed for the organisation.",
+  "source_urls": [
+    "https://publicservicetransformation.org/transformation-academies/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "selecting-leading-transformation-modules",
+    "transformation-development-pathway",
+    "learn-to-embed-change-over-one-hundred-days"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

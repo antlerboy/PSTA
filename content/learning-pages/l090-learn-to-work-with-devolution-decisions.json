@@ -1,0 +1,62 @@
+{
+  "id": "L090",
+  "slug": "learn-to-work-with-devolution-decisions",
+  "title": "Learn to work with devolution decisions",
+  "category": "LGR and devolution capability",
+  "question": "How can public service leaders examine decisions that cross organisational and place boundaries?",
+  "audience": "Leaders and managers working on an authorised place or devolution-related service question",
+  "problem": "A place ambition can depend on decisions held by several organisations, each with its own responsibilities, evidence, and constraints. Staff may be asked to collaborate without knowing what the group can decide or what must go elsewhere. This application develops practical inquiry around one such decision. It does not assume a particular devolution settlement or governance model. Participants bring their actual arrangements and work on the relationships, information, and authority needed to make a useful next move.",
+  "outcomes": [
+    "Map a real place decision across organisations, responsibilities, and decision routes.",
+    "Distinguish shared inquiry from commitments that require each organisation’s own authority.",
+    "Prepare a practical next-step agreement with evidence needs, responsibilities, and unresolved choices."
+  ],
+  "content": [
+    {
+      "title": "Trace a place decision",
+      "description": "Follow one decision from the service concern to the people and forums able to act."
+    },
+    {
+      "title": "Examine the different accounts",
+      "description": "Compare what each participant understands the purpose, constraints, and scope of collaboration to be."
+    },
+    {
+      "title": "Rehearse a workable agreement",
+      "description": "Practise a conversation that makes commitments, dependencies, and authority limits explicit before action."
+    }
+  ],
+  "artefact": "A cross-boundary decision map and a next-step agreement for an authorised place question.",
+  "application": "Use a service issue that partners are already authorised to discuss. Test the map with the relevant people rather than infer authority from titles or meeting attendance. Ask where information is missing, who experiences the effects, and what each partner can actually commit. Bring the proposed next step through existing decision routes. Record the result and use it to revise the team’s understanding of how the place work operates.",
+  "prerequisites": "A current place question, relevant organisational participation, and clarity about each participant’s mandate.",
+  "proof": "The public Devolution Academy covers shared outcomes, convening, governance, relationships, commissioning, and practical use of new powers and responsibilities. The proposed decision application requires an agreed design based on the participants’ actual arrangements.",
+  "faqs": [
+    {
+      "q": "Will this explain the legal powers of our settlement?",
+      "a": "Participants should bring the verified arrangements for their own setting. The learning focuses on inquiry and decision practice. Legal interpretation, constitutional advice, and formal delegation decisions need the relevant authorities and specialists; no settlement terms are asserted here."
+    },
+    {
+      "q": "Which existing programme would we discuss?",
+      "a": "Discuss the Devolution Academy with the PSTA, bringing the shared responsibility, participant roles, sponsor, and verified arrangements for the place. Confirm materials, faculty, format, timing, and fee before booking."
+    },
+    {
+      "q": "What time is publicly described?",
+      "a": "The guide scope lists four development days and three action-learning sessions with sponsor scoping. Agree the overall duration and preparation and application time for the actual cohort."
+    }
+  ],
+  "description": "Examine decisions that cross organisational and place boundaries. Discuss learning about mandates, evidence, relationships, and practical action with the PSTA.",
+  "format": "Discuss this decision-practice application within the existing Devolution Academy. The public guide scope is up to 20 participants, four development days, three action-learning sessions, and sponsor scoping around shared responsibilities and place-based work. Confirm the cohort design, materials, faculty, and written proposal before booking.",
+  "time": "Agree the dates, overall duration, preparation, and application commitment for the cohort. The published outline lists four development days and three action-learning sessions; no twelve-week duration is specified.",
+  "source_urls": [
+    "https://publicservicetransformation.org/devolution-academy/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-cross-boundary-governance",
+    "learn-to-convene-neighbourhood-work",
+    "learn-to-improve-decision-escalation"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

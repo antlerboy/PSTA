@@ -1,0 +1,60 @@
+{
+  "id": "L028",
+  "slug": "social-value-and-contract-outcomes-learning",
+  "title": "Examine value and outcomes in contract reviews",
+  "description": "Explore examine value and outcomes in contract reviews through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Contract management",
+  "question": "How do we connect social value, outcomes, and value for money in contract reviews?",
+  "audience": "Contract managers and commissioners who need to examine claims about what a service contributes.",
+  "problem": "A contract review can contain several accounts of value that do not quite meet: a price comparison, reported activity, a social-value statement, and a claim about improved outcomes. Adding them together can conceal different definitions, evidence, and assumptions. This learning application helps participants examine a claim and ask what it establishes for the decision at hand. The existing programme lists value for money, social value, and outcomes. This page does not state a legal requirement, approve a valuation method, or promise a quantified return.",
+  "outcomes": [
+    "Separate different meanings of value in a contract claim.",
+    "Trace the evidence and assumptions behind one reported contribution.",
+    "Draft review questions that make uncertainty and practical consequences visible."
+  ],
+  "content": [
+    {
+      "title": "Unpack the claim",
+      "description": "Identify what is being described as value, for whom, over what period, and in relation to which service purpose."
+    },
+    {
+      "title": "Inspect the evidence",
+      "description": "Distinguish activity, observed change, attributed benefit, and any monetary estimate rather than treating them as interchangeable."
+    },
+    {
+      "title": "Prepare the review",
+      "description": "Choose questions that help the parties decide what the evidence supports and what further inquiry is proportionate."
+    }
+  ],
+  "artefact": "A value-claim review showing evidence, assumptions, and questions for the next decision.",
+  "application": "Use the review with the relevant contract owner and colleagues who understand delivery and financial evidence. Ask whether the claim helps a real decision and whether any apparent benefit shifts costs or consequences elsewhere. Record uncertainties alongside the reported result. Learning about value does not establish compliance with current procurement rules or validate an economic model. Obtain appropriate specialist advice for legal requirements or a formal financial valuation.",
+  "format": "The existing Contract Management Development Programme combines expert-led development, practical work, and a final application session. Ask Sarah Johnston about current places or a bespoke cohort through the main contact route.",
+  "time": "A bespoke cohort has six 90-minute online development sessions and a three-hour application session, with preparation and practice materials. Ask Sarah Johnston about current cohort availability, future dates, and the timetable for a bespoke group.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public Contract Management Development Programme lists risk, stakeholder co-design, bid evaluation, mobilisation, negotiation, relationships, measures, difficult conversations, social value, and evidence. Detailed exercises and current delivery need confirmation with the programme contact.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/contract-management-development/"
+  ],
+  "faqs": [
+    {
+      "q": "Will this tell us what social-value law requires?",
+      "a": "No legal guidance is established here. Current legal and procurement requirements need authoritative verification and appropriate advice. This application concerns evidence and judgement within contract-management learning."
+    },
+    {
+      "q": "Must every benefit be given a money value?",
+      "a": "That is not assumed. Begin with the decision, the people affected, and the evidence. Any proposed valuation method should make its assumptions and limits explicit and receive the relevant specialist review."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "contract-performance-measures-learning",
+    "commissioning-resource-choices-learning",
+    "contract-evidence-for-future-commissioning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

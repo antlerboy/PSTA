@@ -1,0 +1,61 @@
+{
+  "id": "L063",
+  "slug": "political-perspective-in-transformation-learning",
+  "title": "Learning to work with political purpose and responsibility",
+  "description": "Recognise the political choices within public service transformation. Examine purpose, responsibility, evidence, and authority in agreed learning with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How do we connect transformation practice with political choices without pretending they’re merely technical?",
+  "audience": "Public service leaders working where elected purpose, public accountability, and operational responsibility meet.",
+  "problem": "A technically convincing proposal can still involve a political choice about whose priorities count and which consequences are acceptable. Treating that choice as a communication obstacle weakens both the learning and the decision. The published Leading Transformation curriculum includes leadership and political life. This proposed focus helps participants distinguish political purpose, managerial responsibility, professional judgement, and unresolved disagreement in a live change. It develops a more accurate account of the work without offering political advice or bypassing formal accountability.",
+  "outcomes": [
+    "Identify the political choice within a transformation proposal.",
+    "Distinguish that choice from operational or professional decisions.",
+    "Prepare a decision account that makes consequences and authority visible."
+  ],
+  "content": [
+    {
+      "title": "Name the choice",
+      "description": "Describe whose priorities and consequences are being weighed rather than hide them in technical language."
+    },
+    {
+      "title": "Distinguish responsibilities",
+      "description": "Compare the roles and authority involved without assuming they should all agree."
+    },
+    {
+      "title": "Prepare the account",
+      "description": "Explain options, evidence, and unresolved judgements for the responsible decision maker."
+    }
+  ],
+  "artefact": "A decision account showing political purpose and other responsibilities.",
+  "application": "Choose a proposal that can be discussed appropriately and identify the decisions that belong to different roles. Check the account with someone who understands the organisation’s arrangements, then use it to prepare a clearer conversation or paper. The application should show how learning improved the description of a contested choice. It doesn’t provide legal advice, amend constitutional responsibilities, or assume permission to disclose politically sensitive or confidential material in a cohort.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes leadership and political life. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Will this advise us on political strategy?",
+      "a": "The proposed learning concerns understanding purpose, choices, and responsibility in public service transformation."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a decision account showing political purpose and other responsibilities. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "power-and-political-sponsorship",
+    "patterns-of-strategy-learning",
+    "integrating-five-perspectives-in-transformation"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

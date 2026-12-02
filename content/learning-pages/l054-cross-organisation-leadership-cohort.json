@@ -1,0 +1,61 @@
+{
+  "id": "L054",
+  "slug": "cross-organisation-leadership-cohort",
+  "title": "Learning across organisations that share a decision",
+  "description": "Design a learning cohort around a decision shared by several organisations. Compare sponsor expectations and agree practical application with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How do we buy a cohort programme when no single organisation owns the whole issue?",
+  "audience": "Partnership sponsors assembling participants from several public service organisations.",
+  "problem": "Several organisations can agree to train people together while holding different expectations of what the learning should change. One may want faster decisions, another stronger relationships, and another assurance about accountability. The Systems Leadership Academy provides an established route for a partnership issue. This proposed buyer focus helps sponsors compare those expectations and choose a shared decision for application. It avoids treating a mixed attendance list as evidence that a cohort has the authority or relationships needed to work together.",
+  "outcomes": [
+    "Record each participating organisation’s purpose and contribution.",
+    "Choose a shared decision with explicit authority and constraints.",
+    "Agree how learning and unresolved issues return to each sponsor."
+  ],
+  "content": [
+    {
+      "title": "Compare sponsor expectations",
+      "description": "Identify what each organisation hopes will change and where those expectations conflict."
+    },
+    {
+      "title": "Frame shared work",
+      "description": "Select a decision that needs the organisations involved rather than an abstract partnership theme."
+    },
+    {
+      "title": "Agree return routes",
+      "description": "Specify how participants will seek decisions and report learning in their home organisations."
+    }
+  ],
+  "artefact": "A partnership cohort brief with sponsor and participant agreements.",
+  "application": "Bring potential sponsors together before requesting a final design. Use the brief to expose differences about purpose, participant authority, and application, then identify what can be agreed. Ask the PSTA to confirm a programme built around that shared work. The application should help the buyers judge whether the cohort is viable and what they must support. No new partnership powers or guaranteed inter-organisational agreement are created by the learning.",
+  "format": "The published Systems Leadership Academy is a bespoke partnership programme with facilitated development, peer learning, sponsor scoping, and application to a shared issue. The exercises here help prepare a buying conversation; the final cohort design, faculty, support, and fee are confirmed in writing before booking.",
+  "time": "The published outline runs over four months, with four development days and three peer-learning sessions. Confirm dates, preparation, and application time in the proposal.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes partnership cohorts and application between sessions. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/systems-leadership-academy/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "faqs": [
+    {
+      "q": "Can one sponsor book on behalf of all partners?",
+      "a": "The responsible buyers must confirm their own authority and the arrangements for a joint commission."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a partnership cohort brief with sponsor and participant agreements. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "bespoke-systems-leadership-cohort",
+    "leading-without-hierarchical-authority",
+    "peer-challenge-for-public-service-leaders"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

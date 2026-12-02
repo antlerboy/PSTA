@@ -1,0 +1,60 @@
+{
+  "id": "L016",
+  "slug": "commissioning-values-and-judgement",
+  "title": "Work with values in commissioning decisions",
+  "description": "Explore work with values in commissioning decisions through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Commissioning foundations",
+  "question": "How do we use values when commissioning choices pull in different directions?",
+  "audience": "Commissioners and cross-functional teams facing a decision with competing responsibilities or views of what is right.",
+  "problem": "Commissioning choices can be discussed as technical questions while different values are doing much of the work. People may disagree about fairness, autonomy, consistency, affordability, or whose experience should carry weight. A shared list of organisational values will not settle that disagreement. This learning application uses a live commissioning question to make the judgements visible and examine their practical consequences. It sits within the foundation programme’s explicit question about values, with the detailed case and learning design agreed in advance.",
+  "outcomes": [
+    "Identify the values and responsibilities being used in a commissioning choice.",
+    "Explain how a different viewpoint changes the judgement.",
+    "Write a decision account that makes trade-offs and unresolved questions visible."
+  ],
+  "content": [
+    {
+      "title": "Name the judgement",
+      "description": "Take a decision described as practical or technical and state what it assumes about a worthwhile or fair result."
+    },
+    {
+      "title": "Compare positions",
+      "description": "Consider the choice from a citizen, provider, commissioner, and partner position, without assuming that one account represents everyone."
+    },
+    {
+      "title": "Make the reasons explicit",
+      "description": "Draft a short explanation of a possible choice, including its costs to others and what evidence could change your view."
+    }
+  ],
+  "artefact": "A values and trade-offs account for a live commissioning question.",
+  "application": "Use the account in a discussion with the decision owner and people who see the consequences differently. Ask whether the stated reasons match the choice actually being made. Keep disagreement visible where it remains. The exercise can improve the quality of explanation and inquiry, but it cannot confer democratic authority or settle every ethical conflict. Any formal decision must still follow the organisation’s responsibilities, processes, and appropriate professional advice.",
+  "format": "The existing commissioning ten-step introduction is a facilitated cohort programme, with workplace practice and action learning. The application described here would be agreed within that programme; it is not a separately scheduled course.",
+  "time": "Three programme days, normally spaced about two weeks apart. Confirm preparation, workplace practice, delivery mode, and dates before booking.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public ten-step introduction covers purpose, commissioning, leadership, citizens, resources, quality, procurement, values, partnerships, and innovation. It describes application between three spaced programme days.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-ten-step-introduction/"
+  ],
+  "faqs": [
+    {
+      "q": "Will the programme supply the correct values?",
+      "a": "The published foundation includes values as a commissioning question. This application examines the values in use and their consequences; it does not offer a universal ranking that settles local choices."
+    },
+    {
+      "q": "Can we discuss a contested case?",
+      "a": "Yes, if it can be used appropriately. Agree confidentiality and the purpose of the discussion; use a redacted or synthetic case where the live detail is unnecessary."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "commissioning-quality-learning",
+    "commissioning-resource-choices-learning",
+    "co-production-in-commissioning-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

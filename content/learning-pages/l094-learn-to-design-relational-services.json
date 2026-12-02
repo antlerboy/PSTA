@@ -1,0 +1,62 @@
+{
+  "id": "L094",
+  "slug": "learn-to-design-relational-services",
+  "title": "Learn to design around people’s relationships",
+  "category": "Relational public services",
+  "question": "How can service teams examine a person’s experience across needs and service boundaries?",
+  "audience": "Teams whose work depends on relationships across services and people’s lives",
+  "problem": "A person’s situation may cross several service categories while each team sees only the part assigned to it. Staff can work hard within their remit and still leave the person coordinating the whole response. This application helps participants examine how relationships, responsibilities, and practical circumstances shape a real service experience. It is suited to a team willing to question its own boundary and test a manageable change, with appropriate safeguards rather than treating someone’s life as an illustrative case to circulate.",
+  "outcomes": [
+    "Describe a service situation in relation to the person’s purpose, relationships, and practical context.",
+    "Identify where service boundaries transfer coordination or repeated explanation back to the person.",
+    "Design and review a bounded relational change with clear responsibilities and appropriate consent."
+  ],
+  "content": [
+    {
+      "title": "Read the experience across boundaries",
+      "description": "Compare the service categories with what the person is trying to do and who matters in the situation."
+    },
+    {
+      "title": "Trace responsibility and relationships",
+      "description": "Identify who knows what, who is trusted, and where the response depends on an unagreed handover."
+    },
+    {
+      "title": "Test a practical adjustment",
+      "description": "Rehearse a conversation or coordination change and agree how to observe its effects responsibly."
+    }
+  ],
+  "artefact": "A relational service inquiry and a test plan connecting experience, responsibility, and a practical adjustment.",
+  "application": "Use an appropriately agreed case or synthetic scenario to develop the inquiry. Where direct participation is needed, secure the right arrangements before involving people. Check the account with practitioners across the relevant boundary and ask where the person carries the coordination burden. Try a bounded adjustment only with the necessary authority. Review the experience and relationships as well as process measures, including whether the test created a new dependency or extra work elsewhere.",
+  "prerequisites": "A cross-boundary service question, appropriate case safeguards, and participation from the relevant practitioners.",
+  "proof": "The curriculum includes relational public services and organising around lives, relationships, and needs across service boundaries. Specific case access is not part of this page.",
+  "faqs": [
+    {
+      "q": "Does relational working mean removing professional boundaries?",
+      "a": "Participants examine which boundaries help, what they constrain, and who has authority to change them. The application does not remove professional responsibilities, consent requirements, or existing safeguards; those conditions belong in the design and review."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Examine service experience across people’s relationships and organisational boundaries. Discuss a bounded relational service learning application with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "improve-service-handovers-learning",
+    "learn-from-citizen-experience",
+    "learn-from-community-strengths"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

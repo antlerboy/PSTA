@@ -1,0 +1,62 @@
+{
+  "id": "L072",
+  "slug": "learn-about-waiting-and-backlogs",
+  "title": "Learn to investigate waiting and backlogs",
+  "category": "Service flow",
+  "question": "What should a team learn before choosing a backlog intervention?",
+  "audience": "Operational managers and practitioners with access to a queue and its surrounding work",
+  "problem": "A backlog count says how much work is recorded, but it may say little about age, urgency, incomplete requests, repeated handling, or why work enters faster than it leaves. A temporary clearance effort can therefore be hard to learn from. This application helps participants examine the flow into and through a queue, compare explanations, and design a bounded test. It is appropriate where the sponsor can give staff time to observe the work and consider changes beyond the queue itself.",
+  "outcomes": [
+    "Describe queue entries, exits, ageing, and repeated handling using an agreed sample.",
+    "Compare at least two explanations for waiting against observed work and demand.",
+    "Design a test with measures of waiting, quality, and effects on connected services."
+  ],
+  "content": [
+    {
+      "title": "Examine the queue",
+      "description": "Trace selected items through their history rather than treating every recorded item as equivalent."
+    },
+    {
+      "title": "Follow work around the queue",
+      "description": "Observe what happens before entry, during handling, and after an apparent completion."
+    },
+    {
+      "title": "Choose a bounded experiment",
+      "description": "Compare test options and agree stop conditions, responsibilities, and review evidence with the sponsor."
+    }
+  ],
+  "artefact": "A queue inquiry and test brief showing causes to investigate, evidence limits, and review measures.",
+  "application": "Use the brief on a small part of the queue where staff can observe both arrivals and completed work. Check whether apparent completion means the person has received a useful result. During the test, record aged work, new arrivals, rework, and effects on quality. Bring the findings to the sponsor before extending the intervention, including evidence that the queue’s cause lies outside the team’s direct control.",
+  "prerequisites": "A defined queue, access to its history and surrounding work, and authority for a limited test.",
+  "proof": "The curriculum includes demand, lean, flow, operational tools, resource choices, and workplace experimentation. No particular backlog reduction is promised.",
+  "faqs": [
+    {
+      "q": "Will the programme clear our backlog?",
+      "a": "The learning helps staff investigate and test a response. Backlog clearance, extra delivery capacity, and a guaranteed reduction are separate from the learning offer. Agree any implementation support and expected evidence explicitly with the sponsor."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Develop staff judgement about queues, ageing work, and service delay. Explore a sponsor-agreed learning application and bounded test with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "understand-avoidable-demand-learning",
+    "commission-place-based-transformation-academy",
+    "learn-to-use-measures-for-learning"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "L044",
+  "slug": "organisational-resilience-and-adaptation-learning",
+  "title": "Learning about organisational resilience and adaptation",
+  "description": "Examine how a service copes with disruption and what it can adapt afterwards. Prepare a bounded organisational review through agreed learning with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How do we distinguish coping with pressure from improving our ability to adapt?",
+  "audience": "Leaders examining how a service responds to repeated disruption.",
+  "problem": "People can sustain a service through extraordinary effort while its ability to respond to the next disruption gets weaker. Calling that resilience may hide what the organisation is consuming. This proposed focus helps participants examine a specific period of pressure: what was protected, what was deferred, and what information or capacity was lost. It draws a practical connection to the published learning on viable organisations and adaptation, without promising that individual resilience exercises can repair an organisational design problem.",
+  "outcomes": [
+    "Separate immediate coping actions from changes to future capability.",
+    "Describe one dependency that makes adaptation harder or easier.",
+    "Propose a review of capacity, information, or authority after disruption."
+  ],
+  "content": [
+    {
+      "title": "Reconstruct the pressure",
+      "description": "Trace what people changed during a disruption and which costs appeared later."
+    },
+    {
+      "title": "Examine adaptation",
+      "description": "Ask what the organisation learned and what it could respond to differently next time."
+    },
+    {
+      "title": "Prepare a recovery choice",
+      "description": "Compare ways to restore capacity or revise an arrangement with its responsible manager."
+    }
+  ],
+  "artefact": "A coping-and-adaptation review for a bounded organisational situation.",
+  "application": "Bring an episode that can be discussed without exposing personal or security-sensitive information. Compare accounts from people who maintained operations and those who made resource decisions. Use the inquiry to identify a design question, such as restoring capacity or changing an information route. Agree any operational action separately. Learning evidence should distinguish a plausible proposal from a demonstrated improvement in the organisation’s response to subsequent pressure.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes organisational viability and culture. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Is this personal resilience training?",
+      "a": "The proposed focus is the organisation’s arrangements and capacity; individual wellbeing support would need a separate scope."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a coping-and-adaptation review for a bounded organisational situation. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "viable-system-model-learning",
+    "building-a-learning-culture",
+    "patterns-of-strategy-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

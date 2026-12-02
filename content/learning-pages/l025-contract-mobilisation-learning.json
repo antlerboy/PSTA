@@ -1,0 +1,60 @@
+{
+  "id": "L025",
+  "slug": "contract-mobilisation-learning",
+  "title": "Prepare for public-service contract mobilisation",
+  "description": "Prepare for public-service contract mobilisation through practical learning with the PSTA. Agree the application, participants, and programme scope.",
+  "category": "Contract management",
+  "question": "How do we prepare a commissioned service for mobilisation?",
+  "audience": "Commissioners, contract managers, and delivery colleagues moving from an award decision towards service delivery.",
+  "problem": "An award can settle which provider will deliver while leaving practical dependencies unresolved: who supplies information, which decisions are still open, how concerns will be raised, and what must be ready for people using the service. Mobilisation is therefore more than a date in a contract plan. This learning application uses the existing programme’s published mobilisation topic to examine responsibilities and evidence around a real transition. The detailed exercise, specialist contribution, and relevance to a live timetable must be agreed before booking.",
+  "outcomes": [
+    "Map mobilisation responsibilities and dependencies for a service transition.",
+    "Identify an assumption that needs confirmation before delivery begins.",
+    "Draft a readiness question and an escalation route for an unresolved issue."
+  ],
+  "content": [
+    {
+      "title": "Map the transition",
+      "description": "Set out what must be in place for delivery, who contributes it, and which dependencies cross the buyer-provider boundary."
+    },
+    {
+      "title": "Check readiness evidence",
+      "description": "Compare a stated readiness position with the evidence available and identify where confidence rests on an untested assumption."
+    },
+    {
+      "title": "Agree an issue route",
+      "description": "Prepare how an unresolved dependency will be raised, who can decide, and what information that decision needs."
+    }
+  ],
+  "artefact": "A mobilisation responsibility map with evidence gaps and a readiness question.",
+  "application": "Use the map in an appropriate mobilisation meeting with the contract owner and delivery colleagues. Check that it fits the formal plan and does not create a parallel reporting process. Follow up one unresolved assumption and record the evidence received. Learning can make the preparation more explicit, but it does not certify readiness or approve the start of a service. Those decisions remain with the authorised people and established transition arrangements.",
+  "format": "The existing Contract Management Development Programme combines expert-led development, practical work, and a final application session. Ask Sarah Johnston about current places or a bespoke cohort through the main contact route.",
+  "time": "A bespoke cohort has six 90-minute online development sessions and a three-hour application session, with preparation and practice materials. Ask Sarah Johnston about current cohort availability, future dates, and the timetable for a bespoke group.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public Contract Management Development Programme lists risk, stakeholder co-design, bid evaluation, mobilisation, negotiation, relationships, measures, difficult conversations, social value, and evidence. Detailed exercises and current delivery need confirmation with the programme contact.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/contract-management-development/"
+  ],
+  "faqs": [
+    {
+      "q": "Is a complete mobilisation plan included?",
+      "a": "The published programme lists mobilisation, but this page does not establish delivery of a full service-specific plan. Agree the learning application and any wider implementation work separately."
+    },
+    {
+      "q": "Can the programme fit a live launch deadline?",
+      "a": "Ask the programme contact about actual dates and capacity. Do not rely on an unconfirmed cohort or future learning session to meet a contractual deadline."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "contract-risk-and-co-design-learning",
+    "bid-evaluation-learning-for-contract-managers",
+    "contract-management-development-for-public-services"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

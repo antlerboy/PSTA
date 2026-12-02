@@ -1,0 +1,62 @@
+{
+  "id": "L070",
+  "slug": "improve-service-handovers-learning",
+  "title": "Learn to test better service handovers",
+  "category": "Service flow",
+  "question": "How can staff learn together about delays between two services?",
+  "audience": "Teams from connected services with managers who can agree a shared test",
+  "problem": "A handover may look complete in one service’s record while the person waiting still has no useful next step. Each team can meet its local target and still create repeated contacts, missing information, or delay for the next team. This learning application brings the people on both sides of a handover into a shared inquiry. It is for a sponsor who can secure access across the boundary and allow staff to examine the work without assuming the fault belongs elsewhere.",
+  "outcomes": [
+    "Reconstruct one handover from the person’s request to a useful next action.",
+    "Distinguish active work, waiting, rework, and missing information across the boundary.",
+    "Design and review a small handover test with staff responsible on both sides."
+  ],
+  "content": [
+    {
+      "title": "Follow the handover",
+      "description": "Compare the sending record, receiving experience, and what the person was told would happen next."
+    },
+    {
+      "title": "Rehearse an alternative",
+      "description": "Practise a revised conversation or information exchange before trying it in live work."
+    },
+    {
+      "title": "Review the whole experience",
+      "description": "Compare evidence from both teams and the person’s experience, including new work created elsewhere."
+    }
+  ],
+  "artefact": "A shared handover map, test plan, and findings record with responsibilities on both sides.",
+  "application": "Choose one recurring handover and agree who can authorise a bounded test. Collect enough evidence to understand the present delay, then rehearse the alternative with staff who will use it. During the test, watch for work displaced to another team or back to the person seeking help. Use the sponsor review to decide what to change, stop, or investigate next, and keep unsuccessful findings alongside improvements.",
+  "prerequisites": "Participation from both sides of a handover and authority to test an agreed change.",
+  "proof": "The public team offer gives a delay between two services as an example and describes rehearsal, workplace testing, and sponsor review.",
+  "faqs": [
+    {
+      "q": "Must both services buy a programme?",
+      "a": "A shared learning design needs the relevant people and permissions. Discuss participation and sponsorship with the PSTA. This page does not establish a fixed two-organisation package or give either team authority to change the other service."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Help connected service teams investigate handovers and test a practical change. Discuss sponsor-agreed learning, shared evidence, and review with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "observe-service-flow-learning",
+    "learn-to-design-relational-services",
+    "learn-to-design-workplace-experiments"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

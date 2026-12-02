@@ -1,0 +1,61 @@
+{
+  "id": "L047",
+  "slug": "resource-optimisation-learning",
+  "title": "Learning to make effort and capacity visible",
+  "description": "Make the effort behind service work visible and examine capacity choices. Discuss Resource Optimisation materials and applied learning support with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How do we examine resource choices when the effort behind the work is hard to see?",
+  "audience": "Service managers and transformation practitioners exploring Resource Optimisation.",
+  "problem": "A budget shows where money is allocated, but can obscure how people’s time is used across requests, rework, coordination, and avoidable tasks. Leading Transformation includes Resource Optimisation as a named learning topic. This proposed focus would help a participant make a bounded area of effort visible and use it in a practical decision. It requires care about estimation, purpose, and consequences, rather than treating a rough activity count as a precise cost model or an automatic case for reductions.",
+  "outcomes": [
+    "Describe the work categories behind one capacity question.",
+    "Show the basis and uncertainty of an effort estimate.",
+    "Compare options with their consequences for service purpose and people."
+  ],
+  "content": [
+    {
+      "title": "Make effort visible",
+      "description": "Use available records and observation to describe how capacity is currently used."
+    },
+    {
+      "title": "Check the estimate",
+      "description": "Distinguish measured time, informed estimates, omissions, and double counting."
+    },
+    {
+      "title": "Compare choices",
+      "description": "Use agreed Resource Optimisation materials to examine consequences before recommending a change."
+    }
+  ],
+  "artefact": "An effort-and-capacity account with a reasoned options note.",
+  "application": "Select a manageable area of work and use information that participants are authorised to access. Review the categories and estimates with the people doing the work before drawing conclusions. The application should help a manager ask a better resource question and understand the uncertainty in the answer. It doesn’t replace a financial model, consultation, or organisational decision, and method-specific materials must be agreed before the learning begins.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes Resource Optimisation and choices about work. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Will this produce a verified savings target?",
+      "a": "No savings figure is promised. Any financial claim needs its own evidence and organisational validation."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is an effort-and-capacity account with a reasoned options note. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "seven-ways-learning",
+    "management-perspective-in-transformation-learning",
+    "selecting-leading-transformation-modules"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

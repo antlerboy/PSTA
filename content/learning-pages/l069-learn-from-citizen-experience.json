@@ -1,0 +1,62 @@
+{
+  "id": "L069",
+  "slug": "learn-from-citizen-experience",
+  "title": "Learn to investigate citizen experience in a live service",
+  "category": "Citizen insight",
+  "question": "How can a service team gather first-hand experience that changes an operational decision?",
+  "audience": "Service managers and practitioners conducting an agreed inquiry into current service operation within a sponsor-supported team programme.",
+  "problem": "A service can collect satisfaction scores while knowing little about what people were trying to achieve, what happened between contacts, or how its rules shaped behaviour. More feedback does not necessarily change a decision. This application helps participants frame an inquiry around a real service question, distinguish observation from interpretation, and compare accounts. It suits a team willing to test its own explanations and to agree appropriate participation, consent, and information handling before approaching people.",
+  "outcomes": [
+    "Frame an inquiry question tied to a service decision rather than a general feedback request.",
+    "Separate what a participant said or did from the team’s explanation of it.",
+    "Use contrasting accounts to identify a decision that needs further evidence or a practical test."
+  ],
+  "content": [
+    {
+      "title": "Trace one service experience",
+      "description": "Reconstruct contacts, waiting, effort, and practical circumstances from an appropriately gathered account."
+    },
+    {
+      "title": "Examine competing explanations",
+      "description": "Compare the team’s assumptions with what people report and what service records can establish."
+    },
+    {
+      "title": "Bring insight into a decision",
+      "description": "Prepare a short evidence discussion showing what the inquiry supports, challenges, and leaves uncertain."
+    }
+  ],
+  "artefact": "A live-service experience inquiry plan, evidence note, and record of the operational decision it changed.",
+  "application": "Use the plan for one properly agreed inquiry into the current service, such as what happens between contacts or why a routine arrangement causes difficulty. Compare first-hand accounts with the team’s explanation and identify whose experience remains absent. Take the evidence to the operational decision owner and record the response. Where an authorised change follows, return to the experience and ask whether it improved. The application is live service learning, distinct from specifying a future commissioned service or scrutinising an existing proposal.",
+  "prerequisites": "An identified service decision and agreed access, participation arrangements, and information safeguards.",
+  "proof": "The public curriculum covers citizen insight, behaviour in context, service design, and workplace application. It does not establish access to participants for a new cohort.",
+  "faqs": [
+    {
+      "q": "Will participants conduct research with our service users?",
+      "a": "Agree the inquiry scope and arrangements with the sponsor before any contact. The programme can help staff learn inquiry practice; recruiting participants, gaining permissions, and conducting a wider research study require an agreed scope and appropriate organisational oversight."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Connect citizen inquiry to a real service decision. Explore learning about experience, evidence, participation, and practical next steps with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-design-co-production",
+    "learn-to-design-relational-services",
+    "learn-to-use-measures-for-learning"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

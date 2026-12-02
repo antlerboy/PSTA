@@ -1,0 +1,62 @@
+{
+  "id": "L076",
+  "slug": "learn-to-design-workplace-experiments",
+  "title": "Learn to run a bounded live workplace experiment",
+  "category": "Test and learn",
+  "question": "How can a service team test a small operational change and use the evidence to decide what happens next?",
+  "audience": "Service teams with sponsor authority for a bounded change in live operation and access to proportionate before-and-after observations.",
+  "problem": "A pilot can become a small implementation whose success is assumed from the outset. Evidence is then collected to justify continuation, and inconvenient results are hard to discuss. This application helps a team write a testable explanation, choose useful observations, and define limits before starting. It suits a live change where staff can keep a findings record, including failure, and where the sponsor is prepared to use the evidence when deciding whether to continue, alter, or stop the work.",
+  "outcomes": [
+    "Write a hypothesis that connects a service condition, proposed change, and expected observation.",
+    "Define test boundaries, evidence, responsibilities, and stop conditions before starting.",
+    "Use the findings to justify a next action and identify what the test cannot establish."
+  ],
+  "content": [
+    {
+      "title": "Make the explanation explicit",
+      "description": "Describe why the team expects the change to help and what would weaken that explanation."
+    },
+    {
+      "title": "Design the observation",
+      "description": "Choose proportionate evidence about experience, work, and unintended effects rather than a success count alone."
+    },
+    {
+      "title": "Rehearse the review",
+      "description": "Practise discussing mixed findings and choosing a next step without hiding uncertainty."
+    }
+  ],
+  "artefact": "A live operational experiment plan, evidence record, and sponsor-reviewed next-step decision.",
+  "application": "Choose a current operational question and establish enough evidence of the starting situation to interpret what follows. Agree the live test’s limits with the people responsible, record alterations during the test, and consider unintended effects and alternative explanations. At the sponsor review, decide whether to stop, revise, or investigate further. This application concerns a bounded change in real work; it is distinct from a pre-live prototype and from a commissioner’s test of future provision with external partners.",
+  "prerequisites": "A bounded change, relevant service access, and sponsor agreement to act on mixed findings.",
+  "proof": "The public team route keeps test plans, decisions, and findings, including what did not improve. The curriculum includes experimentation and learning through action.",
+  "faqs": [
+    {
+      "q": "Can a small test prove the change will work everywhere?",
+      "a": "A bounded test gives evidence about its setting and conditions. Participants should identify limits and further questions before recommending wider use. A programme test is not, by itself, an independent impact evaluation or permission for rollout."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Help your team design a bounded workplace experiment and learn from mixed findings. Discuss test plans, sponsor support, and evidence with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-design-service-prototypes",
+    "learn-to-review-test-evidence",
+    "learn-to-use-measures-for-learning"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

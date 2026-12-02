@@ -1,0 +1,61 @@
+{
+  "id": "L039",
+  "slug": "decision-autonomy-and-coordination",
+  "title": "Learning to balance autonomy and coordination",
+  "description": "Examine which decisions need local freedom and which require coordination. Prepare a practical decision agreement through applied learning with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "Which decisions should move closer to the work, and what needs to be coordinated?",
+  "audience": "Managers reconsidering decision rights within a service or programme.",
+  "problem": "Delegating a decision without information or support can leave staff exposed. Retaining every decision can make the manager a queue. This proposed focus helps participants examine the actual decisions involved, rather than debate empowerment in general. It links the published Leading Transformation themes of distributed leadership and viable organisations to a concrete question about authority. Participants learn to specify the freedom required, the dependencies that limit it, and the signals that make coordination possible without continuous permission seeking.",
+  "outcomes": [
+    "Describe one decision and its current approval route.",
+    "Specify proposed discretion, limits, information, and escalation.",
+    "Review a delegated decision for both local and wider consequences."
+  ],
+  "content": [
+    {
+      "title": "Follow the approval",
+      "description": "Trace one decision from the person who needs it to the person authorised to act."
+    },
+    {
+      "title": "Specify discretion",
+      "description": "Write what can be decided locally and when coordination is required."
+    },
+    {
+      "title": "Rehearse an exception",
+      "description": "Use an awkward case to test whether the arrangement is understandable and usable."
+    }
+  ],
+  "artefact": "A draft decision agreement with coordination and escalation conditions.",
+  "application": "Choose a decision that is repeatedly delayed or inconsistently taken. Ask the people affected to compare the current route with a proposed arrangement, using a concrete example. The person holding formal authority must agree any operational change. Learning evidence can include a clearer agreement and a review of how it worked. The programme doesn’t itself grant decision rights, amend employment responsibilities, or replace the organisation’s controls.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes distributed leadership and organisational viability. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Does the programme authorise participants to change delegations?",
+      "a": "No. Formal changes remain subject to the organisation’s own authority and decision process."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a draft decision agreement with coordination and escalation conditions. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "leading-without-hierarchical-authority",
+    "viable-system-model-learning",
+    "management-perspective-in-transformation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "L017",
+  "slug": "commissioning-quality-learning",
+  "title": "Connect commissioning quality with service purpose",
+  "description": "Explore connect commissioning quality with service purpose through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Commissioning foundations",
+  "question": "How do we connect quality to the purpose of a commissioned service?",
+  "audience": "Commissioners, quality leads, and service colleagues trying to explain what a good service should make possible.",
+  "problem": "A quality checklist can be necessary and still leave a commissioning team unsure whether people are getting useful help. The question is how formal requirements, professional judgements, service experience, and intended outcomes fit together. This learning application starts with one service and asks what quality means in that setting, who can judge it, and what evidence would be useful. It draws on the foundation programme’s quality question. It is not a substitute for inspection, regulatory judgement, or specialist quality assurance.",
+  "outcomes": [
+    "Describe quality in relation to a named service purpose.",
+    "Compare formal requirements with what people experience and need.",
+    "Frame an evidence question that could improve a commissioning review."
+  ],
+  "content": [
+    {
+      "title": "State the purpose",
+      "description": "Describe what the service is meant to make possible for people, rather than beginning with the existing quality checklist."
+    },
+    {
+      "title": "Compare evidence",
+      "description": "Set a formal requirement beside an example of service experience and examine whether they answer the same question."
+    },
+    {
+      "title": "Improve a review question",
+      "description": "Draft a question that helps a commissioner understand quality in use, including who should contribute evidence."
+    }
+  ],
+  "artefact": "A purpose-and-quality comparison with a revised commissioning review question.",
+  "application": "Bring the revised question to colleagues responsible for service delivery and quality. Ask what it would reveal, what it might miss, and whether the necessary evidence is available without adding pointless reporting. Test it in an appropriate review and record what changes in the discussion. The learning supports commissioning judgement alongside existing requirements. It does not alter standards, certify quality, or remove the need for authorised specialist decisions.",
+  "format": "The existing commissioning ten-step introduction is a facilitated cohort programme, with workplace practice and action learning. The application described here would be agreed within that programme; it is not a separately scheduled course.",
+  "time": "Three programme days, normally spaced about two weeks apart. Confirm preparation, workplace practice, delivery mode, and dates before booking.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public ten-step introduction covers purpose, commissioning, leadership, citizens, resources, quality, procurement, values, partnerships, and innovation. It describes application between three spaced programme days.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-ten-step-introduction/"
+  ],
+  "faqs": [
+    {
+      "q": "Does this replace quality assurance training?",
+      "a": "No. The enquiry concerns how quality fits the wider commissioning task. Sector standards, inspection requirements, and specialist quality-assurance responsibilities need their own expertise and current verification."
+    },
+    {
+      "q": "Can the team use its current checklist?",
+      "a": "Yes. A small authorised example can help participants compare what the checklist shows with the service purpose and people’s experience. Avoid identifiable or confidential detail that the exercise does not need."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "learning-outcomes-based-commissioning",
+    "contract-performance-measures-learning",
+    "commissioning-values-and-judgement"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

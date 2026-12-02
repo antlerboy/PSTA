@@ -1,0 +1,60 @@
+{
+  "id": "L023",
+  "slug": "poor-contract-performance-conversations",
+  "title": "Practise difficult provider performance conversations",
+  "description": "Explore practise difficult provider performance conversations through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Contract management",
+  "question": "How do I discuss poor performance with a provider?",
+  "audience": "Contract managers preparing a review where performance concerns and a strained relationship need attention.",
+  "problem": "A performance concern can produce either a vague conversation that changes nothing or an accusatory exchange in which evidence is contested and responsibility becomes harder to establish. A contract manager needs to be clear about the concern, hear what is happening in delivery, and agree a usable next step within the contract arrangements. This learning application concentrates on preparing and rehearsing that conversation. It draws on the existing programme’s measures, relationships, and difficult-conversation topics, with detailed delivery and current availability to be agreed.",
+  "outcomes": [
+    "Prepare a performance concern with evidence and clear limits to the claim.",
+    "Rehearse questions that explore causes and responsibilities without assuming them.",
+    "Draft an action record with owners, review evidence, and escalation questions."
+  ],
+  "content": [
+    {
+      "title": "Separate observation from judgement",
+      "description": "Write what has been observed, what the contract requires, and which explanation is still an inference."
+    },
+    {
+      "title": "Rehearse the review",
+      "description": "Practise raising the concern, hearing a different account, and returning to the evidence and service consequences."
+    },
+    {
+      "title": "Make follow-up concrete",
+      "description": "Draft what will be done, by whom, by when, and how the next review will distinguish action from reassurance."
+    }
+  ],
+  "artefact": "A performance-conversation brief and an evidence-based follow-up record.",
+  "application": "Review the brief with the appropriate colleague before a live meeting, especially where formal remedies or escalation may be involved. Use the conversation to test explanations as well as state concerns. Record disagreements and check the accuracy of any resulting agreement. The programme offers a setting for practice; it cannot decide whether a provider is in breach, replace legal advice, or authorise the enforcement steps available under a contract.",
+  "format": "The existing Contract Management Development Programme combines expert-led development, practical work, and a final application session. Ask Sarah Johnston about current places or a bespoke cohort through the main contact route.",
+  "time": "A bespoke cohort has six 90-minute online development sessions and a three-hour application session, with preparation and practice materials. Ask Sarah Johnston about current cohort availability, future dates, and the timetable for a bespoke group.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public Contract Management Development Programme lists risk, stakeholder co-design, bid evaluation, mobilisation, negotiation, relationships, measures, difficult conversations, social value, and evidence. Detailed exercises and current delivery need confirmation with the programme contact.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/contract-management-development/"
+  ],
+  "faqs": [
+    {
+      "q": "Must the provider attend the learning?",
+      "a": "No particular participant mix is assumed here. A peer can take the provider’s position in rehearsal. If joint participation is useful, agree purpose, confidentiality, and power differences in the cohort design."
+    },
+    {
+      "q": "Can we use complaints as evidence?",
+      "a": "Potentially, where use is authorised and the account is appropriate. Examine what the complaints establish and what they do not; avoid identifying people unnecessarily or presenting selected complaints as the whole picture."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "commissioner-provider-relationship-skills",
+    "contract-performance-measures-learning",
+    "public-service-contract-negotiation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

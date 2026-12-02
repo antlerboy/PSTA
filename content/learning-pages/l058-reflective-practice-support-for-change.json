@@ -1,0 +1,61 @@
+{
+  "id": "L058",
+  "slug": "reflective-practice-support-for-change",
+  "title": "Agreeing reflective practice support for change work",
+  "description": "Agree the purpose and limits of reflective support for change work. Examine a live practice episode and confirm suitable support arrangements with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "What support would help our practitioners examine difficult live work between learning sessions?",
+  "audience": "Sponsors and practitioners considering structured reflection alongside a change programme.",
+  "problem": "A practitioner can understand a method and still struggle to use it where authority, relationships, and personal involvement complicate the situation. Supported reflection can help examine that difficulty, but the word supervision may imply a professional service with requirements that haven’t been agreed. This proposed focus therefore starts with the support needed and its boundaries. The PSTA’s published bespoke learning options include coaching and action learning; the exact arrangement, practitioner suitability, confidentiality, and availability must be confirmed.",
+  "outcomes": [
+    "State the purpose and limits of the proposed reflective support.",
+    "Examine one episode for your contribution, assumptions, and options.",
+    "Agree a next action and a way to revisit its consequences."
+  ],
+  "content": [
+    {
+      "title": "Contract for support",
+      "description": "Clarify what the participant needs and what the facilitator can and cannot provide."
+    },
+    {
+      "title": "Examine an episode",
+      "description": "Separate events, interpretations, and your own contribution to the situation."
+    },
+    {
+      "title": "Prepare further practice",
+      "description": "Choose an action or question and agree how it will be reviewed."
+    }
+  ],
+  "artefact": "A reflective practice agreement and an individual learning record.",
+  "application": "Bring a suitable work episode and agree what can be discussed without disclosing another person’s confidential information. Use the session to examine your own contribution and the choices available, then review what happened after a next action. Before booking, confirm who would provide the support and on what terms. This proposed focus doesn’t promise clinical, therapeutic, regulated professional, or independently accredited supervision, or assume an ongoing support service is available.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes bespoke support options including coaching and action learning. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Is professional supervision included automatically?",
+      "a": "No. The support type, practitioner, boundaries, and availability must be agreed explicitly."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a reflective practice agreement and an individual learning record. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "coaching-practice-for-change-leads",
+    "leadership-reflection-and-self-inquiry",
+    "peer-challenge-for-public-service-leaders"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

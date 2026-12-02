@@ -1,0 +1,61 @@
+{
+  "id": "L055",
+  "slug": "individual-leading-transformation-package",
+  "title": "Choosing an individual Leading Transformation package",
+  "description": "Prepare an enquiry about an individual Leading Transformation module package. Confirm current materials, support, access, timing, and the fee with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "Can I study selected Leading Transformation modules around a change I’m responsible for?",
+  "audience": "Individual public service practitioners and managers considering a supported learning package.",
+  "problem": "A practitioner may need selected learning and support rather than a full organisational programme. The published Leading Transformation page describes a three- or four-module individual package and facilitated support. The buying question is whether the available modules, current materials, and support fit a change the individual can work on. This page helps prepare that conversation. It doesn’t assume instant access, a start date, a complete library of revised materials, or an external qualification merely because a curriculum is published.",
+  "outcomes": [
+    "Define a live change question for an individual learning package.",
+    "Choose modules with a reason for each selection.",
+    "Produce an application record that connects the learning to a workplace decision."
+  ],
+  "content": [
+    {
+      "title": "Explain the need",
+      "description": "Describe the change, your responsibility, and the support you need to make use of learning."
+    },
+    {
+      "title": "Compare module options",
+      "description": "Check the proposed selection against current materials and the work you can undertake."
+    },
+    {
+      "title": "Plan an application",
+      "description": "Agree what you will try or produce and how the support session will help review it."
+    }
+  ],
+  "artefact": "An individual module-and-application plan for enquiry.",
+  "application": "Send David Mason your change question, your role, the decision date, and the learning or support you think is missing. Ask which materials are currently ready and how the agreed support would be delivered. If your employer is sponsoring the package, confirm protected time and permission to apply learning. Do not send confidential workplace records in the enquiry. Compare the package with free public help or a relevant existing cohort before deciding; no purchase is needed merely to define the question.",
+  "format": "The published individual Leading Transformation route offers a three- or four-module package with agreed support. Confirm the current materials, one-to-one session, email support, online questions and answers, access arrangements, and fee before booking. The enquiry and application exercises on this page are a proposed way to prepare that choice.",
+  "time": "Agree the timetable, preparation, support session, and workplace application time for the selected three- or four-module package before booking.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes an individual Leading Transformation learning route. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "How do I arrange a learning package and access?",
+      "a": "Contact David Mason to discuss your change, module selection, current materials, support, fee, timetable, and access arrangements. Agree the package before booking."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is an individual module-and-application plan for enquiry. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "selecting-leading-transformation-modules",
+    "transformation-development-pathway",
+    "leadership-reflection-and-self-inquiry"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

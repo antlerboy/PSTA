@@ -1,0 +1,62 @@
+{
+  "id": "L097",
+  "slug": "learn-to-use-measures-for-learning",
+  "title": "Learn to use measures for service learning",
+  "category": "Governance and decisions",
+  "question": "How can managers choose measures that help staff act on a service problem?",
+  "audience": "Managers, analysts, and practitioners reviewing a real service question",
+  "problem": "A dashboard can show target performance while staff remain unsure what to change. Measures may describe activity, conceal variation, or encourage work that improves the count while making the service harder to use. This application helps participants connect measures to purpose and a practical decision. It is for a team able to question existing definitions, examine the work behind a number, and collect proportionate evidence during a test rather than build a dashboard before agreeing what it should help people do.",
+  "outcomes": [
+    "Explain how a measure relates to service purpose, an outcome, and a practical decision.",
+    "Identify a definition, omission, or behaviour that could make the measure misleading.",
+    "Choose a proportionate set of observations for a test and explain their limits."
+  ],
+  "content": [
+    {
+      "title": "Interrogate an existing measure",
+      "description": "Trace its definition, source, use, and the actions it encourages in the service."
+    },
+    {
+      "title": "Compare the number with experience",
+      "description": "Examine cases and work records that reveal what the aggregate count leaves out."
+    },
+    {
+      "title": "Design learning measures",
+      "description": "Choose observations that can show useful change, variation, and unintended effects during a bounded test."
+    }
+  ],
+  "artefact": "A purpose and measures note with definitions, test observations, and decisions the evidence can support.",
+  "application": "Start with a decision staff need to make about the work. Compare a familiar measure with actual cases and ask what would make its apparent improvement misleading. Agree a small set of observations before the workplace test, including an account of experience or quality where relevant. Review the findings with those doing the work and record whether the evidence helped them act. Revise the measure if its use creates an unhelpful incentive.",
+  "prerequisites": "A live service question, access to measure definitions and examples, and staff who use the information.",
+  "proof": "The curriculum covers purpose, outcomes, useful measures, demand, operational learning, and evaluation. A new reporting platform is not assumed.",
+  "faqs": [
+    {
+      "q": "Will this produce a new KPI dashboard?",
+      "a": "A dashboard may follow if it supports a useful decision, but the learning starts with purpose, definitions, and work. Building a reporting system, changing corporate targets, or assuring data quality across an organisation needs a separately agreed scope."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Choose service measures that help staff make useful decisions. Discuss purpose, definitions, work, and evidence through applied learning with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "clarify-transformation-purpose",
+    "learn-to-review-test-evidence",
+    "learn-to-evaluate-service-change"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

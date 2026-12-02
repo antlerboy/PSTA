@@ -4,7 +4,7 @@ This adds a public resource library at `/community/practice/` inside the existin
 
 ## Build and preview
 
-Run `python scripts/build_site.py` from the repository. The workflow must run `python3 scripts/apply_practice_library.py deploy` immediately after the visitor edition pass and before the final audit. Run `python scripts/test_practice.py` for the public-boundary and deterministic-build tests. No extra Python packages are required.
+Run `python scripts/build_site.py` from the repository. The workflow must run `python3 scripts/apply_practice_library.py deploy` after the existing visitor and learning publication passes and before the final audit. Run `python scripts/test_practice.py` for the public-boundary and deterministic-build tests. No extra Python packages are required.
 
 Run `node --test scripts/test_practice_search.mjs` for the five practical-question retrieval checks and the no-result check. The 100 reviewed answers are in `content/practice/questions.json`; each has a jurisdiction, dated source links, and related questions. Question search supports a topic plus a live predicament, URL filters, and browser history. Its static answer links remain available if JavaScript or its data request fails.
 
@@ -53,3 +53,11 @@ Source checks distinguish an inspected publisher description, selected report se
 ## Pull-request checks
 
 The existing read-only quality workflow runs the public-boundary and deterministic-build tests, practical-question retrieval, existing Compass tests, and latest-selection/expiry tests before reconstructing and auditing the complete site. The publish workflow still runs only on main or an explicitly requested dispatch; opening this review branch does not publish it. The review commit is a child of the verified upstream main, rather than the isolated archive history.
+
+## Reviewed answer and help changes
+
+The current integration preserves the published learning pages from main `551a7f9d67d2243f9328a99861899a8fcfd37475`. It revises 17 question records, including one citation-only correction, and adds contextual case-clinic or team-learning handoffs to 12 non-urgent questions. The corpus remains 1,165 resources and 100 answers. The answer citations now comprise 234 references to 135 distinct public URLs; the initial external URL-check totals describe the earlier batch. Later reading scopes are retained in the citations.
+
+The source and editorial checks are agent reviews. Practitioner feedback and human editorial acceptance must be recorded separately; they must not be inferred from a passing build. The separate review packet contains unanswered real-work scenarios, not fabricated review responses.
+
+The Pages workflow performs bounded signed-out verification after deployment, including dataset byte hashes, all index cards, six practical answers, eight collections, and five static assets. The verification report is a workflow artifact; deployment and verification are distinct states.

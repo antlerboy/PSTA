@@ -1,0 +1,62 @@
+{
+  "id": "L067",
+  "slug": "sponsor-transformation-learning",
+  "title": "Learn to run sponsor reviews for team learning",
+  "category": "Governance and decisions",
+  "question": "How should a sponsor review evidence and make decisions during a team learning programme?",
+  "audience": "Sponsors and team leads preparing the operational review routine for a twelve-week team learning programme.",
+  "problem": "A team may have permission to attend a programme while lacking permission to observe a service, try a change, or ask another department for help. Sponsors can receive reassuring progress reports without seeing the decisions that are holding work up. This application helps sponsors and team leads examine their working agreement. It is suited to a real change where the sponsor can make room for learning and respond when findings challenge an existing assumption or commitment.",
+  "outcomes": [
+    "Distinguish decisions the team can take from decisions that require sponsor action.",
+    "Write a sponsor review agenda that includes evidence, uncertainty, and unresolved choices.",
+    "Agree a response route for a test that needs to stop or change scope."
+  ],
+  "content": [
+    {
+      "title": "Inspect a recent blockage",
+      "description": "Reconstruct one delayed decision and identify the authority, information, or access that was missing."
+    },
+    {
+      "title": "Rehearse a sponsor review",
+      "description": "Practise presenting a finding, a decision request, and the consequences of waiting."
+    },
+    {
+      "title": "Agree the working contract",
+      "description": "Set review points, escalation routes, and limits for workplace tests with named responsibilities."
+    }
+  ],
+  "artefact": "A sponsor-review agenda, decision log, and response agreement for an agreed team learning programme.",
+  "application": "Use the review agreement through a small live team test rather than treating it as a document to file. Practise hearing evidence that complicates the sponsor’s preferred explanation, recording the decision and its reason, and responding when the team needs to pause or change scope. At the next review, examine whether the routine enabled timely decisions and useful challenge. The application concerns ongoing sponsor practice within an agreed programme, rather than securing political support for a contested change.",
+  "prerequisites": "A named team, a live change, and a sponsor able to act on access and decisions.",
+  "proof": "The published team programme explicitly places access, time, decisions, and progress reviews with the sponsor. Leading Transformation covers power and responsibility.",
+  "faqs": [
+    {
+      "q": "Can the sponsor attend without the whole team?",
+      "a": "The application needs a shared view of the actual work. Discuss a suitable mix of sponsor preparation and team participation with the PSTA; a separate sponsor-only course or fixed timetable is not confirmed by this page."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Help sponsors review a team’s workplace learning. Practise responding to evidence, unresolved decisions, and scope changes during an agreed programme.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-improve-decision-escalation",
+    "learn-cross-boundary-governance",
+    "learn-to-embed-change-over-one-hundred-days"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

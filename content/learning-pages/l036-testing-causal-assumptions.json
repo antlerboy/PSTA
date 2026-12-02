@@ -1,0 +1,61 @@
+{
+  "id": "L036",
+  "slug": "testing-causal-assumptions",
+  "title": "Learning to question causal assumptions",
+  "description": "Question how a proposed intervention is expected to work. Develop a causal-assumption record and a more useful challenge through agreed learning with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "What makes us believe that this intervention will produce the intended result?",
+  "audience": "Leaders reviewing a change proposal whose reasoning is plausible but untested.",
+  "problem": "A change proposal may connect training, behaviour, and better outcomes with arrows that conceal several assumptions. Participants need to distinguish what is known from what is hoped for before buying a solution or repeating an established approach. This proposed learning focus examines one claim at a time: the action, the expected response, the conditions needed, and alternative explanations. It helps a leader ask a useful question without requiring a full academic evaluation before any action can begin.",
+  "outcomes": [
+    "Rewrite one vague causal claim as a specific expectation.",
+    "List the conditions and alternative explanations that matter.",
+    "Specify an observation that would weaken the proposal’s case."
+  ],
+  "content": [
+    {
+      "title": "Unpack an arrow",
+      "description": "Take a single link from a proposal and explain the behaviour it assumes."
+    },
+    {
+      "title": "Find a rival account",
+      "description": "Construct another credible explanation for the expected improvement."
+    },
+    {
+      "title": "Prepare a challenge",
+      "description": "Practise asking for evidence and uncertainty without dismissing the proposer."
+    }
+  ],
+  "artefact": "A causal-assumption register for one intervention.",
+  "application": "Use a current proposal with its author’s agreement. Trace the reasoning behind the intended improvement and discuss which assumptions are costly or consequential if wrong. Agree what needs checking before commitment and what can be reviewed during delivery. Keep the resulting register short enough to use in a real decision. This application develops the participant’s judgement; it doesn’t claim to establish causation from a single favourable result.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes systems inquiry and method choice. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Is this an evaluation service?",
+      "a": "The focus is learning to examine claims. Any evaluation commission would require its own agreed scope."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a causal-assumption register for one intervention. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "judging-complexity-in-public-service-change",
+    "feedback-loops-for-leaders",
+    "behavioural-insight-for-change-leads"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

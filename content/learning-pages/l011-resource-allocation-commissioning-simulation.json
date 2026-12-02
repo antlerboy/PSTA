@@ -1,0 +1,60 @@
+{
+  "id": "L011",
+  "slug": "resource-allocation-commissioning-simulation",
+  "title": "Practise resource allocation in a commissioning simulation",
+  "description": "Explore practise resource allocation in a commissioning simulation through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Commissioning simulation",
+  "question": "How do we practise resource decisions without putting services at risk?",
+  "audience": "Commissioners, managers, and system partners who allocate limited resources across connected services.",
+  "problem": "A resource decision can improve the figures in one service and move pressure into another. In live work, those effects may take time to emerge and be difficult to discuss across organisational boundaries. A facilitated simulation lets a group make decisions, encounter responses, and examine the assumptions behind its choices in a contained setting. This application focuses on resource allocation and consequences. It is a learning exercise, with the actual scenario, participant mix, and emphasis confirmed before the programme is booked.",
+  "outcomes": [
+    "Record the assumptions behind a simulated resource-allocation decision.",
+    "Trace effects on other services, relationships, and outcomes during the exercise.",
+    "Identify one workplace resource question requiring further inquiry."
+  ],
+  "content": [
+    {
+      "title": "Make the allocation",
+      "description": "Choose where resources should go in the simulation and state what result you expect, including the effect on others."
+    },
+    {
+      "title": "Follow the consequences",
+      "description": "Compare the observed response with the original expectation and ask where another service absorbed pressure or changed behaviour."
+    },
+    {
+      "title": "Rework the decision",
+      "description": "Try a different allocation or collaboration and use the debrief to examine what changed in the group’s judgement."
+    }
+  ],
+  "artefact": "A simulated resource decision log and a workplace inquiry question.",
+  "application": "Use the debrief to question how your organisation currently makes resource choices. Bring back a specific assumption to test with colleagues, such as where pressure goes when one budget is reduced. Keep the simulated result separate from evidence about your own service. A simulation can reveal habits of attention and decision-making; it cannot establish the right budget allocation for a real place or justify a financial claim without further work.",
+  "format": "The existing commissioning simulation uses an immersive, facilitated public-service setting with reflection and a structured debrief. Agree the emphasis, participant mix, group size, location, and facilitation before booking.",
+  "time": "Normally two consecutive programme days. Confirm preparation and the time needed to translate the debrief into a workplace action.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public commissioning simulation explicitly covers resource allocation, collaboration, performance frameworks, interactions between strategy and operations, and the social effects of decisions. It is a practice setting rather than a prediction of a real system.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-simulation/"
+  ],
+  "faqs": [
+    {
+      "q": "Will the simulation model our exact services?",
+      "a": "The public offer describes a facilitated public-service simulation, not a commissioned model of your place. Discuss whether contextual preparation is appropriate; do not assume a bespoke predictive model is included."
+    },
+    {
+      "q": "Can finance and provider colleagues join?",
+      "a": "A mixed group may illuminate resource choices from different positions. Confirm group size, roles, accessibility, and the learning purpose when agreeing the cohort."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "performance-framework-commissioning-simulation",
+    "commissioning-resource-choices-learning",
+    "provider-market-development-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

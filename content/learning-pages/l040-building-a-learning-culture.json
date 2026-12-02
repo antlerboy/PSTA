@@ -1,0 +1,61 @@
+{
+  "id": "L040",
+  "slug": "building-a-learning-culture",
+  "title": "Learning to change the conditions for organisational learning",
+  "description": "Investigate why lessons don’t change everyday work. Examine one organisational routine and propose conditions for useful learning with support from the PSTA.",
+  "category": "Systems and leadership",
+  "question": "Why do people keep learning lessons that the organisation doesn’t use?",
+  "audience": "Leaders whose reviews and lessons logs rarely change everyday work.",
+  "problem": "Teams can complete reflective exercises while the incentives, meeting routines, and approval habits remain untouched. Learning then becomes something reported after the event instead of something that informs action. This proposed focus asks a leader to examine one recurring organisational routine. Participants look at what can be said, what gets heard, and what happens to inconvenient information. The work concerns observable conditions for learning, rather than a claim that a workshop can install a desirable culture across an organisation.",
+  "outcomes": [
+    "Identify a routine that suppresses or supports useful learning.",
+    "Describe how one unwelcome observation travels through the organisation.",
+    "Agree a change to a routine and a way to review its effect."
+  ],
+  "content": [
+    {
+      "title": "Follow a lesson",
+      "description": "Trace a past review finding to the decisions and work it did or didn’t change."
+    },
+    {
+      "title": "Inspect a meeting",
+      "description": "Compare its stated purpose with the information and behaviour it rewards."
+    },
+    {
+      "title": "Change the conditions",
+      "description": "Draft a small alteration that makes challenge or revision easier to act on."
+    }
+  ],
+  "artefact": "A learning-condition inquiry and a revised routine for sponsor discussion.",
+  "application": "Select a meeting, review, or handover that you can observe and influence. Ask participants what information they withhold, repeat, or cannot use, without turning their responses into a performance judgement. Agree a practical alteration with the responsible person and review its consequences. The evidence should show what changed in the routine and in subsequent action. It needn’t claim that the whole organisational culture has changed.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes culture, assumptions, and learning through change. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Can one participant change the whole culture?",
+      "a": "That isn’t promised. The proposed application concerns a bounded routine and the conditions around it."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a learning-condition inquiry and a revised routine for sponsor discussion. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "peer-challenge-for-public-service-leaders",
+    "leadership-reflection-and-self-inquiry",
+    "learning-perspective-in-transformation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "L043",
+  "slug": "peer-challenge-for-public-service-leaders",
+  "title": "Practise giving and receiving peer challenge",
+  "description": "Make peer challenge useful for a live decision. Develop an inquiry record, compare evidence and assumptions, and review follow-through in learning with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How can I challenge a peer’s account usefully and make better use of challenge to my own?",
+  "audience": "Individual cohort participants developing their practice in giving, receiving, and using peer challenge.",
+  "problem": "An individual can leave peer learning with several suggestions while still unsure which question changed their understanding. Giving challenge is a practice in its own right: it can expose an assumption or simply impose the challenger’s preferred answer. This proposed focus helps a participant examine both sides of that interaction. Participants prepare a live question, practise offering evidence-based challenge, and review their response when their own account is questioned. The emphasis is on the individual’s judgement and subsequent decision, rather than designing the group’s learning process.",
+  "outcomes": [
+    "State the question you want peers to help examine.",
+    "Offer a challenge linked to evidence or an explicit assumption.",
+    "Record how peer input changed or confirmed a subsequent decision."
+  ],
+  "content": [
+    {
+      "title": "Bring a question",
+      "description": "Prepare a short account that names a decision, uncertainty, and the help wanted."
+    },
+    {
+      "title": "Practise challenge",
+      "description": "Compare questions that open inquiry with advice that closes it too early."
+    },
+    {
+      "title": "Follow through",
+      "description": "Return to the group with what you did and what the peer contribution changed."
+    }
+  ],
+  "artefact": "A participant’s peer-challenge practice record showing a question, response, and effect on a later decision.",
+  "application": "Bring an appropriate issue to an agreed peer conversation and specify the help you want. Practise offering a challenge tied to evidence or an assumption, then ask how it affected the other person’s thinking. When receiving challenge, record what you revised, retained, or need to investigate. Review the effect on a later decision. This application develops participant practice; designing and convening the group’s action-learning cycle is a separate learning task.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes peer learning and facilitated support. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Can peers make decisions for my organisation?",
+      "a": "No. Participants retain responsibility for their own decisions and the authority required to take them."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a participant’s peer-challenge practice record showing a question, response, and effect on a later decision. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "coaching-practice-for-change-leads",
+    "cross-organisation-leadership-cohort",
+    "learning-perspective-in-transformation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "source_checked_on": "2026-12-01",
+  "publication_approved_on": "2026-12-02"
+}

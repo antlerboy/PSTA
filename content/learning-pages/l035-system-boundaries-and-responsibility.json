@@ -1,0 +1,61 @@
+{
+  "id": "L035",
+  "slug": "system-boundaries-and-responsibility",
+  "title": "Learning to examine system boundaries",
+  "description": "Examine who and what sits outside a transformation project’s scope. Prepare a boundary statement and review questions through applied learning with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "What are we leaving outside the problem we’ve agreed to solve?",
+  "audience": "Transformation leads whose project scope excludes people or dependencies that affect the outcome.",
+  "problem": "A project boundary makes work manageable, but it also determines which consequences appear in the discussion. A service can meet its own target while sending work elsewhere, or define success without the people who bear its costs. This proposed focus helps participants inspect a boundary as a choice made by particular people for particular purposes. They practise explaining what the boundary includes, whose knowledge it privileges, and what must be monitored beyond it before accepting a local improvement claim.",
+  "outcomes": [
+    "State the purpose and owner of a proposed system boundary.",
+    "Identify two consequences excluded by the current project scope.",
+    "Revise a boundary or justify retaining it with explicit checks."
+  ],
+  "content": [
+    {
+      "title": "Draw two boundaries",
+      "description": "Compare a boundary around the organisation with one around the resident’s purpose."
+    },
+    {
+      "title": "Locate missing experience",
+      "description": "Identify who could challenge the account and what evidence they could contribute."
+    },
+    {
+      "title": "Revisit scope",
+      "description": "Write a scope decision that acknowledges consequences beyond the managed project."
+    }
+  ],
+  "artefact": "A boundary statement with exclusions and review questions.",
+  "application": "Apply the learning to a project scope or benefits claim that already exists. Ask someone outside its formal boundary to test the account of consequences, with appropriate permission and access. Revise the scope where justified, or record why the boundary remains and how excluded effects will be checked. The sponsor gains a reviewable decision about responsibility, rather than a larger diagram that nobody has authority or capacity to use.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes systems inquiry and different perspectives. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Must every inquiry cover the whole system?",
+      "a": "No. The learning makes practical boundaries explicit and open to challenge; it doesn’t promise a complete view."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a boundary statement with exclusions and review questions. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "holding-competing-perspectives",
+    "citizen-perspective-in-transformation-learning",
+    "integrating-five-perspectives-in-transformation"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

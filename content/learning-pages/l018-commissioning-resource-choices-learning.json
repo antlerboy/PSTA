@@ -1,0 +1,61 @@
+{
+  "id": "L018",
+  "slug": "commissioning-resource-choices-learning",
+  "title": "Examine resource choices in commissioning",
+  "description": "Explore examine resource choices in commissioning through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Commissioning foundations",
+  "question": "How do commissioners examine what their resources can achieve?",
+  "audience": "Commissioners making choices under financial pressure, and colleagues who need to understand the consequences together.",
+  "problem": "A resource discussion can narrow to the budget held by one organisation while the work, costs, and consequences sit across several services and people’s own lives. A different option may appear cheaper because it moves effort elsewhere or assumes capacity that is not available. This learning application helps commissioners make those assumptions explicit in one live question. It draws on the foundation programme’s resource question and the National Commissioning Academy’s connection between outcomes, providers, measures, and partner decisions.",
+  "outcomes": [
+    "Describe the resources and dependencies behind a commissioning option.",
+    "Separate an evidenced constraint from an assumption about capacity or cost.",
+    "Compare options with their likely consequences and remaining evidence gaps."
+  ],
+  "content": [
+    {
+      "title": "Make resources visible",
+      "description": "List the money, time, skills, relationships, and decision capacity on which a current option depends."
+    },
+    {
+      "title": "Trace displaced work",
+      "description": "Ask where effort or pressure goes when the option changes, including effects on providers, partner services, and people seeking help."
+    },
+    {
+      "title": "Compare choices",
+      "description": "Set out two possible moves and identify which evidence would most help the authorised decision-maker choose between them."
+    }
+  ],
+  "artefact": "A resource-choice account showing dependencies, consequences, and evidence gaps.",
+  "application": "Use the account with finance, delivery, and partner colleagues who can challenge the assumptions. Distinguish a learning estimate from a validated business case and record where the available evidence is weak. Agree a next inquiry before claiming a saving or committing resources. The programme supports a better commissioning conversation. It does not provide financial advice, approve a budget decision, or establish that a proposed change will release cash.",
+  "format": "The existing commissioning ten-step introduction is a facilitated cohort programme, with workplace practice and action learning. The application described here would be agreed within that programme; it is not a separately scheduled course.",
+  "time": "Three programme days, normally spaced about two weeks apart. Confirm preparation, workplace practice, delivery mode, and dates before booking.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public ten-step introduction covers purpose, commissioning, leadership, citizens, resources, quality, procurement, values, partnerships, and innovation. It describes application between three spaced programme days.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-ten-step-introduction/",
+    "https://publicservicetransformation.org/programmes/national-commissioning-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Will we calculate savings?",
+      "a": "A learning exercise may examine resource assumptions, but no verified saving is promised. A financial claim needs an agreed method, reliable data, and the appropriate organisational review."
+    },
+    {
+      "q": "How is this different from the simulation?",
+      "a": "This application examines a live resource question using authorised local evidence. The simulation is a separate practice setting where participants can encounter consequences without treating them as predictions for their own service."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "resource-allocation-commissioning-simulation",
+    "provider-market-development-learning",
+    "social-value-and-contract-outcomes-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}
