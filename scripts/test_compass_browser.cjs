@@ -43,6 +43,21 @@ const server = http.createServer(async (req, res) => {
     return destination;
   }
   try {
+    await page.goto(origin + '/tools/');
+    await page.getByRole('link', {name: 'Strategic Commissioning Options Appraisal (SCOA)', exact: true}).click();
+    assert.equal(await page.locator('h1').textContent(), 'Strategic Commissioning Options Appraisal (SCOA)');
+    const toolkitDownloads = await page.locator('main a[download]').evaluateAll(links => links.map(link => link.getAttribute('href')));
+    assert.equal(toolkitDownloads.length, 4);
+    assert.equal(toolkitDownloads.filter(url => url.endsWith('.xlsx')).length, 1);
+    assert.equal(toolkitDownloads.filter(url => url.endsWith('.pdf')).length, 3);
+    for (const url of toolkitDownloads) {
+      const response = await page.request.get(origin + url);
+      assert.equal(response.status(), 200, url);
+      assert.ok((await response.body()).length > 1000, url);
+    }
+    await page.getByRole('link', {name: 'Use the full SCOA toolkit', exact: true}).click();
+    assert.match(await page.locator('h1').textContent(), /original strategic commissioning options appraisal toolkit/i);
+    console.log('Full SCOA entry route, workbook, and three guides checked');
     await page.goto(origin + '/tools/commissioning-compass/workspace/');
     console.log('Original Compass loaded');
     await page.locator('[data-record="title"]').fill('Browser portability check');
