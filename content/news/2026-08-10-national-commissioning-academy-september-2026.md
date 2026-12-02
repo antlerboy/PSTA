@@ -6,7 +6,7 @@ author: "The PSTA"
 social: "The National Commissioning Academy starts in January 2027. Exact dates and the full timetable are to be confirmed. The next cohort combines anchor days, expert sessions, action learning, a national peer network, and a practical 100-day plan. Places are £2,490 excluding VAT, with discounts for group bookings and host organisations."
 channels: "RedQuadrant LinkedIn, The PSTA LinkedIn, Quadrant Resourcing LinkedIn, Benjamin's LinkedIn, Benjamin's X / Twitter"
 newsletter: yes
-distribute: no
+distribute: yes
 draft: false
 ---
 
