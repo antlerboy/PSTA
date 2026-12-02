@@ -1,0 +1,62 @@
+{
+  "id": "L019",
+  "slug": "action-learning-for-commissioners",
+  "title": "Choose a commissioning route with workplace application",
+  "description": "Compare commissioning learning routes by application between days. Agree protected time, a live challenge, peer support, and manager follow-through.",
+  "category": "Commissioning leadership",
+  "question": "Which commissioning learning route gives us a realistic opportunity to apply learning between days?",
+  "audience": "Commissioning learners and their managers comparing programme commitments and the conditions for workplace application.",
+  "problem": "A learner can attend every programme day and still lack time, access, or support to apply the material between sessions. For a manager choosing a commissioning route, the useful comparison includes what the participant will work on and how it connects back to the organisation. This buying application uses the published commissioning programmes’ emphasis on workplace learning. It helps the learner and manager agree a live challenge, protected practice time, and a return route before committing to a programme with application between days.",
+  "outcomes": [
+    "Compare the workplace commitment of suitable commissioning learning routes.",
+    "Choose a live challenge and confirm the time, access, and managerial support it needs.",
+    "Prepare an agreement for reviewing participant learning and subsequent work decisions."
+  ],
+  "content": [
+    {
+      "title": "Compare programme commitments",
+      "description": "Ask what application is expected between programme days and how it relates to the participant’s current responsibilities."
+    },
+    {
+      "title": "Choose usable work",
+      "description": "Select a commissioning question the learner can act on with the necessary access and managerial support."
+    },
+    {
+      "title": "Agree follow-through",
+      "description": "Plan how the learner will share evidence and seek decisions, including where peer support helps."
+    }
+  ],
+  "artefact": "A commissioning programme commitment comparison and learner-manager application agreement.",
+  "application": "Compare suitable published routes with the PSTA and ask what participants would need to do between sessions. Use a real commissioning challenge to check whether the learner has the time, access, and responsibility to make that commitment useful. Agree a manager review and what information can be shared with peers before booking. The application is a better programme choice and workplace agreement; it does not confirm a separate action-learning set or teach a group facilitator how to run one.",
+  "format": "The National Commissioning Academy combines shared programme days, smaller action-learning groups, peer challenge, and work on a live commissioning question. Discuss fit with the current cohort or request an organisational design.",
+  "time": "The National Commissioning Academy’s next intake is January 2027. Exact dates and the full timetable are to be confirmed. Allow for workplace application between sessions as well as attendance.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public description of the National Commissioning Academy description connects citizen experience, measures, provider incentives, partner decisions, workplace changes, and a 100-day plan. Previous-participant accounts support the applied format, not a guarantee for a new participant.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/national-commissioning-academy/",
+    "https://publicservicetransformation.org/programmes/commissioning-ten-step-introduction/"
+  ],
+  "faqs": [
+    {
+      "q": "Is there an action-learning set I can join now?",
+      "a": "The public description of the National Commissioning Academy and ten-step introduction describe action learning within their programmes. Confirm the current cohort, set arrangements, dates, and availability through an enquiry."
+    },
+    {
+      "q": "What should I bring to a session?",
+      "a": "Bring a live question, a clear account of what you can influence, and a willingness to examine your own contribution. Use only information you are authorised to discuss with the group."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "commissioning-leadership-development",
+    "commissioning-academy-team-places",
+    "commissioning-innovation-experiments"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "source_checked_on": "2026-12-01",
+  "publication_approved_on": "2026-12-02"
+}

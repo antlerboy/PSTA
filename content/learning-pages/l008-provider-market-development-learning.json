@@ -1,0 +1,61 @@
+{
+  "id": "L008",
+  "slug": "provider-market-development-learning",
+  "title": "Learn to examine provider markets and provision choices",
+  "description": "Explore learn to examine provider markets and provision choices through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Citizens and providers",
+  "question": "How do we understand provider capacity before deciding what to commission?",
+  "audience": "Commissioners and provider-development leads making choices about future provision.",
+  "problem": "A decision about provision can be framed as a choice between specifications while the ability to deliver depends on workforce, relationships, incentives, and other commissioners. Provider capacity is not captured by a list of organisations willing to tender. This learning application examines the conditions shaping what providers and partners can do, and how those conditions relate to a public outcome. Bring a live provision question. Any detailed market-development syllabus, specialist contribution, and delivery arrangement must be confirmed as part of the learning design.",
+  "outcomes": [
+    "Map providers, dependencies, and decision-makers relevant to one provision choice.",
+    "Separate evidence about capacity from assumptions about the market.",
+    "Identify a conversation or test that could improve the provision decision."
+  ],
+  "content": [
+    {
+      "title": "Map provision",
+      "description": "Describe who currently contributes to the outcome, including community activity and services outside the contract boundary."
+    },
+    {
+      "title": "Examine capacity",
+      "description": "Compare what is known about resources and constraints with what the proposed arrangement would require providers to do."
+    },
+    {
+      "title": "Test a choice",
+      "description": "Set out alternative provision choices and identify which assumption needs testing with providers or partners before selecting one."
+    }
+  ],
+  "artefact": "A provision and dependency map with an evidence question for a future commissioning choice.",
+  "application": "Use the map to prepare a discussion with people who understand delivery, not only those writing the specification. Record what they can substantiate and what remains uncertain. Bring the response back to peer learning and revise the provision question. The exercise supports commissioning judgement; it does not replace a market assessment, procurement process, or commercial due diligence. Agree how confidential provider information will be handled and which decisions the group can influence.",
+  "format": "The National Commissioning Academy combines shared programme days, smaller action-learning groups, peer challenge, and work on a live commissioning question. Discuss fit with the current cohort or request an organisational design.",
+  "time": "The National Commissioning Academy’s next intake is January 2027. Exact dates and the full timetable are to be confirmed. Allow for workplace application between sessions as well as attendance.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public description of the National Commissioning Academy description connects citizen experience, measures, provider incentives, partner decisions, workplace changes, and a 100-day plan. Previous-participant accounts support the applied format, not a guarantee for a new participant.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/national-commissioning-academy/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "faqs": [
+    {
+      "q": "Does the published curriculum include market development?",
+      "a": "The National Commissioning Academy covers commissioning decisions involving providers and partners; Leading Transformation includes commissioning and provision choices. Detailed market-development content and faculty require agreement for this application."
+    },
+    {
+      "q": "Will the PSTA select providers for us?",
+      "a": "This page concerns learning to examine provision choices. Provider selection, procurement support, or implementation would need separately agreed responsibilities and scope; they are not included by implication."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "commissioner-provider-relationship-skills",
+    "commissioning-resource-choices-learning",
+    "commissioning-systems-mapping-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "L074",
+  "slug": "commission-place-based-transformation-academy",
+  "title": "Commission a transformation academy for a place",
+  "category": "Place-based learning",
+  "question": "How can local partners commission a learning academy around shared service challenges?",
+  "audience": "Place and regional sponsors who need a mixed cohort to learn through several connected projects across local services.",
+  "problem": "A place can send people on separate courses while the shared service difficulties remain nobody’s learning responsibility. Partners may want a sustained cohort that works on connected projects, with senior sponsors able to respond to what participants discover. The public place-based academy route provides a basis for that conversation. This buying application helps sponsors choose the shared pressure, the project mix, and the people who need to learn together before requesting a design. It goes beyond convening a group around one partnership decision.",
+  "outcomes": [
+    "Prepare a cohort brief connecting a shared place challenge with several bounded learning projects.",
+    "State each partner’s contribution to participant time, evidence, access, and sponsor decisions.",
+    "Agree how project findings and participant learning will inform the next phase."
+  ],
+  "content": [
+    {
+      "title": "Choose connected projects",
+      "description": "Compare possible projects against the shared pressure, participant authority, and opportunities to learn across local services."
+    },
+    {
+      "title": "Design the cohort",
+      "description": "Identify the people needed for the projects, whose experience is missing, and how sponsors will remain connected."
+    },
+    {
+      "title": "Specify follow-through",
+      "description": "Agree project reviews, participant learning evidence, and decisions about what happens after the academy."
+    }
+  ],
+  "artefact": "A place-based academy enquiry brief with a cohort map, project selection, and sponsor commitments.",
+  "application": "Send David Mason the shared pressure, candidate projects, participating organisations, possible cohort, and sponsors. Before buying, test whether each project has a real owner, protected participant time, suitable evidence, and an opportunity to act. Agree how people affected by the work will contribute and how participation is supported. Review the cohort’s demonstrated learning alongside project findings. A useful result can include stopping a poorly founded project; the academy does not guarantee every project will succeed.",
+  "prerequisites": "A shared local challenge, potential sponsors, people able to work across relevant services, and realistic access to authorised project evidence.",
+  "proof": "The public place-based academy page describes the programme format and a Somerset example. That supports the learning route; it does not establish that the same projects, results, faculty, or arrangements can be reproduced for another place.",
+  "faqs": [
+    {
+      "q": "How does this differ from a Systems Leadership Academy?",
+      "a": "This enquiry concerns a place-based academy with several connected challenge projects and a sustained mixed cohort. The Systems Leadership Academy’s published outline centres on a shared partnership issue. Confirm which design fits the work rather than choose by title alone."
+    },
+    {
+      "q": "Does the programme deliver the projects for us?",
+      "a": "Participants apply the learning through their work, with sponsor support. Any additional consultancy or delivery capacity needs a separately agreed scope and responsibilities."
+    },
+    {
+      "q": "Can we use the published guide scope as a confirmed booking?",
+      "a": "No. The PSTA and sponsors agree the actual design, faculty, participant work, timing, fee, and access arrangements in a written proposal before booking."
+    }
+  ],
+  "description": "Prepare a place-based academy enquiry around several live projects. Agree the cohort, sponsor support, learning, and follow-through with the PSTA.",
+  "format": "The public place-based and regional academy route combines a mixed cohort, masterclasses, action learning, live projects, and senior sponsorship. Its current guide scope is up to 24 participants, six development days, six facilitated action-learning sessions, and support to review up to four projects. Confirm the cohort design and written proposal before booking.",
+  "time": "The published guide scope runs over six months. Agree session dates, preparation, project application, and sponsor review time for the actual place.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/place-based-academies/",
+    "https://publicservicetransformation.org/transformation-academies/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "cross-organisation-leadership-cohort",
+    "learn-to-convene-neighbourhood-work",
+    "learn-cross-boundary-governance"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

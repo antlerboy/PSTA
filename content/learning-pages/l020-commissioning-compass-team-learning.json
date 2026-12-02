@@ -1,0 +1,69 @@
+{
+  "id": "L020",
+  "slug": "commissioning-compass-team-learning",
+  "title": "Use the Commissioning Compass to choose team learning",
+  "description": "Explore use the Commissioning Compass to choose team learning through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Commissioning self-assessment",
+  "question": "How can a team use the Commissioning Compass to choose what it needs to learn?",
+  "audience": "Commissioning leads and colleagues who have different accounts of current practice and need a grounded learning priority.",
+  "problem": "A team can ask for training before agreeing what it needs to understand or do differently. Colleagues may describe commissioning from different positions, and a single average score can conceal that difference. The public Commissioning Compass offers question sets that can support a more useful discussion when answers are connected to evidence. This application starts with comparing accounts and choosing a learning question. It does not turn the tool into an inspection, a validated external maturity ranking, or an automatic recommendation to buy a programme.",
+  "outcomes": [
+    "Choose a Compass edition that fits the purpose of the inquiry.",
+    "Compare colleagues’ answers with the evidence supporting them.",
+    "Agree a learning priority, a decision owner, and a review question."
+  ],
+  "content": [
+    {
+      "title": "Choose the edition",
+      "description": "Decide whether a short initial view, the full assessment, or the beta prompts are useful for the question at hand."
+    },
+    {
+      "title": "Compare separately formed views",
+      "description": "Ask colleagues to answer before the discussion, then examine differences without forcing early agreement or hiding them in an average."
+    },
+    {
+      "title": "Turn a difference into learning",
+      "description": "Select a disagreement or evidence gap and decide what the team needs to investigate, practise, or learn next."
+    }
+  ],
+  "artefact": "An evidence-backed comparison of Compass answers and a team learning question.",
+  "application": "Open the free Commissioning Compass workspace and ask colleagues to record their own evidence before comparing answers. Choose one consequential difference, decide what to find out, and give the inquiry an owner and review point. Keep reflection local and follow the tool's save, export, and privacy instructions. If the team needs help to move the discussion on, send David Mason the learning question and a brief non-sensitive account. Ask whether a facilitated discussion or an existing programme would fit, and confirm availability before committing. A programme purchase isn't needed to start.",
+  "format": "Start with the public Commissioning Compass and a team comparison of answers. A facilitated learning discussion, support, or programme that follows is separately scoped through an enquiry; it is not included in use of the free tool.",
+  "time": "Time depends on the edition, evidence available, and team discussion. Agree any facilitated session and subsequent learning commitment before booking.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The live public pages distinguish sixteen-question smartCompass, the original eight-aspect Commissioning Compass with 79 questions, and the forty-prompt v2.0 beta. The original assessment workspace is live on the PSTA website and describes local saving and downloads. These are public tool routes; any facilitated learning design requires separate agreement.",
+  "source_urls": [
+    "https://publicservicetransformation.org/tools/commissioning-compass/",
+    "https://publicservicetransformation.org/tools/commissioning-compass/workspace/",
+    "https://publicservicetransformation.org/tools/smart-compass/",
+    "https://publicservicetransformation.org/tools/smart-compass/workspace/",
+    "https://publicservicetransformation.org/tools/compass-v2-beta/"
+  ],
+  "faqs": [
+    {
+      "q": "Which versions are publicly listed?",
+      "a": "smartCompass has sixteen reflective questions. The original Commissioning Compass covers eight aspects with 79 questions. The v2.0 beta has forty prompts and is labelled a working edition. Use the named edition consistently and do not treat their responses as interchangeable scores."
+    },
+    {
+      "q": "Do our answers have to be submitted to use the tools?",
+      "a": "The original assessment workspace describes saving on the device or downloading a copy without submitting answers. smartCompass also has optional report-request arrangements; check the displayed snapshot and terms before choosing to send anything. Agree any sharing for facilitated learning separately."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "in-house-commissioning-foundations",
+    "learning-outcomes-based-commissioning",
+    "commissioning-systems-mapping-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "source_checked_on": "2026-12-01",
+  "publication_approved_on": "2026-12-02",
+  "primary_action": {
+    "label": "Use the free Commissioning Compass",
+    "href": "/tools/commissioning-compass/workspace/"
+  }
+}

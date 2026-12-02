@@ -1,0 +1,62 @@
+{
+  "id": "L091",
+  "slug": "learn-to-convene-neighbourhood-work",
+  "title": "Learn to convene neighbourhood work",
+  "category": "Neighbourhood and place",
+  "question": "How can neighbourhood convenors create a useful basis for action with people from different settings?",
+  "audience": "Neighbourhood convenors, place leads, and public service partners with a live local question",
+  "problem": "A neighbourhood meeting can bring many organisations together while leaving residents unsure what it is for or what they can influence. Attendance may be counted as participation even when the purpose and next decision remain held elsewhere. This application helps convenors examine who needs to be involved, how people enter the work, and what a useful first action would require. It suits a live neighbourhood question where participants can test their approach with those expected to take part.",
+  "outcomes": [
+    "Explain the purpose and authority of a proposed neighbourhood gathering in ordinary language.",
+    "Identify missing perspectives, practical participation barriers, and dependencies for action.",
+    "Design and review a bounded convening step with a clear route from discussion to a decision."
+  ],
+  "content": [
+    {
+      "title": "Examine the invitation",
+      "description": "Test what the invitation asks people to do and what influence it honestly offers."
+    },
+    {
+      "title": "Map participation and relationships",
+      "description": "Consider who experiences the question, who can act, and whose absence could change the account."
+    },
+    {
+      "title": "Design the first useful step",
+      "description": "Plan a conversation or activity with an agreed output, responsible follow-through, and participant feedback."
+    }
+  ],
+  "artefact": "A neighbourhood convening brief and first-step design with participation and decision arrangements.",
+  "application": "Choose one local question rather than attempt to represent an entire neighbourhood. Check the purpose and invitation with relevant residents and practitioners through appropriate existing routes. Rehearse how the gathering will handle disagreement and explain limits to influence. After the step, examine whose experience was heard, what action became possible, and what remained outside the convenor’s authority. Use that evidence to revise the next invitation or working arrangement.",
+  "prerequisites": "A genuine neighbourhood question, an appropriate route to local participation, and clarity about the convenor’s role.",
+  "proof": "Leading Transformation includes community strengths, co-production, relational services, and convening across communities and organisations. Exact local delivery needs agreement.",
+  "faqs": [
+    {
+      "q": "Will the PSTA recruit a representative neighbourhood group?",
+      "a": "Recruitment, representation, access support, and community relationships need a specific local agreement. The learning can develop convenors’ practice, but this page does not promise a ready-made participant group or authority to speak for a neighbourhood."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Develop neighbourhood convenors’ ability to design useful participation and action. Discuss a live local question and applied team learning with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-design-co-production",
+    "learn-from-community-strengths",
+    "learn-to-design-facilitation"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

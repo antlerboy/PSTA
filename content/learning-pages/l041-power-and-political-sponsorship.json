@@ -1,0 +1,62 @@
+{
+  "id": "L041",
+  "slug": "power-and-political-sponsorship",
+  "title": "Learn to negotiate sponsorship for a contested change",
+  "description": "Examine power and competing obligations around a contested change. Prepare a specific sponsorship request and clarify the decision through learning with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How do I negotiate sponsor support when the change challenges an existing commitment?",
+  "audience": "Change leads negotiating political or organisational support for a contested change with a sponsor who holds relevant authority.",
+  "problem": "A sponsor may endorse a programme while avoiding the decision that blocks it. A change lead may interpret that as poor commitment when the sponsor is balancing obligations the programme has never examined. This proposed focus treats power and sponsorship as part of the work to understand. It helps participants clarify the contested choice, the sponsor’s authority and constraints, and the support required. Political sensitivity is handled through careful inquiry, not through promises of a technique that makes opposition disappear.",
+  "outcomes": [
+    "Distinguish endorsement from a specific act of sponsorship.",
+    "Map the authority and constraints around one contested choice.",
+    "Prepare a sponsor conversation with an explicit request and response."
+  ],
+  "content": [
+    {
+      "title": "Name the blocked choice",
+      "description": "Describe the decision that the programme needs without disguising it as a communication problem."
+    },
+    {
+      "title": "Read the position",
+      "description": "Examine the sponsor’s responsibilities and competing obligations before asking for action."
+    },
+    {
+      "title": "Contract for support",
+      "description": "Practise a conversation that records what will happen, by whom, and when."
+    }
+  ],
+  "artefact": "A contested-change sponsorship brief with an explicit request, constraints, and response.",
+  "application": "Use a change that challenges an existing priority, relationship, or commitment and can be discussed within an agreed setting. Identify the sponsor decision required and seek the sponsor’s account of their competing responsibilities before making a specific request. Record the response and its implications for the change. This is a learning application about power and contested support, distinct from running the routine sponsor reviews of an already-agreed team programme.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes power, responsibility, and distributed leadership. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Will this teach political persuasion techniques?",
+      "a": "The proposed focus is responsible inquiry and explicit sponsorship agreements, rather than a promise to secure agreement."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a contested-change sponsorship brief with an explicit request, constraints, and response. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "leading-without-hierarchical-authority",
+    "political-perspective-in-transformation-learning",
+    "bespoke-systems-leadership-cohort"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "source_checked_on": "2026-12-01",
+  "publication_approved_on": "2026-12-02"
+}

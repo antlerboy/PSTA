@@ -1,0 +1,62 @@
+{
+  "id": "L083",
+  "slug": "learn-to-design-facilitation",
+  "title": "Learn to design a useful group process",
+  "category": "Facilitation skills",
+  "question": "How can internal facilitators choose a group process that fits the work people need to do?",
+  "audience": "Internal facilitators, programme leads, and managers convening purposeful group work",
+  "problem": "A familiar workshop format can be chosen before the purpose, decision, participation, or power in the room has been examined. People may enjoy the session while remaining unable to act on its outputs. This application helps participants design facilitation around a real piece of work. It is for those who can clarify what a group may decide, who needs to be involved, and how the work will continue after the meeting, rather than collect activities without a setting.",
+  "outcomes": [
+    "Connect a group process to its purpose, participation, decision authority, and follow-through.",
+    "Explain why a proposed method suits the situation and where it may exclude or constrain people.",
+    "Rehearse facilitation, gather feedback, and revise the design before live use."
+  ],
+  "content": [
+    {
+      "title": "Contract the session",
+      "description": "Clarify what the convenor needs, what participants can decide, and what happens afterwards."
+    },
+    {
+      "title": "Design the participation",
+      "description": "Plan questions, sequence, access, and ways of hearing different experience without assuming equal power."
+    },
+    {
+      "title": "Rehearse and review",
+      "description": "Practise a critical segment with peers, then revise it using specific feedback about the work."
+    }
+  ],
+  "artefact": "A facilitation design and rehearsal record linked to a real group purpose and decision.",
+  "application": "Use a meeting or workshop that the participant is genuinely able to influence. Check the design with its sponsor and, where possible, with people expected to take part. Rehearse a segment that carries uncertainty, such as framing the question or handling a disagreement. After live use, examine what the group could do with the output and what the facilitator’s choices enabled, constrained, or left unaddressed in that setting.",
+  "prerequisites": "A real group task, access to its convenor, and clarity about the participant’s facilitation role.",
+  "proof": "The public curriculum includes choosing group processes, facilitating groups, and designing interventions that fit their setting.",
+  "faqs": [
+    {
+      "q": "Will we receive a standard workshop script?",
+      "a": "A script may support a particular design, but it cannot establish that the process fits your group. Discuss the setting and materials with the PSTA. The learning focus is designing, practising, and judging facilitation, with support agreed before booking."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Develop internal facilitators’ ability to design a group process for real work. Discuss purpose, participation, rehearsal, and follow-through with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-have-productive-challenge-conversations",
+    "learn-to-design-co-production",
+    "learn-to-choose-change-methods"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

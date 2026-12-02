@@ -1,0 +1,62 @@
+{
+  "id": "L086",
+  "slug": "learn-internal-consulting-contracting",
+  "title": "Learn to contract for internal change work",
+  "category": "Consulting skills",
+  "question": "How can internal change practitioners agree useful work with a sponsor?",
+  "audience": "Internal consultants, improvement leads, and change practitioners",
+  "problem": "An internal practitioner may be asked to facilitate a workshop when the sponsor wants agreement, diagnose a problem when a solution is already chosen, or deliver a result without access to the people involved. Accepting the task can leave everyone with a different contract. This application helps participants clarify the work, their own contribution, and the sponsor’s responsibility. It suits a real assignment where the practitioner can ask questions and renegotiate the initial request before making a substantial commitment.",
+  "outcomes": [
+    "Distinguish the sponsor’s initial request from the purpose and work that need agreement.",
+    "Specify access, roles, limits, evidence, and decisions in a practical assignment contract.",
+    "Rehearse a contracting conversation that surfaces an assumption or condition affecting the work."
+  ],
+  "content": [
+    {
+      "title": "Read the request",
+      "description": "Compare the stated task, desired result, available authority, and the practitioner’s own assumptions."
+    },
+    {
+      "title": "Rehearse the contract",
+      "description": "Practise asking for clarity about purpose, access, decisions, and what the sponsor will do."
+    },
+    {
+      "title": "Review the assignment",
+      "description": "Use experience from the work to identify when and how the agreement needs revisiting."
+    }
+  ],
+  "artefact": "A live assignment agreement and a contracting conversation record with responsibilities and limits.",
+  "application": "Use an assignment the participant is currently entering or can revisit with its sponsor. Prepare the questions that matter before discussing methods or deliverables. Rehearse a point where the practitioner needs to challenge the initial request or state a condition. Apply the conversation, then review whether the resulting agreement helped the work proceed and whether any responsibilities remained assumed rather than explicitly accepted by the relevant person.",
+  "prerequisites": "A live internal assignment and access to the person sponsoring or requesting it.",
+  "proof": "Leading Transformation includes contracting for useful work, examining personal contribution, facilitation, and live consulting-related practice.",
+  "faqs": [
+    {
+      "q": "Is this a consultancy delivery service?",
+      "a": "The PSTA develops the participant’s ability to contract and practise. It does not take over the internal assignment through this learning page. Any consulting support to deliver a change would need a separate agreement with the relevant provider."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Help internal change practitioners agree purpose, access, roles, and decisions with sponsors. Discuss practical contracting learning with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "scope-live-transformation-challenge",
+    "sponsor-transformation-learning",
+    "learn-to-choose-change-methods"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

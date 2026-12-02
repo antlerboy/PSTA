@@ -1,0 +1,62 @@
+{
+  "id": "L068",
+  "slug": "scope-live-transformation-challenge",
+  "title": "Learn to scope a live transformation challenge",
+  "category": "Applied transformation",
+  "question": "How can we choose a change that is small enough to test and substantial enough to matter?",
+  "audience": "Programme leads and teams selecting workplace learning challenges",
+  "problem": "Teams often bring either an entire organisational transformation or a minor task with little room for learning. Neither gives participants a useful way to practise judgement. A workable challenge needs a real consequence, access to the work, a sponsor, and enough uncertainty to justify inquiry. This application helps a team turn its starting concern into a bounded challenge, while keeping sight of the wider service and the people who might experience effects outside the chosen boundary.",
+  "outcomes": [
+    "Describe a challenge with a named service consequence, learning question, and practical boundary.",
+    "Identify access, authority, and evidence needed before a workplace test can begin.",
+    "Explain what the challenge excludes and how the team will notice effects beyond it."
+  ],
+  "content": [
+    {
+      "title": "Compare candidate challenges",
+      "description": "Assess live options for learning value, service relevance, authority, and access rather than ease alone."
+    },
+    {
+      "title": "Draw a working boundary",
+      "description": "Follow one person’s experience across the proposed boundary and note what the team would otherwise miss."
+    },
+    {
+      "title": "Stress-test the brief",
+      "description": "Ask colleagues to challenge assumptions, dependencies, and the proposed evidence before the sponsor agrees it."
+    }
+  ],
+  "artefact": "A workplace challenge brief with scope, dependencies, learning questions, and an initial test boundary.",
+  "application": "Take the brief to people who do the work and ask where it misdescribes their experience. Use their corrections to refine the first observation or test. Review whether the scope gives the team enough room to learn without requiring a whole service redesign. Keep a record of issues deliberately deferred, who can address them, and what would cause the sponsor to revisit the boundary during the programme.",
+  "prerequisites": "Two or more possible challenges, service access, and a sponsor who can agree a practical boundary.",
+  "proof": "Leading Transformation uses a live practice challenge. The team programme starts by agreeing a service change and the evidence the team can collect.",
+  "faqs": [
+    {
+      "q": "Do we need a finished project plan first?",
+      "a": "Bring the concern and existing constraints. The learning is partly about choosing a useful inquiry. The PSTA and sponsor still need enough clarity about access, responsibility, and feasibility to agree the programme before booking."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Choose a workplace challenge with useful scope, evidence, and authority. Discuss a sponsor-agreed applied learning programme for your team with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "clarify-transformation-purpose",
+    "learn-to-choose-change-methods",
+    "learn-to-design-workplace-experiments"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

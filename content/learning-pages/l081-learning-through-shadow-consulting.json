@@ -1,0 +1,62 @@
+{
+  "id": "L081",
+  "slug": "learning-through-shadow-consulting",
+  "title": "Learn through shadow consulting on change work",
+  "category": "Applied practitioner development",
+  "question": "Could shadow consulting help our practitioners learn from how experienced people work?",
+  "audience": "Internal change practitioners and sponsors considering learning through observation, guided practice, and debrief around real work.",
+  "problem": "A practitioner can know a framework without seeing how someone chooses a question, contracts for an intervention, or changes approach during a difficult piece of work. The public Transformation Academies page lists shadow consulting among possible formats. This enquiry explores whether that option could support a particular development need. It starts with the practice to be learned and the work suitable for observation. A published format name does not establish access to client work, a placement, a mentor, or materials ready for unrestricted use.",
+  "outcomes": [
+    "Specify the practitioner judgement or behaviour that observation should help develop.",
+    "Prepare an observation and debrief plan with agreed responsibilities and confidentiality.",
+    "Demonstrate a learning transfer through an authorised application in the participant’s own work."
+  ],
+  "content": [
+    {
+      "title": "Choose a practice focus",
+      "description": "Identify a judgement such as contracting, inquiry, method choice, or adapting an intervention that the participant needs to examine."
+    },
+    {
+      "title": "Design observation and debrief",
+      "description": "Agree what can be observed, the questions for reflection, and the practitioner’s role during the work."
+    },
+    {
+      "title": "Transfer the learning",
+      "description": "Plan an appropriate application in the participant’s own setting and review how the observation informed it."
+    }
+  ],
+  "artefact": "A shadow-learning agreement, observation guide, and reflective application record.",
+  "application": "Bring a development need and an example of work the participant is responsible for undertaking. Ask the PSTA whether suitable shadow-learning support can be arranged, and agree the setting, practitioner, permissions, confidentiality, and debrief before booking. Use the learning record to distinguish what was observed from the observer’s interpretation, then apply a bounded lesson in the participant’s own work. No access to another organisation, its records, or confidential client practice is created by this enquiry.",
+  "prerequisites": "A defined practitioner learning need, a suitable application opportunity, and explicit agreement from everyone responsible for any work proposed for observation.",
+  "proof": "Transformation Academies includes shadow consulting among its learning options. Agree the observation setting, practitioner support, confidentiality, materials, and permitted participation before booking.",
+  "faqs": [
+    {
+      "q": "Can we book a place to observe a current client project?",
+      "a": "No placement or client access is offered by this page. Any setting and participation must be agreed with the people responsible and the PSTA before booking."
+    },
+    {
+      "q": "Will the participant work as a consultant for the host?",
+      "a": "The purpose here is learning. Any responsibility for delivering work, employment arrangement, or professional engagement needs separate explicit agreement; observation should not conceal an unagreed delivery role."
+    },
+    {
+      "q": "What would demonstrate useful learning?",
+      "a": "A clear observation record, a reasoned debrief, and an application showing how the participant’s judgement or practice developed. Agree suitable evidence and what may be shared with the sponsor."
+    }
+  ],
+  "description": "Explore shadow consulting as a learning option. Agree the work, observation, debrief, permissions, and application with the PSTA before booking.",
+  "format": "Shadow consulting can form part of an agreed Transformation Academy. Discuss the observation, guided participation, debrief, and workplace application required. The PSTA will confirm suitable work, practitioner support, materials, permissions, and delivery in the proposal.",
+  "time": "Agree observation time, preparation, debrief, workplace application, and support in the proposal.",
+  "source_urls": [
+    "https://publicservicetransformation.org/transformation-academies/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-internal-consulting-contracting",
+    "learn-to-choose-change-methods",
+    "leadership-reflection-and-self-inquiry"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

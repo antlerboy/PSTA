@@ -1,0 +1,62 @@
+{
+  "id": "L079",
+  "slug": "learn-to-judge-digital-and-ai-proposals",
+  "title": "Learn to judge digital and AI proposals",
+  "category": "Digital and service judgement",
+  "question": "What should service leaders ask before backing a digital or AI proposal?",
+  "audience": "Service leaders and commissioners assessing technology proposals",
+  "problem": "A demonstration can make a technology proposal feel more settled than the service problem it is meant to address. Teams may understand the features while being unsure who remains responsible, what evidence is missing, or how people will get help when the system fails. This application develops service judgement around a real proposal. It is for buyers who want staff to question purpose, workflow, information, and human responsibility before agreeing a test, rather than learn a particular product interface.",
+  "outcomes": [
+    "Describe the service purpose and practical problem that a technology proposal claims to address.",
+    "Identify assumptions about data, workflow, user experience, and human responsibility.",
+    "Define questions and test conditions that should be answered before a further commitment."
+  ],
+  "content": [
+    {
+      "title": "Read the service claim",
+      "description": "Translate the proposal’s feature and efficiency claims into observable changes in work and experience."
+    },
+    {
+      "title": "Trace a difficult case",
+      "description": "Walk through incomplete information, exceptions, and failure to see who notices and acts."
+    },
+    {
+      "title": "Prepare a decision test",
+      "description": "Specify evidence, access, responsibilities, and review conditions for a proportionate next step."
+    }
+  ],
+  "artefact": "A service judgement and test brief for one digital, data, or AI proposal.",
+  "application": "Bring a real proposal that participants can question without uploading confidential material into an unapproved tool. Use existing evidence and a representative scenario to examine how work would change. Invite the relevant service, information, and technology colleagues to challenge assumptions. Take the resulting questions to the sponsor before a test is authorised. Record what remains unknown and what responsibility cannot be delegated to a system or supplier.",
+  "prerequisites": "A proposal or use case, appropriate access to its service context, and agreed information safeguards.",
+  "proof": "The public curriculum includes judgement about digital, data, and AI against purpose, evidence, and human responsibility. It does not promise a software or technical certification.",
+  "faqs": [
+    {
+      "q": "Is this technical AI implementation training?",
+      "a": "The focus is service leadership and decisions about a proposal. Building a model, configuring a platform, checking technical security, or obtaining legal advice would require a separately agreed scope and relevant expertise."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Develop service leaders’ judgement about digital, data, and AI proposals. Explore purpose, evidence, workflow, and human responsibility with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-build-change-business-cases",
+    "learn-to-design-service-prototypes",
+    "learn-cross-boundary-governance"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

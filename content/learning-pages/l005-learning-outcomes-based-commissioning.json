@@ -1,0 +1,60 @@
+{
+  "id": "L005",
+  "slug": "learning-outcomes-based-commissioning",
+  "title": "Learn to commission for outcomes people can recognise",
+  "description": "Explore learn to commission for outcomes people can recognise through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Outcomes and evidence",
+  "question": "How do we commission for a difference in people’s lives?",
+  "audience": "Commissioners and service leaders whose contracts or measures do not clearly reflect the difference people need.",
+  "problem": "A service can deliver its contracted activities while people still struggle to get useful help. Replacing an output with an outcome label will not show why that happens. This learning application examines the relationship between what people want to change, what services do, what providers are rewarded for, and what commissioners measure. Bring a live outcome question and material you are authorised to discuss. The aim is a more defensible account of the result and a practical way to investigate the gap.",
+  "outcomes": [
+    "Distinguish a desired difference for people from an activity or output.",
+    "Compare that difference with current contract measures and incentives.",
+    "Design a bounded inquiry or test with explicit evidence criteria."
+  ],
+  "content": [
+    {
+      "title": "Describe the difference",
+      "description": "Write the outcome in language a person affected could recognise, then check whose view is missing."
+    },
+    {
+      "title": "Compare the measures",
+      "description": "Trace how one current measure relates to that outcome, including what it rewards and what it leaves unseen."
+    },
+    {
+      "title": "Choose evidence",
+      "description": "Plan an inquiry or test that could challenge your account, rather than merely collect support for the preferred answer."
+    }
+  ],
+  "artefact": "An outcome-and-measures comparison and a first evidence plan.",
+  "application": "Discuss the comparison with a provider and someone who sees the service from the citizen’s position. Ask which parts describe their experience and which do not. Use the evidence plan to test an assumption before rewriting a specification or performance framework. Learning may reveal a question requiring more work rather than a ready solution. Agree what decisions you have authority to make and how a sponsor will handle those beyond the group.",
+  "format": "This application can be discussed within the existing commissioning and innovation programme: facilitated challenge groups, practical exercises, mapping, peer challenge, and work between sessions. A final cohort design and fee need agreement.",
+  "time": "Three facilitated programme days with light activity over about two months. In-person, virtual, or blended delivery is publicly described; confirm the actual arrangement.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public commissioning and innovation programme describes field inquiry, systems mapping, citizen outcomes, evidence, experiments, and authority across its three days. These topics support this enquiry, without establishing a separate bookable course.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-and-innovation/"
+  ],
+  "faqs": [
+    {
+      "q": "Will we leave with an outcomes framework?",
+      "a": "A focused draft comparison can be a useful learning artefact. A complete contractual framework requires local evidence, negotiation, and appropriate specialist review; agree any wider work separately."
+    },
+    {
+      "q": "Do we need to bring performance data?",
+      "a": "Bring a small, authorised example of the measures you use and the outcome you are trying to understand. Avoid identifiable service-user information; discuss suitable redaction or a synthetic case beforehand."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "citizen-insight-for-commissioners",
+    "contract-performance-measures-learning",
+    "social-value-and-contract-outcomes-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

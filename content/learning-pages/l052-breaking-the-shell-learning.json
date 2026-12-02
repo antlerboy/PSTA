@@ -1,0 +1,61 @@
+{
+  "id": "L052",
+  "slug": "breaking-the-shell-learning",
+  "title": "Exploring Breaking the Shell in change learning",
+  "description": "Explore whether Breaking the Shell fits a live change question. Confirm method scope, materials, teaching, and application within a programme with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "Would Breaking the Shell be a suitable depth topic for our transformation programme?",
+  "audience": "Cohort sponsors interested in a named Leading Transformation method.",
+  "problem": "A sponsor may recognise the name of a method without knowing what participants will do or what permission they need to use it. Breaking the Shell is named in the published Leading Transformation curriculum, but that listing alone doesn’t settle the materials, teaching, or application for a particular cohort. This proposed enquiry page makes those questions explicit. It invites a learning design that connects the method to a live change, with a demonstrable application and clear boundaries before anyone books.",
+  "outcomes": [
+    "Explain the agreed purpose of using the method in your programme.",
+    "Complete an application using the confirmed teaching materials.",
+    "Assess what the method helped reveal and what it left unresolved."
+  ],
+  "content": [
+    {
+      "title": "Clarify the learning need",
+      "description": "Describe the actual change question before selecting a named method."
+    },
+    {
+      "title": "Agree the method scope",
+      "description": "Confirm the activities, materials, rights, and support in the programme design."
+    },
+    {
+      "title": "Review an application",
+      "description": "Present what changed in your understanding and the evidence supporting that judgement."
+    }
+  ],
+  "artefact": "A method-selection note and an agreed application record.",
+  "application": "Bring a live change question and ask the PSTA to confirm whether this depth topic fits it. Review an outline of the activities, materials, support, and expected participant work before agreeing the programme. If selected, use the resulting application to judge the method’s usefulness in context. The page doesn’t describe proprietary materials, promise unrestricted reuse, or establish that a dedicated Breaking the Shell course is currently available.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes Breaking the Shell in change learning. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Can we buy this as a confirmed standalone course?",
+      "a": "That isn’t established here. Ask the PSTA about a suitable programme design and current materials."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a method-selection note and an agreed application record. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "selecting-leading-transformation-modules",
+    "transformation-development-pathway",
+    "learning-perspective-in-transformation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

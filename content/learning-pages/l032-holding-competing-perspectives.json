@@ -1,0 +1,61 @@
+{
+  "id": "L032",
+  "slug": "holding-competing-perspectives",
+  "title": "Learning to work with competing perspectives",
+  "description": "Learn to examine competing accounts of a service problem. Develop a decision note that records evidence, consequences, and unresolved disagreement with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How do we make progress when several accounts of the same problem are reasonable?",
+  "audience": "Leaders and practitioners facing disagreement about what a service problem is.",
+  "problem": "A team can collect many views and still act as though its original diagnosis were the only serious account. Staff, residents, managers, and partners may describe different problems because they experience different consequences. This proposed learning focus makes those differences usable. Participants practise keeping an account open long enough to examine its evidence and implications, while still identifying a decision that somebody can take. Agreement on a shared description isn’t assumed to be achievable or necessary.",
+  "outcomes": [
+    "Write two credible accounts of the same contested situation.",
+    "Identify one consequence hidden by each account.",
+    "Propose a next action that survives a stated disagreement."
+  ],
+  "content": [
+    {
+      "title": "Describe the other account",
+      "description": "Write a position its holder could recognise before offering your criticism."
+    },
+    {
+      "title": "Compare consequences",
+      "description": "Show whose experience changes when one description governs the decision."
+    },
+    {
+      "title": "Find a workable move",
+      "description": "Rehearse a limited agreement that records rather than conceals the remaining difference."
+    }
+  ],
+  "artefact": "A perspective comparison and a decision note with recorded disagreement.",
+  "application": "Use an actual disputed change, with permission to discuss it and without identifying residents. Compare the accounts before the next decision meeting. Ask a colleague whether their position is represented fairly, and revise it where needed. The work should leave a clearer record of the choice, its consequences, and the unresolved disagreement. It doesn’t promise consensus, or turn every competing claim into equally reliable evidence.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes systems inquiry and different perspectives. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Does acknowledging different perspectives mean treating every claim as equally valid?",
+      "a": "No. Participants distinguish experience, evidence, assumptions, and consequences while examining why accounts differ."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a perspective comparison and a decision note with recorded disagreement. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "system-boundaries-and-responsibility",
+    "leadership-reflection-and-self-inquiry",
+    "integrating-five-perspectives-in-transformation"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

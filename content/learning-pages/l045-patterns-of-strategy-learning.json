@@ -1,0 +1,61 @@
+{
+  "id": "L045",
+  "slug": "patterns-of-strategy-learning",
+  "title": "Learning to connect strategy with other actors’ choices",
+  "description": "Explore a strategy’s dependence on other actors’ choices. Discuss Patterns of Strategy, permitted materials, and a live learning application with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How can we examine a strategy that depends on what other organisations do?",
+  "audience": "Public service leaders reviewing a strategy with significant external dependencies.",
+  "problem": "A strategy may describe the future an organisation wants while barely considering the intentions and responses of others. Its delivery plan then treats those organisations as dependencies to manage after the main choices have been made. Leading Transformation names Patterns of Strategy as optional depth. This proposed focus would use agreed materials to help participants examine interaction, changing conditions, and the pattern of choices already visible. It develops a more defensible strategic conversation without claiming to predict other actors’ behaviour.",
+  "outcomes": [
+    "Identify an external actor whose choices affect your strategy.",
+    "Compare two plausible responses to your intended move.",
+    "Revise one strategic choice in light of that interaction."
+  ],
+  "content": [
+    {
+      "title": "Read the interaction",
+      "description": "Describe what each actor is trying to achieve and where their choices affect one another."
+    },
+    {
+      "title": "Compare possible moves",
+      "description": "Examine consequences without turning an uncertain response into a forecast."
+    },
+    {
+      "title": "Revisit the strategy",
+      "description": "Show how the inquiry changes a choice, a relationship, or a question for review."
+    }
+  ],
+  "artefact": "A strategic interaction note using the agreed method and materials.",
+  "application": "Choose a strategy decision that is still open to review and suitable for discussion. Use the learning to compare your organisation’s account with what is known about another actor’s purpose and options. Keep assumptions visible and check them where possible. The resulting note should help the sponsor decide what to do next and what to monitor. Method-specific teaching and rights must be confirmed in the learning design.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes Patterns of Strategy as optional depth. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Does the enquiry guarantee access to proprietary method materials?",
+      "a": "No. The PSTA must confirm the materials, permitted use, and teaching arrangements before booking."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a strategic interaction note using the agreed method and materials. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "testing-causal-assumptions",
+    "resource-optimisation-learning",
+    "political-perspective-in-transformation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "L061",
+  "slug": "service-perspective-in-transformation-learning",
+  "title": "Learning to connect transformation with how services actually work",
+  "description": "Trace a transformation proposal into the daily work of a service. Examine operational assumptions and prepare a better informed decision with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How do we stop a change programme drifting away from the work of the service?",
+  "audience": "Transformation leads who need a better account of the operational consequences of a proposal.",
+  "problem": "A programme may describe new structures, technology, or outcomes while the daily work remains largely invisible to its decision makers. The service perspective in Leading Transformation creates a place to examine that gap. This proposed learning focus asks participants to connect a transformation claim with what staff and residents would have to do differently. It concerns the leader’s understanding and choices, rather than a promise to redesign the service or deliver an operational improvement through the learning alone.",
+  "outcomes": [
+    "Trace a proposed change to a concrete piece of service work.",
+    "Identify assumptions about the people and dependencies involved.",
+    "Revise a transformation decision using evidence from the work."
+  ],
+  "content": [
+    {
+      "title": "Follow the implication",
+      "description": "Describe what would actually happen differently if a proposal were implemented."
+    },
+    {
+      "title": "Check with the work",
+      "description": "Compare that description with authorised observations and staff accounts."
+    },
+    {
+      "title": "Reconnect the programme",
+      "description": "Explain what the evidence means for the proposal, its support, or its sequence."
+    }
+  ],
+  "artefact": "A service-work account attached to a transformation decision.",
+  "application": "Choose one change proposal and follow its consequences into a manageable part of the service. Involve people who know the work and are able to question your description. Use the resulting account to revise a choice or identify evidence still required. Keep the application focused on the participant’s learning and decision. Any operational redesign, implementation, or access to service records needs the organisation’s own agreement and appropriate authority.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes the service perspective and service design. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Is this a consultancy project to redesign our service?",
+      "a": "The proposed purchase is learning and application support. Delivery of a service redesign would require a separate scope."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a service-work account attached to a transformation decision. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "citizen-perspective-in-transformation-learning",
+    "management-perspective-in-transformation-learning",
+    "integrating-five-perspectives-in-transformation"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

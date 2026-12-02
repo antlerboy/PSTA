@@ -1,0 +1,61 @@
+{
+  "id": "L037",
+  "slug": "viable-system-model-learning",
+  "title": "Learning to use the Viable System Model",
+  "description": "Use the Viable System Model to examine autonomy, coordination, and adaptation. Discuss a bounded organisational learning application with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How can we examine whether an organisation can coordinate today’s work and adapt?",
+  "audience": "Managers and change practitioners seeking a disciplined organisational inquiry.",
+  "problem": "An organisation chart shows reporting lines, but often says little about coordination, operational freedom, information, or adaptation. Leading Transformation includes the Viable System Model in its published curriculum. This proposed learning focus uses it to examine one bounded organisational situation. Participants learn to ask what work needs autonomy, what must hold together, and how the organisation notices change. They must test their account with people doing the work instead of assigning model labels to boxes and calling the result a diagnosis.",
+  "outcomes": [
+    "State the organisational purpose and level of inquiry.",
+    "Identify a coordination or information problem with supporting observations.",
+    "Present a design question and the limits of your model-based account."
+  ],
+  "content": [
+    {
+      "title": "Choose the system",
+      "description": "Explain the purpose and organisational level before drawing the model."
+    },
+    {
+      "title": "Follow information",
+      "description": "Trace a signal between operational work and a management decision."
+    },
+    {
+      "title": "Challenge the diagnosis",
+      "description": "Compare the model account with the experience of people in relevant roles."
+    }
+  ],
+  "artefact": "A bounded viability inquiry with questions for organisational design.",
+  "application": "Choose an organisational unit you know well enough to investigate with permission. Trace a real coordination problem and use the model to identify questions that an ordinary chart misses. Discuss the account with colleagues and distinguish observed arrangements from your interpretation. The sponsor can assess whether the inquiry clarifies a design choice. No comprehensive organisational diagnosis or specialist accreditation is implied by completing this proposed learning focus.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes the Viable System Model and organisational viability. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Do participants need prior cybernetics study?",
+      "a": "No prior qualification is assumed; agree the introductory material and expected preparation before booking."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a bounded viability inquiry with questions for organisational design. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "requisite-variety-in-management",
+    "decision-autonomy-and-coordination",
+    "four-dynamics-and-role-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

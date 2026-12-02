@@ -1,0 +1,60 @@
+{
+  "id": "L029",
+  "slug": "contract-evidence-for-future-commissioning",
+  "title": "Use contract learning in the next commissioning decision",
+  "description": "Explore use contract learning in the next commissioning decision through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Contract management",
+  "question": "How do we turn contract learning into better future commissioning decisions?",
+  "audience": "Contract and commissioning teams preparing a future service decision from current delivery experience.",
+  "problem": "Contract reviews can generate reports that do not reach the people shaping the next commissioning decision. The record may show whether a provider met requirements without explaining what the arrangement made possible, where it constrained delivery, or what remained uncertain. This learning application examines the handover from contract experience into future choices. It is grounded in the existing programme’s focus on evidence for future decisions. The aim is a useful account of learning, rather than a retrospective claim that the current model has been proved right or wrong.",
+  "outcomes": [
+    "Identify contract evidence relevant to a named future commissioning decision.",
+    "Distinguish observed experience from an explanation or causal claim.",
+    "Prepare a learning handover with implications, uncertainties, and further questions."
+  ],
+  "content": [
+    {
+      "title": "Choose the decision",
+      "description": "State what future choice is being prepared and whose judgement the evidence needs to inform."
+    },
+    {
+      "title": "Reconstruct the learning",
+      "description": "Select a small set of delivery observations and examine what each establishes about the service and its arrangement."
+    },
+    {
+      "title": "Prepare the handover",
+      "description": "Explain the implications for future choices, including what cannot be concluded and which missing evidence is worth obtaining."
+    }
+  ],
+  "artefact": "An evidence handover from contract delivery to a future commissioning question.",
+  "application": "Discuss the handover with the commissioning lead before the future design is settled. Ask whether it answers the actual decision question and whether providers, delivery colleagues, or people using the service would challenge the account. Keep source evidence and interpretation distinguishable. The exercise can support institutional learning, but it does not authorise a procurement choice or establish causation from a set of contract reports. Follow the appropriate decision and information arrangements.",
+  "format": "The existing Contract Management Development Programme combines expert-led development, practical work, and a final application session. Ask Sarah Johnston about current places or a bespoke cohort through the main contact route.",
+  "time": "A bespoke cohort has six 90-minute online development sessions and a three-hour application session, with preparation and practice materials. Ask Sarah Johnston about current cohort availability, future dates, and the timetable for a bespoke group.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public Contract Management Development Programme lists risk, stakeholder co-design, bid evaluation, mobilisation, negotiation, relationships, measures, difficult conversations, social value, and evidence. Detailed exercises and current delivery need confirmation with the programme contact.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/contract-management-development/"
+  ],
+  "faqs": [
+    {
+      "q": "Is a positive performance record enough?",
+      "a": "It may be relevant, but meeting current requirements does not by itself establish that the service model is the best future choice. Examine purpose, experience, dependencies, and the decision being made."
+    },
+    {
+      "q": "Can provider learning be included?",
+      "a": "Yes, where use is authorised and confidentiality is respected. Record whose account it is and what supports it, rather than treating a single perspective as an independent conclusion."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "learning-outcomes-based-commissioning",
+    "provider-market-development-learning",
+    "contract-performance-measures-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

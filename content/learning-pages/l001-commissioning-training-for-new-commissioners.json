@@ -1,0 +1,60 @@
+{
+  "id": "L001",
+  "slug": "commissioning-training-for-new-commissioners",
+  "title": "Commissioning training for people new to the role",
+  "description": "Explore commissioning training for people new to the role through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Commissioning foundations",
+  "question": "How do I learn public-service commissioning when I am new to the role?",
+  "audience": "People newly responsible for commissioning, and colleagues moving into a commissioning role.",
+  "problem": "A new commissioner can inherit contracts, a procurement timetable, and a language of outcomes without a clear account of the work. The first difficulty is often deciding which questions to ask before choosing a service or process. This learning application is for someone who needs a usable foundation, including how citizens, resources, quality, values, partners, and procurement fit together. Bring an actual commissioning responsibility so that the questions can be tested against work you will have to do.",
+  "outcomes": [
+    "Explain the difference between a commissioning decision and a procurement task using your own example.",
+    "Apply the ten-step questions to one live responsibility and record missing evidence.",
+    "Set out a next action, the person needed, and the question it will answer."
+  ],
+  "content": [
+    {
+      "title": "Name the work",
+      "description": "Describe one responsibility in ordinary language: who needs a difference, who acts, and what is currently being decided."
+    },
+    {
+      "title": "Work through the questions",
+      "description": "Use the foundation questions to expose gaps in your account of need, resources, quality, values, and partners."
+    },
+    {
+      "title": "Choose the next inquiry",
+      "description": "Take one uncertain assumption into a workplace conversation, then bring the response back for peer discussion."
+    }
+  ],
+  "artefact": "A first commissioning inquiry record with questions, evidence gaps, and a practical next action.",
+  "application": "Use the record in a conversation with your manager or a colleague who understands the service. Ask where your account fits their experience and where it misses something. Revise the questions before turning them into a project plan. The purpose is to make the next piece of commissioning work more deliberate. A foundation programme cannot substitute for local induction, procurement expertise, or the authority needed to make a decision.",
+  "format": "The existing commissioning ten-step introduction is a facilitated cohort programme, with workplace practice and action learning. The application described here would be agreed within that programme; it is not a separately scheduled course.",
+  "time": "Three programme days, normally spaced about two weeks apart. Confirm preparation, workplace practice, delivery mode, and dates before booking.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public ten-step introduction covers purpose, commissioning, leadership, citizens, resources, quality, procurement, values, partnerships, and innovation. It describes application between three spaced programme days.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-ten-step-introduction/"
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a commissioning job title?",
+      "a": "The foundation is relevant to people taking on commissioning tasks or needing a shared understanding. Bring work you can examine; discuss fit if you are observing rather than making decisions."
+    },
+    {
+      "q": "Will this teach procurement law?",
+      "a": "The public programme includes a question about procurement within wider commissioning. It is not presented as legal advice or a technical procurement qualification. Agree any specialist requirement separately."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "in-house-commissioning-foundations",
+    "commissioning-beyond-procurement-learning",
+    "action-learning-for-commissioners"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

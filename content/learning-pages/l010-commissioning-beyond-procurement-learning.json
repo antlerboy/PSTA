@@ -1,0 +1,61 @@
+{
+  "id": "L010",
+  "slug": "commissioning-beyond-procurement-learning",
+  "title": "Learn to commission beyond the procurement timetable",
+  "description": "Explore learn to commission beyond the procurement timetable through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Commissioning foundations",
+  "question": "How can our team work on commissioning beyond the procurement timetable?",
+  "audience": "Commissioning and procurement colleagues who need a shared account of the wider commissioning task.",
+  "problem": "A timetable for re-tendering can become the organising logic of commissioning. Attention then gathers around the specification and competition while questions about purpose, lived experience, partner decisions, and existing provision are squeezed into the remaining time. This learning application helps a team examine what needs to happen before, alongside, and after procurement. Bring a live decision or timetable. The aim is to connect the responsibilities and improve the inquiry, while respecting the specialist work that procurement colleagues must carry out.",
+  "outcomes": [
+    "Distinguish commissioning questions from the procurement activities within them.",
+    "Map outcome, resource, partner, and service decisions around one timetable.",
+    "Identify an earlier inquiry or decision that could improve the commissioning work."
+  ],
+  "content": [
+    {
+      "title": "Lay out the timetable",
+      "description": "Show where current effort goes and which decisions have already been made by the time procurement activity begins."
+    },
+    {
+      "title": "Add the missing work",
+      "description": "Use the foundation questions to locate purpose, citizen experience, quality, relationships, and resources around the procurement process."
+    },
+    {
+      "title": "Change one conversation",
+      "description": "Plan a discussion that brings an overlooked commissioning question to the right decision-maker before the next formal step."
+    }
+  ],
+  "artefact": "A commissioning and procurement work map with an earlier inquiry or decision point.",
+  "application": "Use the map with procurement colleagues and the service sponsor, rather than treating it as a critique from outside their work. Check where statutory, contractual, or local requirements set constraints and where the team has room to act. Test one change to the sequence or conversation and review what it makes possible. Any change to a live procurement must follow the organisation’s authorised process; the learning programme does not approve that change.",
+  "format": "The existing commissioning ten-step introduction is a facilitated cohort programme, with workplace practice and action learning. The application described here would be agreed within that programme; it is not a separately scheduled course.",
+  "time": "Three programme days, normally spaced about two weeks apart. Confirm preparation, workplace practice, delivery mode, and dates before booking.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public ten-step introduction covers purpose, commissioning, leadership, citizens, resources, quality, procurement, values, partnerships, and innovation. It describes application between three spaced programme days.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-ten-step-introduction/",
+    "https://publicservicetransformation.org/programmes/national-commissioning-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Is procurement excluded?",
+      "a": "No. The public ten-step programme includes procurement as one question within a wider commissioning account. The issue is how it connects with purpose, outcomes, resources, partners, and delivery."
+    },
+    {
+      "q": "Which programme is the better fit?",
+      "a": "A foundation cohort may suit a team needing shared questions. The National Commissioning Academy may suit a participant or mixed team with a deeper cross-system challenge. Discuss the work before choosing."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "commissioning-training-for-new-commissioners",
+    "in-house-commissioning-foundations",
+    "commissioning-leadership-development"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

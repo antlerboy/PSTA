@@ -1,0 +1,62 @@
+{
+  "id": "L084",
+  "slug": "learn-to-have-productive-challenge-conversations",
+  "title": "Learn to have productive challenge conversations",
+  "category": "Facilitation skills",
+  "question": "How can managers challenge a decision or behaviour while keeping the work discussable?",
+  "audience": "Managers, facilitators, and change practitioners facing a real difficult conversation",
+  "problem": "People may soften a concern until it disappears, or state it so firmly that the conversation closes. A difficult discussion can then be postponed until it becomes a formal dispute. This application develops listening, clear challenge, and practical agreement using a real work situation. It is suited to participants who can examine their own assumptions and rehearse what they need to say, while recognising that a conversation cannot remove every difference in authority, interest, or organisational constraint.",
+  "outcomes": [
+    "State a concern using specific observations and its consequence for the work.",
+    "Ask questions that test an interpretation rather than simply invite agreement.",
+    "Agree and record a next action, responsibility, or unresolved difference clearly."
+  ],
+  "content": [
+    {
+      "title": "Separate observation and judgement",
+      "description": "Rewrite a real concern so others can examine the evidence without accepting the participant’s conclusion first."
+    },
+    {
+      "title": "Rehearse inquiry and challenge",
+      "description": "Practise listening, asking, and stating the issue with peers offering alternative responses."
+    },
+    {
+      "title": "Make a usable agreement",
+      "description": "Test whether the closing agreement says who will act, by when, and what remains unsettled."
+    }
+  ],
+  "artefact": "A conversation preparation and rehearsal record, with a practical agreement or follow-up inquiry.",
+  "application": "Choose a workplace conversation that can be practised responsibly within the programme. Use anonymised or appropriately agreed details, then rehearse more than one way the other person might respond. Apply the learning where suitable and record what happened, including the participant’s own effect. Review whether the discussion made the work clearer, what remains unresolved, and whether the issue requires an organisational route beyond a further conversation.",
+  "prerequisites": "A real work conversation, willingness to practise, and suitable confidentiality and safeguarding boundaries.",
+  "proof": "Leading Transformation includes listening, productive challenge, difficult conversations, clear agreements, and reflection on personal practice.",
+  "faqs": [
+    {
+      "q": "Is this mediation or a grievance process?",
+      "a": "This is a learning application for participants’ practice. It does not replace mediation, a formal grievance route, legal advice, or an organisation’s responsibilities. Discuss whether the proposed example is appropriate before using it in a group."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Practise listening, clear challenge, and useful agreements in a real work conversation. Discuss supported learning and responsible practice with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "train-the-trainer-capability-transfer",
+    "learn-internal-consulting-contracting",
+    "learn-to-design-facilitation"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

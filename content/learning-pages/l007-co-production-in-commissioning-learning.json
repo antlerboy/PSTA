@@ -1,0 +1,61 @@
+{
+  "id": "L007",
+  "slug": "co-production-in-commissioning-learning",
+  "title": "Practise co-production in commissioning",
+  "description": "Explore practise co-production in commissioning through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Citizens and providers",
+  "question": "How do we give people affected by commissioning a real part in decisions?",
+  "audience": "Commissioners, community partners, and service leaders examining participation in a live commissioning decision.",
+  "problem": "Inviting people to a workshop does not establish what they can influence. A commissioning team may collect views after the service model, budget, or decision process has already been fixed. This learning application examines the actual room for shared decisions: what is open, who is affected, who has authority, and what practical conditions participation requires. It suits a group willing to expose those boundaries and try a more useful arrangement. The scope of any facilitated learning must be agreed with the sponsor and participants.",
+  "outcomes": [
+    "Map which commissioning decisions are open to shared influence.",
+    "Identify missing participants and practical barriers to their contribution.",
+    "Design a first co-production conversation or test with a clear decision boundary."
+  ],
+  "content": [
+    {
+      "title": "Locate the decision",
+      "description": "List what is already settled and what participants could still alter; test that account with the decision owner."
+    },
+    {
+      "title": "Examine participation",
+      "description": "Consider who bears consequences, who currently attends, and what time, access, support, or information they would need."
+    },
+    {
+      "title": "Agree a first test",
+      "description": "Design one shared activity with a visible route from contribution to a decision, including feedback on what happens."
+    }
+  ],
+  "artefact": "A participation and decision map with an agreed first co-production test.",
+  "application": "Use the map before issuing an invitation. Explain the limits of influence plainly and ask whether the proposed arrangement is useful to those invited. After the activity, show how contributions affected a decision and where they did not. The learning record should include barriers and disagreement, as well as agreement. A cohort cannot confer authority on a sponsor or make participation representative; those conditions need attention in the actual commissioning work.",
+  "format": "This application can be discussed within the existing commissioning and innovation programme: facilitated challenge groups, practical exercises, mapping, peer challenge, and work between sessions. A final cohort design and fee need agreement.",
+  "time": "Three facilitated programme days with light activity over about two months. In-person, virtual, or blended delivery is publicly described; confirm the actual arrangement.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public commissioning and innovation programme describes field inquiry, systems mapping, citizen outcomes, evidence, experiments, and authority across its three days. These topics support this enquiry, without establishing a separate bookable course.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-and-innovation/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "faqs": [
+    {
+      "q": "Can residents join the learning?",
+      "a": "The participant mix should follow the work and be agreed in the cohort design. Participation needs suitable access, support, and clarity about influence; do not assume it is costless for people outside the organisation."
+    },
+    {
+      "q": "Is co-production a separate short course here?",
+      "a": "This is a proposed application of publicly described commissioning and citizen-focused learning, including Leading Transformation’s strengths and co-production topic. Confirm the actual content and delivery before booking."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "citizen-insight-for-commissioners",
+    "commissioning-influence-and-authority",
+    "learning-outcomes-based-commissioning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "L034",
+  "slug": "feedback-loops-for-leaders",
+  "title": "Learning to recognise feedback loops in leadership",
+  "description": "Investigate a recurring organisational problem through actions, consequences, and delays. Develop an evidence-led feedback map in agreed learning with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "Why does the same problem return after apparently sensible action?",
+  "audience": "Leaders trying to understand a recurring organisational pattern.",
+  "problem": "A service repeatedly escalates delays, recruits temporary help, and then finds that experienced staff have less time to prevent the next delay. A list of causes can miss how today’s response changes tomorrow’s conditions. This proposed learning focus asks participants to trace a recurring pattern over time. They examine actions, consequences, delays, and the information people receive before claiming that they have found a feedback loop. The purpose is a better intervention judgement rather than an impressive diagram.",
+  "outcomes": [
+    "Describe a recurring pattern with dated observations.",
+    "Draw and explain one plausible feedback loop, including a delay.",
+    "Identify evidence that would contradict the proposed explanation."
+  ],
+  "content": [
+    {
+      "title": "Trace a recurrence",
+      "description": "Reconstruct several episodes using what people did and what happened afterwards."
+    },
+    {
+      "title": "Check the loop",
+      "description": "Explain every connection and distinguish observations from causal assumptions."
+    },
+    {
+      "title": "Choose a leverage attempt",
+      "description": "Compare changes to action, information, and timing against the proposed mechanism."
+    }
+  ],
+  "artefact": "An annotated feedback map with an evidence and uncertainty log.",
+  "application": "Bring a repeated difficulty that colleagues recognise and that you can describe without personal data. Compare the map with accounts from people occupying different positions in the work. Use disagreement to revise the explanation before deciding what to change. A subsequent review can ask whether the expected pattern changed and whether the explanation held up. The map remains a hypothesis about the work, rather than proof of causation.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes systems inquiry and mapping. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Do we need specialist modelling software?",
+      "a": "No software is assumed. The initial work can use paper or an accessible shared diagram."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is an annotated feedback map with an evidence and uncertainty log. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "judging-complexity-in-public-service-change",
+    "testing-causal-assumptions",
+    "organisational-resilience-and-adaptation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

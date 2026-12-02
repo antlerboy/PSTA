@@ -1,0 +1,62 @@
+{
+  "id": "L089",
+  "slug": "learn-for-local-government-reorganisation-continuity",
+  "title": "Learn to examine service continuity during reorganisation",
+  "category": "LGR and devolution capability",
+  "question": "How can managers prepare their own judgement about continuity during local government reorganisation?",
+  "audience": "Public service managers and cross-service teams working within an authorised reorganisation",
+  "problem": "During reorganisation, attention can move quickly to future structures while staff still need decisions about today’s service, information, handovers, and responsibilities. A team may be uncertain what it can change or where a concern belongs. This learning application uses a real continuity question to develop inquiry, coordination, and decision practice. It does not prescribe a transition model or assume a particular timetable. Bring the organisation’s actual arrangements and a sponsor able to clarify the team’s role.",
+  "outcomes": [
+    "Trace a continuity concern through work, information, responsibility, and decisions.",
+    "Distinguish the team’s learning scope from formal transition authority and specialist assurance.",
+    "Prepare and rehearse a bounded response or escalation using an agreed scenario."
+  ],
+  "content": [
+    {
+      "title": "Follow a continuity scenario",
+      "description": "Examine one service situation and identify where changing arrangements could leave responsibility unclear."
+    },
+    {
+      "title": "Map decisions and dependencies",
+      "description": "Record who can act, what must be confirmed, and where the team depends on transition governance."
+    },
+    {
+      "title": "Rehearse the response",
+      "description": "Practise a handover, decision, or escalation and use the findings to improve the working agreement."
+    }
+  ],
+  "artefact": "A service continuity learning scenario, decision map, and action or escalation record.",
+  "application": "Explain the authorised transition stage, sponsor, service scenario, and participant roles to David Mason. Ask whether the existing LGR Academy can support this learning need. Agree how transition owners will check the scenario and receive findings, and protect application time between sessions. Keep formal assurance and implementation decisions in the existing programme. An exercise can expose a gap; it does not close it or certify readiness simply because participants completed the learning.",
+  "prerequisites": "An authorised transition context, a bounded service question, and access to the relevant sponsor or transition lead.",
+  "proof": "The public Local Government Reorganisation Academy addresses new responsibilities, cross-council working, continuity, and future organisational design through live transition questions. Its format is bespoke; the proposed exercises here require agreement.",
+  "faqs": [
+    {
+      "q": "Does this provide legal or statutory transition assurance?",
+      "a": "No. The application develops staff learning around an authorised service question. Legal interpretation, statutory duties, formal transition assurance, and implementation decisions need the organisation’s relevant specialists and governance. No current legal timetable is asserted here."
+    },
+    {
+      "q": "Which existing programme would we discuss?",
+      "a": "Discuss the Local Government Reorganisation Academy with the PSTA, explaining the continuity question, participant responsibilities, sponsor, and authorised transition work. Confirm the design, materials, faculty, dates, and fee in a proposal."
+    },
+    {
+      "q": "What time is publicly described?",
+      "a": "The guide scope lists four development days and four online project clinics, with sponsor scoping and live questions. Agree the overall duration, preparation, and protected application time for the actual cohort."
+    }
+  ],
+  "description": "Develop staff judgement about service continuity during authorised reorganisation. Discuss a bounded learning scenario and existing decision routes with the PSTA.",
+  "format": "Discuss this service-continuity application within the existing Local Government Reorganisation Academy. The public guide scope is up to 20 participants, four development days, four online project clinics, sponsor scoping, and work on live reorganisation questions. Confirm the actual cohort design, faculty, materials, and written proposal before booking.",
+  "time": "Agree dates, overall duration, preparation, and application time for the cohort. The published outline lists four development days and four online project clinics; it does not specify a twelve-week timetable.",
+  "source_urls": [
+    "https://publicservicetransformation.org/lgr-academy/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learning-through-shadow-consulting",
+    "improve-service-handovers-learning",
+    "learn-through-transformation-simulation"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

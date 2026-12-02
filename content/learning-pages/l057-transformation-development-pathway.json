@@ -1,0 +1,61 @@
+{
+  "id": "L057",
+  "slug": "transformation-development-pathway",
+  "title": "Designing a transformation development pathway",
+  "description": "Connect learning choices to real change responsibilities. Discuss a proposed development pathway, workplace application, and review points with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How can we connect separate learning experiences into a useful development pathway?",
+  "audience": "Organisational learning sponsors planning development for people with different change responsibilities.",
+  "problem": "An organisation may have an introductory workshop, an advanced cohort, and several online resources without a clear account of how people should use them. The same person can repeat familiar material while missing practice in the work they actually need to do. This proposed design focus uses the PSTA’s published learning routes as options for discussion. It asks how responsibility, experience, workplace opportunity, and support should shape a pathway without inventing levels, progression rights, or guaranteed qualifications.",
+  "outcomes": [
+    "Describe different participant needs using work and responsibility.",
+    "Connect a learning choice to a demonstrable application.",
+    "Set a review point for adapting the pathway after practice."
+  ],
+  "content": [
+    {
+      "title": "Compare participant situations",
+      "description": "Distinguish needs by the work people do rather than assume a single route for everyone."
+    },
+    {
+      "title": "Connect the experiences",
+      "description": "Explain how preparation, facilitated learning, and application support relate."
+    },
+    {
+      "title": "Review progression",
+      "description": "Agree what evidence would justify a next learning step without inventing an accreditation ladder."
+    }
+  ],
+  "artefact": "A proposed development pathway with applications and review points.",
+  "application": "Use existing role and development conversations to identify the work people need to learn. Compare relevant published programmes with the PSTA and confirm what can currently be delivered. The pathway should state where practice and manager support are required, and how a learner can revisit the choice. Buying decisions remain subject to confirmed offers, availability, and terms. The proposal doesn’t create a new qualification framework or entitlement to later provision.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes individual and bespoke learning routes. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Does the pathway guarantee a qualification or progression to another programme?",
+      "a": "No. Any accreditation or progression claim needs separate, verified terms for the specific provision."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a proposed development pathway with applications and review points. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "selecting-leading-transformation-modules",
+    "individual-leading-transformation-package",
+    "learning-perspective-in-transformation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

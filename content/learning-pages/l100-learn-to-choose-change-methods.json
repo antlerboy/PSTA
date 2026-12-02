@@ -1,0 +1,62 @@
+{
+  "id": "L100",
+  "slug": "learn-to-choose-change-methods",
+  "title": "Learn to choose methods for a change situation",
+  "category": "Applied transformation",
+  "question": "How can practitioners choose an inquiry or intervention method without reaching for the same tool every time?",
+  "audience": "Change practitioners, facilitators, and managers with a live uncertain situation",
+  "problem": "A method can become the answer before the team has agreed what kind of question it faces, whose experience matters, or what action is possible. Familiar tools then shape the account to fit their own categories. This application develops practical method judgement around a real situation. It is for participants prepared to compare approaches, examine their own role in framing the problem, and choose a bounded inquiry that can reveal whether the initial account needs to change.",
+  "outcomes": [
+    "Describe a situation with its uncertainty, different perspectives, constraints, and possibilities for action.",
+    "Explain why a proposed method fits the inquiry and what it may leave out.",
+    "Review the method’s use against the work it enabled and revise the next step."
+  ],
+  "content": [
+    {
+      "title": "Frame the inquiry",
+      "description": "Compare different descriptions of the situation and state the question the team needs to investigate."
+    },
+    {
+      "title": "Compare possible approaches",
+      "description": "Examine how alternative methods direct attention, involve people, and support or constrain action."
+    },
+    {
+      "title": "Try and reflect",
+      "description": "Use a bounded exercise, record what it reveals, and ask what the chosen method prevented the team from noticing."
+    }
+  ],
+  "artefact": "A justified method choice and a reflective inquiry record for a real change question.",
+  "application": "Use a situation where participants have enough access to investigate and some responsibility for what follows. State the question before selecting a tool, then compare approaches in relation to the people and constraints involved. Try a modest inquiry and seek feedback from those included. At review, examine whether it changed understanding or enabled useful action, what it excluded, and whether the next step needs the same approach or a different one.",
+  "prerequisites": "A live situation, willingness to compare perspectives, and authority for a proportionate inquiry.",
+  "proof": "Leading Transformation includes systems inquiry, mapping, and method choice, with optional methods and workplace practice. Materials and support are agreed before booking.",
+  "faqs": [
+    {
+      "q": "Will we be trained in every method in the curriculum?",
+      "a": "The public curriculum offers a repertoire and optional depth. The scope for a particular team must be agreed. This application develops judgement through selected practice; it does not promise complete training, licences, or accreditation in every named method."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Develop judgement about methods for uncertain change situations. Discuss framing, different perspectives, bounded inquiry, and reflective practice with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "scope-live-transformation-challenge",
+    "observe-service-flow-learning",
+    "learn-to-design-facilitation"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

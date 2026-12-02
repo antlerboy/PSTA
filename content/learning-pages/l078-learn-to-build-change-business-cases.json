@@ -1,0 +1,62 @@
+{
+  "id": "L078",
+  "slug": "learn-to-build-change-business-cases",
+  "title": "Learn to build an evidence-based change case",
+  "category": "Resource choices",
+  "question": "How can managers connect a change proposal to credible costs, benefits, and options?",
+  "audience": "Managers and change leads preparing a real service proposal",
+  "problem": "A business case can look complete while relying on benefits that nobody owns, cost assumptions nobody has tested, or a single preferred option. Staff may be asked to populate a template before understanding the service work. This application helps participants connect a proposal to evidence, compare alternatives, and make uncertainty explicit. It is suited to a learning team that can examine a real decision and obtain appropriate cost information without treating programme participation as financial assurance or formal approval.",
+  "outcomes": [
+    "Trace a proposed benefit to a service change, evidence, owner, and review point.",
+    "Compare options using stated assumptions about costs, effort, outcomes, and uncertainty.",
+    "Present a defensible recommendation and identify what needs further evidence or authorisation."
+  ],
+  "content": [
+    {
+      "title": "Follow the benefit claim",
+      "description": "Trace how an activity is expected to produce a useful result and identify missing links."
+    },
+    {
+      "title": "Compare real options",
+      "description": "Include a meaningful alternative and examine consequences, dependencies, and uncertainty alongside costs."
+    },
+    {
+      "title": "Challenge the case",
+      "description": "Ask colleagues to test the assumptions and record how their challenge changes the recommendation."
+    }
+  ],
+  "artefact": "A learning business case linking options, assumptions, costs, benefits, evidence, and decisions.",
+  "application": "Apply the exercises to a proposal that participants can influence and discuss with its sponsor. Use available financial information only within agreed access and confidentiality arrangements. Test whether the claimed benefit can be observed and who would act if it fails to appear. Bring the revised case to the relevant decision forum, then record which assumptions were accepted, challenged, or left for further investigation before commitment.",
+  "prerequisites": "A live proposal, access to appropriate cost evidence, and a sponsor who can explain the decision process.",
+  "proof": "Leading Transformation includes activity, costs, benefits, options, and business cases. Delivery and assessment arrangements must be agreed for the cohort.",
+  "faqs": [
+    {
+      "q": "Will the PSTA sign off our business case?",
+      "a": "This application develops participants’ judgement and working case. It does not provide an audit, financial opinion, procurement approval, or authority to commit resources. The organisation retains its own review and approval responsibilities."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Connect a change proposal to credible options, costs, benefits, and evidence. Discuss a practical business case learning application with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-use-measures-for-learning",
+    "learn-strategic-provision-choices",
+    "learn-to-evaluate-service-change"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

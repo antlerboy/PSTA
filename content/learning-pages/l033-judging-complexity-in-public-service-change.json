@@ -1,0 +1,61 @@
+{
+  "id": "L033",
+  "slug": "judging-complexity-in-public-service-change",
+  "title": "Learning to judge complexity in a change problem",
+  "description": "Examine what makes a change uncertain and choose a defensible approach. Proposed applied learning with the PSTA, grounded in a live public service challenge.",
+  "category": "Systems and leadership",
+  "question": "When should we plan a change in detail, and when do we need to learn our way forward?",
+  "audience": "Change leads choosing an approach for an uncertain public service problem.",
+  "problem": "A familiar project method may work well where the task and dependencies are understood. The same method can become cumbersome when people respond to the intervention and change the conditions it was meant to address. This proposed focus helps participants inspect their reasons for calling a situation complex. It examines what can be known before acting, what must be discovered through action, and which consequences still need firm safeguards. Complexity becomes a practical judgement with consequences for the work.",
+  "outcomes": [
+    "Separate known dependencies from uncertain responses in one change.",
+    "Explain the evidence behind your choice of change approach.",
+    "Define a review point that could change that approach."
+  ],
+  "content": [
+    {
+      "title": "Inspect uncertainty",
+      "description": "List what is uncertain and how each uncertainty could be reduced or monitored."
+    },
+    {
+      "title": "Compare approaches",
+      "description": "Examine where a detailed plan helps and where it pretends to know too much."
+    },
+    {
+      "title": "Explain a choice",
+      "description": "Prepare a short account of method, safeguards, and grounds for changing course."
+    }
+  ],
+  "artefact": "A method-choice note for an actual change.",
+  "application": "Choose a change whose planning process is already causing difficulty. Use the proposed exercises to examine the uncertainties before adding another planning requirement. Present the method-choice note to the person sponsoring the work and agree what evidence would justify a different approach. The application is the quality of that judgement and its review, not a claim that naming complexity removes responsibility for delivery or consequences.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes systems inquiry and method choice. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Is this a separate complexity certification?",
+      "a": "No. It’s a proposed learning focus within an agreed programme, with no separate qualification promised."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a method-choice note for an actual change. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "testing-causal-assumptions",
+    "feedback-loops-for-leaders",
+    "patterns-of-strategy-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

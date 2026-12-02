@@ -1,0 +1,61 @@
+{
+  "id": "L049",
+  "slug": "behavioural-insight-for-change-leads",
+  "title": "Learning to examine behaviour in context",
+  "description": "Examine behaviour in its practical and social context before choosing an intervention. Develop an inquiry linked to a real service decision with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How can we understand behaviour before trying to change it?",
+  "audience": "Leaders designing a change that depends on how residents or staff respond.",
+  "problem": "A proposal may call for behaviour change before anyone has examined what makes the existing behaviour sensible in its setting. Information, time, relationships, access, and the design of the service may matter more than a person’s motivation. Leading Transformation includes citizen insight and behavioural insight. This proposed focus helps participants investigate one behaviour without blaming the people involved or assuming that a persuasive message is the answer. Any subsequent intervention needs evidence, ethical judgement, and appropriate permission.",
+  "outcomes": [
+    "Describe a specific behaviour in its practical and social context.",
+    "Distinguish observed constraints from assumptions about motivation.",
+    "Prepare an inquiry that could change the proposed intervention."
+  ],
+  "content": [
+    {
+      "title": "Specify the behaviour",
+      "description": "Describe who does what, when, and in which circumstances without a judgemental label."
+    },
+    {
+      "title": "Inspect the setting",
+      "description": "Compare what the service expects with the options and constraints people actually encounter."
+    },
+    {
+      "title": "Revisit the proposal",
+      "description": "Explain how the account changes what you would investigate or attempt next."
+    }
+  ],
+  "artefact": "A contextual behaviour account and a revised inquiry question.",
+  "application": "Choose a behaviour linked to a live service issue and use existing authorised evidence before seeking more information. Where new engagement is needed, agree its purpose, consent, and data handling through the organisation. The learning should help the participant distinguish an informed intervention from a convenient assumption about people. It doesn’t promise behaviour change, authorise research with residents, or imply that behavioural insight can compensate for inaccessible services.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes citizen insight and behavioural insight. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Will this teach us to make people comply?",
+      "a": "The proposed focus examines context and responsible intervention choices; compliance isn’t its assumed measure of success."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a contextual behaviour account and a revised inquiry question. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "positive-deviance-learning",
+    "citizen-perspective-in-transformation-learning",
+    "testing-causal-assumptions"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

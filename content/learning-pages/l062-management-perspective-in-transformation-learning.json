@@ -1,0 +1,61 @@
+{
+  "id": "L062",
+  "slug": "management-perspective-in-transformation-learning",
+  "title": "Learning to connect management decisions with transformation",
+  "description": "Examine the management arrangements that help or hinder workplace application. Develop a review of one condition within agreed learning with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "What must managers change if people are to use what they learn?",
+  "audience": "Managers and sponsors responsible for the organisational conditions around a transformation programme.",
+  "problem": "A cohort can return with a practical proposal and find that budgets, measures, roles, or approval routes prevent it from being used. The published Leading Transformation curriculum includes a management perspective, including resources and organisational design. This proposed focus asks managers to examine one of those conditions in relation to an actual change. It makes the management contribution explicit, while avoiding the claim that training gives participants authority to alter controls or that all resistance is a failure to embrace change.",
+  "outcomes": [
+    "Identify a management arrangement that affects the proposed change.",
+    "Explain its purpose, consequences, and decision owner.",
+    "Prepare a justified request to retain, adapt, or replace it."
+  ],
+  "content": [
+    {
+      "title": "Locate the condition",
+      "description": "Follow a participant’s application until it meets a resource, measure, role, or approval arrangement."
+    },
+    {
+      "title": "Understand its purpose",
+      "description": "Ask what the arrangement protects and what consequences it now creates."
+    },
+    {
+      "title": "Prepare the choice",
+      "description": "Set out options and identify who has authority to decide."
+    }
+  ],
+  "artefact": "A management-condition review linked to a cohort application.",
+  "application": "Use a live learning application to identify one organisational condition that deserves examination. Discuss its purpose with the responsible manager before recommending a change. Present the consequences, alternatives, and uncertainty so the decision owner can respond. The learning evidence includes the quality of that inquiry and request, even where the arrangement is retained. It doesn’t assume that changing a rule is always justified or that the programme can make that decision.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes the management perspective and organisational design. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Must the manager remove every constraint participants identify?",
+      "a": "No. The proposed focus examines a constraint’s purpose and consequences so the responsible person can decide."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a management-condition review linked to a cohort application. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "decision-autonomy-and-coordination",
+    "resource-optimisation-learning",
+    "integrating-five-perspectives-in-transformation"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

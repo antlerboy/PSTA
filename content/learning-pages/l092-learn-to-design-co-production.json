@@ -1,0 +1,62 @@
+{
+  "id": "L092",
+  "slug": "learn-to-design-co-production",
+  "title": "Learn to share decisions in an operating service",
+  "category": "Neighbourhood and place",
+  "question": "How can staff and people using a service share decisions about how it operates and improves?",
+  "audience": "Service teams and people with relevant lived experience considering a continuing role in operational review and improvement.",
+  "problem": "A service may involve people in its initial design and then return everyday decisions to staff alone. An occasional feedback meeting can leave little continuing influence over what happens when the service changes or encounters difficulty. This proposed application concerns the ongoing operation and review of an existing service. Participants examine which practical decisions could genuinely be shared, how people can take part over time, and what staff and managers must remain responsible for. It differs from involving people in a future commissioning brief or simply gathering experience evidence.",
+  "outcomes": [
+    "Identify recurring operational decisions where meaningful shared influence is possible.",
+    "Prepare a continuing review cycle with clear participation conditions, responsibilities, and decision routes.",
+    "Show how a contribution affected an operational choice and how the result returned for joint review."
+  ],
+  "content": [
+    {
+      "title": "Choose a recurring decision",
+      "description": "Examine an operational choice people encounter repeatedly and clarify which parts can genuinely be shared."
+    },
+    {
+      "title": "Design continuing participation",
+      "description": "Agree how experience, access needs, support, and changing membership will be handled across more than one meeting."
+    },
+    {
+      "title": "Close the review cycle",
+      "description": "Specify how decisions, reasons, consequences, and unresolved differences return to those contributing."
+    }
+  ],
+  "artefact": "A proposed shared operational-review agreement with participation support, decision responsibilities, and a continuing feedback cycle.",
+  "application": "Choose an existing service and an operational question that staff, managers, and people with relevant experience agree is suitable. Develop the arrangement together before assuming attendance or a continuing commitment. Try a bounded review cycle, then examine who could influence the decision and what happened afterwards. Record where authority limited the choice and how that was explained. The learning supports an honest continuing arrangement; it does not confer formal service authority or promise that every operational decision can be shared.",
+  "prerequisites": "A real decision, an honest account of constraints, and appropriate participation and support arrangements.",
+  "proof": "Leading Transformation includes co-production, community strengths, relational public services, and learning through action. Applying these topics to continuing service operation is proposed for sponsor, participant, and materials agreement.",
+  "faqs": [
+    {
+      "q": "How is this different from co-producing a commissioning brief?",
+      "a": "This application concerns recurring decisions and review in an existing service. The commissioning page concerns influence over a future commissioning choice. Different responsibilities, participation commitments, and evidence follow from those settings."
+    },
+    {
+      "q": "Must everyone using the service attend a standing group?",
+      "a": "No participation arrangement is assumed. Develop a suitable approach with the people involved, considering access, support, representation limits, time, and whether a standing group is useful at all."
+    },
+    {
+      "q": "How would we arrange the learning?",
+      "a": "Discuss the service, proposed participants, and decision with the PSTA. Agree sponsor authority, participation support, materials, facilitation, time, and fee before booking. A twelve-week team application is a possible route to discuss, not an automatic commitment from people using the service."
+    }
+  ],
+  "description": "Help staff and people using a service examine ongoing shared decisions. Design a review cycle connecting experience, operational choices, and follow-through.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-from-citizen-experience",
+    "learn-from-community-strengths",
+    "learn-cross-boundary-governance"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

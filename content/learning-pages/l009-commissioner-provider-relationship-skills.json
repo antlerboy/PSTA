@@ -1,0 +1,60 @@
+{
+  "id": "L009",
+  "slug": "commissioner-provider-relationship-skills",
+  "title": "Develop commissioner and provider relationship skills",
+  "description": "Explore develop commissioner and provider relationship skills through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Contract management",
+  "question": "How do we improve the working relationship between commissioners and providers?",
+  "audience": "Commissioners, contract managers, and provider colleagues responsible for a continuing service relationship.",
+  "problem": "A contract can define obligations while leaving people with different expectations about how to raise concerns, share evidence, or make a change. When those differences remain unspoken, routine reviews can become defensive or drift into reassurance. This learning application concentrates on the working relationship: what each party needs, how formal responsibilities shape the conversation, and what a usable agreement looks like. It fits within the publicly described contract-management relationship work, subject to confirmation of the cohort design and participant mix.",
+  "outcomes": [
+    "Describe each party’s responsibilities and expectations in one contract relationship.",
+    "Rehearse a conversation that tests assumptions without losing contractual clarity.",
+    "Draft a working agreement for evidence, issues, decisions, and follow-up."
+  ],
+  "content": [
+    {
+      "title": "Compare expectations",
+      "description": "Set out what buyer and provider each expect from a review, then identify assumptions that have never been checked."
+    },
+    {
+      "title": "Practise the exchange",
+      "description": "Rehearse asking about a concern using evidence, with another participant taking the provider’s position and challenging the account."
+    },
+    {
+      "title": "Make agreement usable",
+      "description": "Draft how issues will be raised, who can decide a change, and what each party will bring to the next review."
+    }
+  ],
+  "artefact": "A relationship review and a draft working agreement tied to the contract responsibilities.",
+  "application": "Take the draft into an appropriate contract conversation and ask the other party which parts would help and which are impractical. Keep formal responsibilities visible while testing a better way to work together. Record what is agreed and what needs escalation. A more productive conversation does not remove a breach or settle a contractual dispute. Use your organisation’s professional advice and escalation routes where the issue requires them.",
+  "format": "The existing Contract Management Development Programme combines expert-led development, practical work, and a final application session. Ask Sarah Johnston about current places or a bespoke cohort through the main contact route.",
+  "time": "A bespoke cohort has six 90-minute online development sessions and a three-hour application session, with preparation and practice materials. Ask Sarah Johnston about current cohort availability, future dates, and the timetable for a bespoke group.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public Contract Management Development Programme lists risk, stakeholder co-design, bid evaluation, mobilisation, negotiation, relationships, measures, difficult conversations, social value, and evidence. Detailed exercises and current delivery need confirmation with the programme contact.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/contract-management-development/"
+  ],
+  "faqs": [
+    {
+      "q": "Can buyer and provider colleagues learn together?",
+      "a": "That may be useful where the design and power differences are handled carefully. Agree participant mix, confidentiality, and the work to be discussed before making a joint cohort commitment."
+    },
+    {
+      "q": "Does relationship work replace contract enforcement?",
+      "a": "No. Participants practise working with evidence and responsibilities in a relationship. Decisions about enforcement, remedies, or legal disputes remain with the authorised organisation and its advisers."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "public-service-contract-negotiation-learning",
+    "poor-contract-performance-conversations",
+    "contract-performance-measures-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "L027",
+  "slug": "contract-risk-and-co-design-learning",
+  "title": "Examine contract risk with the people affected",
+  "description": "Explore examine contract risk with the people affected through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Contract management",
+  "question": "How do contract teams involve the right people in understanding risk?",
+  "audience": "Commissioners and contract managers preparing a new arrangement or reviewing a significant change.",
+  "problem": "A risk register can be complete in form while omitting the people who understand how a service actually works. Different parties may also use the same risk label for different consequences: a financial exposure for one, a delivery problem for another, or loss of support for a person using the service. This learning application connects risk and stakeholder co-design, both listed in the existing programme. It asks participants to make those accounts visible and prepare a useful discussion, with detailed scope and delivery agreed beforehand.",
+  "outcomes": [
+    "Identify who can illuminate the consequences of a contract risk.",
+    "Compare different accounts of likelihood, impact, and responsibility.",
+    "Prepare a risk conversation with an evidence question and decision route."
+  ],
+  "content": [
+    {
+      "title": "Follow a consequence",
+      "description": "Take one risk statement and describe who experiences the effect, who can act, and what evidence supports the account."
+    },
+    {
+      "title": "Identify missing knowledge",
+      "description": "Compare the people currently involved with those who understand delivery, service experience, dependencies, or the proposed change."
+    },
+    {
+      "title": "Design the discussion",
+      "description": "Prepare a conversation that can test the risk account and distinguish an information gap from a decision requiring authority."
+    }
+  ],
+  "artefact": "A stakeholder and risk account with a focused co-design discussion plan.",
+  "application": "Use the plan through the organisation’s existing risk and contract arrangements. Invite people because of the knowledge and consequences they bring, and explain which decisions are open to influence. Record how their input changes the risk account and what remains unresolved. The learning exercise does not transfer ownership of a risk, approve a mitigation, or establish compliance. Those responsibilities need to remain clear in the actual service arrangement.",
+  "format": "The existing Contract Management Development Programme combines expert-led development, practical work, and a final application session. Ask Sarah Johnston about current places or a bespoke cohort through the main contact route.",
+  "time": "A bespoke cohort has six 90-minute online development sessions and a three-hour application session, with preparation and practice materials. Ask Sarah Johnston about current cohort availability, future dates, and the timetable for a bespoke group.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public Contract Management Development Programme lists risk, stakeholder co-design, bid evaluation, mobilisation, negotiation, relationships, measures, difficult conversations, social value, and evidence. Detailed exercises and current delivery need confirmation with the programme contact.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/contract-management-development/"
+  ],
+  "faqs": [
+    {
+      "q": "Does co-design mean every party decides everything?",
+      "a": "No. The useful question is who needs to contribute knowledge and which decisions are open. Formal authority and accountability should be stated, rather than obscured by the language of participation."
+    },
+    {
+      "q": "Can we use an existing risk register?",
+      "a": "Yes, a suitable authorised extract can be useful. Select a risk connected to a real decision and remove sensitive detail that the exercise does not need."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "contract-mobilisation-learning",
+    "public-service-contract-negotiation-learning",
+    "social-value-and-contract-outcomes-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

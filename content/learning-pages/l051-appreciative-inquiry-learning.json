@@ -1,0 +1,61 @@
+{
+  "id": "L051",
+  "slug": "appreciative-inquiry-learning",
+  "title": "Learning to use Appreciative Inquiry responsibly",
+  "description": "Learn from a valued experience while keeping difficult accounts open. Discuss Appreciative Inquiry, appropriate materials, and application with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How can we learn from what works without avoiding the difficulties people face?",
+  "audience": "Managers and change practitioners considering Appreciative Inquiry within a programme.",
+  "problem": "A strengths-focused conversation can reveal useful practice, but can also silence criticism if people are expected to be positive. Leading Transformation names Appreciative Inquiry in its published curriculum. This proposed focus would help participants formulate an inquiry into a valued experience and examine the conditions that made it possible. They also need to notice who was absent, who bore the cost, and what remains difficult. The learning concerns a responsible inquiry, not a promise that positive language creates improvement.",
+  "outcomes": [
+    "Frame an inquiry into a specific valued experience.",
+    "Identify conditions that supported it and limits to the account.",
+    "Design a next conversation that allows both appreciation and challenge."
+  ],
+  "content": [
+    {
+      "title": "Choose the experience",
+      "description": "Select a concrete example with a stated purpose rather than an abstract success story."
+    },
+    {
+      "title": "Examine enabling conditions",
+      "description": "Ask what people did, what helped, and whose contribution is otherwise easy to miss."
+    },
+    {
+      "title": "Keep challenge possible",
+      "description": "Review the inquiry for questions that might discourage an uncomfortable but relevant account."
+    }
+  ],
+  "artefact": "An inquiry guide and a checked account of enabling conditions.",
+  "application": "Use the learning with a team that has agreed the purpose and can question the process itself. Start from a concrete experience, record the enabling conditions, and invite accounts that complicate it. Use what you learn to frame a practical next conversation or proposal. The application should show how inquiry changed understanding. It doesn’t require participants to endorse a positive account or treat it as a complete description of their workplace.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes Appreciative Inquiry in change learning. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Does this mean avoiding problems and complaints?",
+      "a": "No. The proposed design keeps difficult accounts available and examines the limits of any positive example."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is an inquiry guide and a checked account of enabling conditions. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "positive-deviance-learning",
+    "building-a-learning-culture",
+    "leadership-reflection-and-self-inquiry"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

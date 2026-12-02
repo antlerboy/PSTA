@@ -1,0 +1,60 @@
+{
+  "id": "L012",
+  "slug": "performance-framework-commissioning-simulation",
+  "title": "Test performance measures in a commissioning simulation",
+  "description": "Explore test performance measures in a commissioning simulation through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Commissioning simulation",
+  "question": "How do we test whether commissioning measures help people act?",
+  "audience": "Commissioning, performance, and service teams examining the effects of a performance framework.",
+  "problem": "A measure can arrive too late, reward an unhelpful action, or make a service look successful while consequences accumulate elsewhere. It can be hard to see those effects when attention stays within the reporting cycle. This simulation application gives participants a setting in which they can design or use measures, make decisions, and inspect what follows. The focus is the relationship between information and action, rather than producing a universal set of indicators. Agree the actual exercise emphasis and cohort arrangement before booking.",
+  "outcomes": [
+    "Explain how a selected measure affects decisions in the simulated system.",
+    "Compare a reported result with consequences elsewhere in the exercise.",
+    "Revise a performance question or measure and explain the reason."
+  ],
+  "content": [
+    {
+      "title": "Choose useful information",
+      "description": "Decide what you need to know in order to act, when you need it, and which part of the system it describes."
+    },
+    {
+      "title": "Inspect the response",
+      "description": "Observe what participants do when the measure becomes visible and compare that behaviour with the intended purpose."
+    },
+    {
+      "title": "Revise and review",
+      "description": "Change a measure or review question, then examine whether it improves judgement or simply alters the reported picture."
+    }
+  ],
+  "artefact": "A performance-framework critique and a revised question tested in the simulation.",
+  "application": "Take the critique into a current performance review and examine one information requirement. Ask how it changes a decision, whether it is timely, and whose experience it misses. Agree a proportionate workplace test before removing or adding reporting. The simulated exercise provides a basis for questions and practice. It does not validate a real performance framework, prove causation, or authorise changes to contractual reporting obligations.",
+  "format": "The existing commissioning simulation uses an immersive, facilitated public-service setting with reflection and a structured debrief. Agree the emphasis, participant mix, group size, location, and facilitation before booking.",
+  "time": "Normally two consecutive programme days. Confirm preparation and the time needed to translate the debrief into a workplace action.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public commissioning simulation explicitly covers resource allocation, collaboration, performance frameworks, interactions between strategy and operations, and the social effects of decisions. It is a practice setting rather than a prediction of a real system.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-simulation/"
+  ],
+  "faqs": [
+    {
+      "q": "Is this the same as a contract-measures workshop?",
+      "a": "This application uses simulated consequences to examine measures across a service system. Contract-management learning addresses measures and conversations in an actual contract relationship; choose the setting that fits the work."
+    },
+    {
+      "q": "Will we leave with a finished dashboard?",
+      "a": "The learning artefact is a critique and tested revision, not a production reporting system. Building or validating a dashboard would require a separate scope and data arrangements."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "resource-allocation-commissioning-simulation",
+    "contract-performance-measures-learning",
+    "learning-outcomes-based-commissioning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

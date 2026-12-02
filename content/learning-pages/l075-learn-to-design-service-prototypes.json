@@ -1,0 +1,62 @@
+{
+  "id": "L075",
+  "slug": "learn-to-design-service-prototypes",
+  "title": "Learn to prototype a service idea before live use",
+  "category": "Test and learn",
+  "question": "How can a team rehearse a service idea before testing it in live operation?",
+  "audience": "Service teams choosing a low-commitment representation or rehearsal to examine an idea before introducing it into live work.",
+  "problem": "An attractive service idea can acquire a project plan before anyone has tried the conversation, handover, or work it requires. Teams then discover practical difficulties after commitment has grown. This application helps participants identify what they need to learn and choose a prototype that can expose it. It is suited to work where the sponsor will allow an idea to change or stop, and where the team can distinguish a rehearsal from a live service change requiring further permission.",
+  "outcomes": [
+    "State the uncertainty a prototype should investigate and the evidence that would challenge the idea.",
+    "Choose a prototype format proportionate to the question, access, and possible consequences.",
+    "Record what happened and explain the next design decision without claiming more than the test supports."
+  ],
+  "content": [
+    {
+      "title": "Find the learning question",
+      "description": "Separate the desired service result from assumptions about how the idea will work."
+    },
+    {
+      "title": "Build a small rehearsal",
+      "description": "Try a conversation, paper sequence, scenario, or other appropriate representation with relevant colleagues."
+    },
+    {
+      "title": "Review and revise",
+      "description": "Compare observations with the assumptions, then choose a further test, a redesign, or a stop."
+    }
+  ],
+  "artefact": "A pre-live prototype brief, rehearsal observations, and a justified design revision.",
+  "application": "Choose the least elaborate representation that can answer the design question, such as a paper sequence, conversation rehearsal, or synthetic scenario. Agree who can usefully challenge it and record confusion, effort, and assumptions that the rehearsal exposes. Revise the idea before considering a live test. Keep the limits explicit: a representation can reveal a design difficulty but cannot establish the effect on real service experience. Any later workplace experiment needs its own agreed scope and authority.",
+  "prerequisites": "A service idea, a named uncertainty, access to relevant perspectives, and agreed test limits.",
+  "proof": "Leading Transformation includes service prototyping and small experiments; the published team route describes rehearsal before workplace tests.",
+  "faqs": [
+    {
+      "q": "Does every prototype involve service users?",
+      "a": "Some questions can be explored through staff rehearsal; others need people’s direct experience. Agree participation, consent, and information handling before involving anyone. A staff simulation cannot establish how citizens will experience a live service."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Learn to prototype a service idea around a clear uncertainty. Discuss rehearsal, evidence, participation, and workplace learning design with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-design-workplace-experiments",
+    "learn-from-citizen-experience",
+    "learn-to-review-test-evidence"
+  ],
+  "publication_approved_on": "2026-12-02"
+}

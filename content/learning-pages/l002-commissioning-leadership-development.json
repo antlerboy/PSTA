@@ -1,0 +1,60 @@
+{
+  "id": "L002",
+  "slug": "commissioning-leadership-development",
+  "title": "Develop your commissioning leadership",
+  "description": "Explore develop your commissioning leadership through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Commissioning leadership",
+  "question": "How can I lead commissioning work that depends on other organisations?",
+  "audience": "Commissioning leads and public-service colleagues with a cross-organisational challenge they can act on.",
+  "problem": "A commissioning lead may be accountable for an outcome while providers, partner agencies, and communities control different parts of what happens. A better specification alone will not settle those dependencies. This learning application is for a leader who needs to connect an outcome, relationships, evidence, and practical decisions across boundaries. Bring a live challenge and access to people who can test your account. The work is to develop judgement and a next intervention, rather than to acquire a universal commissioning model.",
+  "outcomes": [
+    "Map the decisions and relationships shaping a named commissioning outcome.",
+    "Test one change with colleagues or partners and record its consequences.",
+    "Produce a 100-day plan with named responsibilities and unresolved dependencies."
+  ],
+  "content": [
+    {
+      "title": "Trace the outcome",
+      "description": "Compare the difference people want with what your organisation measures and what providers are asked to deliver."
+    },
+    {
+      "title": "Locate decisions",
+      "description": "Identify which partners can change the conditions you have found, and which decisions remain outside your authority."
+    },
+    {
+      "title": "Review a move",
+      "description": "Try a bounded change or conversation between sessions and examine both useful and unintended effects with peers."
+    }
+  ],
+  "artefact": "A cross-system commissioning inquiry and a 100-day action plan.",
+  "application": "Take the plan to a sponsor who can protect time and help obtain decisions between programme sessions. Use it to distinguish actions you can take yourself from those requiring agreement elsewhere. Keep a record of what the intervention changes and what it does not. That record can support the next commissioning conversation. It should not turn a complicated partnership result into a claim that attendance caused an improvement.",
+  "format": "The National Commissioning Academy combines shared programme days, smaller action-learning groups, peer challenge, and work on a live commissioning question. Discuss fit with the current cohort or request an organisational design.",
+  "time": "The National Commissioning Academy’s next intake is January 2027. Exact dates and the full timetable are to be confirmed. Allow for workplace application between sessions as well as attendance.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public description of the National Commissioning Academy description connects citizen experience, measures, provider incentives, partner decisions, workplace changes, and a 100-day plan. Previous-participant accounts support the applied format, not a guarantee for a new participant.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/national-commissioning-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Is this only for senior commissioners?",
+      "a": "The public description of the National Commissioning Academy invites people with commissioning work they can act on, whatever their title. The useful test is access to a live question and an opportunity to apply the learning."
+    },
+    {
+      "q": "Can I bring a difficult partnership issue?",
+      "a": "Yes, that is consistent with the publicly described cross-system application. Agree confidentiality, participant access, and what can be shared before using sensitive service or partner material."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "commissioning-academy-team-places",
+    "commissioning-systems-mapping-learning",
+    "commissioning-influence-and-authority"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

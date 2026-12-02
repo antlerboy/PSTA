@@ -1,0 +1,61 @@
+{
+  "id": "L046",
+  "slug": "seven-ways-learning",
+  "title": "Learning to examine work choices with Seven Ways",
+  "description": "Discuss Seven Ways within an agreed transformation programme. Compare choices about work using confirmed materials and a practical application with the PSTA.",
+  "category": "Systems and leadership",
+  "question": "How can a team examine choices about work before defaulting to cuts or extra capacity?",
+  "audience": "Managers interested in Seven Ways within a supported transformation programme.",
+  "problem": "Resource pressure can narrow a discussion to finding more people or asking the same people to do more. Leading Transformation names Seven Ways alongside Resource Optimisation in its published curriculum. This proposed focus would help participants examine a bounded piece of work through the agreed method, using real evidence of purpose, effort, and consequences. It doesn’t invent a separate Seven Ways course or assume that a labelled exercise will produce savings. The teaching materials and scope need confirmation.",
+  "outcomes": [
+    "Describe the purpose and effort involved in one area of work.",
+    "Use the agreed method to compare distinct options for that work.",
+    "Explain the consequences and evidence behind a preferred option."
+  ],
+  "content": [
+    {
+      "title": "Establish the work",
+      "description": "Describe what is done, for whom, and what evidence exists about the effort involved."
+    },
+    {
+      "title": "Examine alternatives",
+      "description": "Use confirmed Seven Ways materials to explore different choices rather than rename the current plan."
+    },
+    {
+      "title": "Prepare a decision",
+      "description": "Compare consequences, uncertainties, and further evidence needed before changing the work."
+    }
+  ],
+  "artefact": "An options comparison for one defined area of work.",
+  "application": "Bring a task or service activity whose purpose and current effort can be discussed with permission. Agree the method materials with the PSTA before beginning, then use the exercises to examine possible changes. A manager should be able to see what evidence supports each option and what remains uncertain. Any staffing, service, or financial decision stays with the organisation; the learning doesn’t promise a savings figure or a prescribed answer.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes Seven Ways and choices about work. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Are the seven options described and licensed by this page?",
+      "a": "No. The page proposes a learning focus; the specific method and permitted materials require confirmation."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is an options comparison for one defined area of work. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "resource-optimisation-learning",
+    "selecting-leading-transformation-modules",
+    "management-perspective-in-transformation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

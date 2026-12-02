@@ -1,0 +1,60 @@
+{
+  "id": "L004",
+  "slug": "in-house-commissioning-foundations",
+  "title": "Build a shared commissioning foundation in your team",
+  "description": "Explore build a shared commissioning foundation in your team through the PSTA's existing programmes, with practical application and an enquiry to confirm scope.",
+  "category": "Commissioning foundations",
+  "question": "How can our team establish a shared commissioning foundation?",
+  "audience": "Sponsors of new, reorganised, or fragmented teams that need to learn commissioning together.",
+  "problem": "People working in one commissioning team can use the same words while doing quite different work. Some focus on procurement, others on relationships, quality, budgets, or the experience of people using services. That difference can be useful, but it becomes a problem when nobody can explain how the decisions connect. A cohort foundation gives the team a common set of questions to apply to its own responsibilities. The intended purchase is a supported team learning programme, with scope agreed around real work.",
+  "outcomes": [
+    "Compare team members’ accounts of what commissioning is for.",
+    "Apply a common set of commissioning questions to one shared responsibility.",
+    "Agree a practical learning priority and a first workplace application."
+  ],
+  "content": [
+    {
+      "title": "Compare accounts",
+      "description": "Ask participants to describe commissioning in their own work, then identify differences in purpose, boundaries, and responsibility."
+    },
+    {
+      "title": "Use a shared case",
+      "description": "Work through the foundation questions with a live team issue, making disagreements and evidence gaps visible."
+    },
+    {
+      "title": "Agree the next practice",
+      "description": "Select one question the team can investigate between days and decide how learning will return to the group."
+    }
+  ],
+  "artefact": "A shared commissioning account, evidence gaps, and an agreed team practice to test.",
+  "application": "Take the account into an ordinary team meeting and use it to examine one real decision. Check whether it helps people ask better questions and see how their responsibilities connect. Keep points of disagreement where the evidence does not yet settle them. The sponsor should protect time between days and decide how procurement or specialist colleagues will contribute. Confirm the cohort design and delivery arrangements before treating the foundation as booked.",
+  "format": "The existing commissioning ten-step introduction is a facilitated cohort programme, with workplace practice and action learning. The application described here would be agreed within that programme; it is not a separately scheduled course.",
+  "time": "Three programme days, normally spaced about two weeks apart. Confirm preparation, workplace practice, delivery mode, and dates before booking.",
+  "prerequisites": "Bring a real work question you are authorised to discuss and an opportunity to apply the learning. Confirm any entry requirements and preparation when enquiring.",
+  "proof": "The public ten-step introduction covers purpose, commissioning, leadership, citizens, resources, quality, procurement, values, partnerships, and innovation. It describes application between three spaced programme days.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/commissioning-ten-step-introduction/"
+  ],
+  "faqs": [
+    {
+      "q": "Can we use our own service as the case?",
+      "a": "That fits the public emphasis on workplace practice. Agree the case, confidentiality, and the information participants can use with the programme contact before delivery."
+    },
+    {
+      "q": "Is this the same as buying national cohort places?",
+      "a": "No. This enquiry concerns a shared foundation for your team within a cohort design. National Commissioning Academy places are a separate route with a wider cross-sector participant mix."
+    },
+    {
+      "q": "Is this application available as a separate course?",
+      "a": "Enquire about the existing programme or a bespoke application; the content, faculty, dates, time, fee, and access must be agreed before booking. No separate course or qualification is promised here."
+    }
+  ],
+  "related_slugs": [
+    "commissioning-training-for-new-commissioners",
+    "commissioning-beyond-procurement-learning",
+    "commissioning-compass-team-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

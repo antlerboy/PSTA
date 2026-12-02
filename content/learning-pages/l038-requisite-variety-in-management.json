@@ -1,0 +1,61 @@
+{
+  "id": "L038",
+  "slug": "requisite-variety-in-management",
+  "title": "Learning to examine requisite variety",
+  "description": "Explore how service variation compares with available responses. Proposed depth learning with the PSTA; confirm the teaching, materials, and programme fit.",
+  "category": "Systems and leadership",
+  "question": "Can our management arrangements respond to the situations the service actually encounters?",
+  "audience": "Managers whose standard procedures struggle with varied public service work.",
+  "problem": "A service may reduce every case to a small set of categories while staff quietly invent workarounds for everything else. Requisite variety offers a way to examine the relationship between the situations encountered and the responses available. This proposed depth topic would need explicit agreement within a suitable programme. Participants compare practical examples, discretion, escalation, and information before judging whether a mismatch exists. The aim is a reasoned management question, without pretending that all variation can or should be removed.",
+  "outcomes": [
+    "Describe meaningful variation in a bounded set of service situations.",
+    "Compare available responses with the situations they must handle.",
+    "Identify one justified change to discretion, support, or escalation."
+  ],
+  "content": [
+    {
+      "title": "Examine exceptions",
+      "description": "Compare cases that fit the standard route with cases that need another response."
+    },
+    {
+      "title": "Trace a response",
+      "description": "Follow how a person obtains permission, knowledge, or help for an unusual situation."
+    },
+    {
+      "title": "Review a constraint",
+      "description": "Explain what a proposed rule change would enable and what needs protection."
+    }
+  ],
+  "artefact": "A variety-and-response comparison for one area of work.",
+  "application": "Bring anonymised examples of work that regularly falls outside the standard procedure. Compare the demands those examples make with the options staff actually have, including informal support. Discuss the account with the responsible manager before proposing a change. A useful application may be a better escalation route or clearer discretion. It isn’t a numerical score for organisational intelligence, and the relevant teaching depth must be confirmed before booking.",
+  "format": "A proposed learning focus within an agreed Leading Transformation or suitable bespoke programme. The PSTA’s published options combine supported learning, facilitated discussion, peer inquiry, and workplace application. The exercises here are applications to agree in the programme design. Confirm the materials, faculty, delivery mix, support, and permitted use in the written programme design before booking.",
+  "time": "No standalone duration is confirmed for this proposed focus. Agree preparation, facilitated learning, and workplace application time as part of the programme design.",
+  "prerequisites": "Bring a live work question you can discuss appropriately. Confirm participant experience, preparation, sponsor support, and permission for workplace application in the agreed design.",
+  "proof": "The published programme describes the Viable System Model, with requisite variety proposed as additional depth. The exercises and artefact described here are proposed applications for agreement. A published curriculum does not establish current teaching-material readiness, faculty availability, or a separate course or qualification.",
+  "source_urls": [
+    "https://publicservicetransformation.org/programmes/leading-transformation/",
+    "https://publicservicetransformation.org/systems-leadership-academy/"
+  ],
+  "faqs": [
+    {
+      "q": "Is this already advertised as a standalone course?",
+      "a": "No. It’s a proposed depth topic for an agreed learning design, with materials and faculty to be confirmed."
+    },
+    {
+      "q": "What would we agree before booking?",
+      "a": "Confirm the learning question, current materials, participant work, delivery format, support, faculty, time commitment, access arrangements, and written fee with the PSTA before booking."
+    },
+    {
+      "q": "What evidence would the participant produce?",
+      "a": "The proposed output is a variety-and-response comparison for one area of work. Agree how it will be reviewed, what can be shared with the sponsor, and what information must remain private."
+    }
+  ],
+  "related_slugs": [
+    "viable-system-model-learning",
+    "decision-autonomy-and-coordination",
+    "resource-optimisation-learning"
+  ],
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "status": "approved-for-publication",
+  "publication_approved_on": "2026-12-02"
+}

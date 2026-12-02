@@ -1,0 +1,62 @@
+{
+  "id": "L085",
+  "slug": "learn-to-use-action-learning",
+  "title": "Learn to convene an action-learning cycle",
+  "category": "Learning practice",
+  "question": "How can an internal convenor establish and maintain a useful action-learning cycle?",
+  "audience": "Internal convenors and team leads responsible for the design and continuity of a peer action-learning group.",
+  "problem": "An action-learning group can drift into progress reporting, informal advice, or repeated discussion without a return to action. Its convenor needs to design the conditions for useful inquiry and follow-through, not simply book meetings. This proposed application concerns that responsibility. Participants examine the group’s purpose, membership, confidentiality, case preparation, and review cycle, then practise convening a bounded session. It is distinct from an individual’s skill in giving peer challenge or choosing a programme that includes application between teaching days.",
+  "outcomes": [
+    "Design a group agreement covering purpose, participation, boundaries, and follow-through.",
+    "Convene a practice session that supports inquiry before premature advice.",
+    "Review whether actions and subsequent learning return to the group, then improve the cycle."
+  ],
+  "content": [
+    {
+      "title": "Design the conditions",
+      "description": "Choose a group purpose and membership, and agree the boundaries that allow appropriate live work to be discussed."
+    },
+    {
+      "title": "Practise convening",
+      "description": "Run a bounded practice session, attending to case framing, inquiry, participation, and participant responsibility."
+    },
+    {
+      "title": "Maintain the cycle",
+      "description": "Set the return to action and evidence, then examine whether the routine helps participants learn and act."
+    }
+  ],
+  "artefact": "A convenor’s action-learning design, group agreement, and reviewed practice cycle.",
+  "application": "Work with a group able to meet and follow through within the agreed programme. Prepare the conditions, practise convening with a suitable case, and ask participants how the design affected their inquiry and next action. Bring that evidence into a subsequent review and revise the routine. Ongoing facilitation, professional accreditation, or support after the programme is not included automatically; the application is developing the internal convenor’s practice and judging what support the group still needs.",
+  "prerequisites": "Live work participants can influence, time between meetings, and an agreed peer learning contract.",
+  "proof": "The public Leading Transformation route lists action learning among the support formats available for bespoke programmes, with the mix agreed before booking.",
+  "faqs": [
+    {
+      "q": "Can our group continue after the programme?",
+      "a": "A continuing routine may be a useful follow-through choice. Agree who will convene it, what support is needed, and how it will handle confidentiality. Ongoing facilitation or coaching beyond the programme is not automatically included."
+    },
+    {
+      "q": "How would we arrange this learning?",
+      "a": "Start with an enquiry to the PSTA about your team and the work it can practise on. Agree the learning design, materials, support, timing, and fee before booking. This application is a discussion route within bespoke learning, rather than a separately scheduled course."
+    },
+    {
+      "q": "What time and sponsor support would participants need?",
+      "a": "The published team route runs for twelve weeks, with tests between sessions and sponsor reviews. Agree preparation and session time for this application. The sponsor needs to secure access to relevant work and make decisions the team cannot make alone."
+    }
+  ],
+  "description": "Help internal convenors design an action-learning cycle. Agree participation, inquiry, follow-through, and review within a learning programme with the PSTA.",
+  "format": "Discuss this application within a sponsor-agreed applied programme. The proposed learning design, materials, faculty, support, timing, and fee require agreement before booking.",
+  "time": "The published team programme runs for twelve weeks. Session timing and preparation are agreed with the sponsor.",
+  "source_urls": [
+    "https://publicservicetransformation.org/learning-and-capability/",
+    "https://publicservicetransformation.org/programmes/leading-transformation/"
+  ],
+  "source_checked_on": "2026-12-01",
+  "status": "approved-for-publication",
+  "review_reason": "Enquiry-based learning application. Agree programme design, delivery, materials, rights, faculty, availability, and terms before booking.",
+  "related_slugs": [
+    "learn-to-have-productive-challenge-conversations",
+    "learn-to-review-test-evidence",
+    "learn-to-embed-change-over-one-hundred-days"
+  ],
+  "publication_approved_on": "2026-12-02"
+}
