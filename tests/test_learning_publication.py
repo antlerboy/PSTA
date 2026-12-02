@@ -108,8 +108,12 @@ class PublicationValidation(unittest.TestCase):
         outcome = 'Identify the materials, permissions, continuing support, and quality review needed before internal use.'
         with self.changed(self.page, lambda text: text.replace('</main>', f'<p>{outcome}</p></main>')):
             self.assertEqual(v.check(self.site.resolve(), self.records, publication=True)['errors'], [])
-        legitimate = '<p>Arrange the peer <strong>review</strong> needed for an internal teaching task.</p>'
-        self.assertIsNone(v.find_internal_review_copy(v.Document('<html><body>' + legitimate + '</body></html>')))
+        legitimate = ('<p>Arrange the peer <strong>review</strong> needed for an internal teaching task.</p>',
+                      '<p>Identify the quality <strong>review needed</strong> before internal use.</p>',
+                      '<h2>Quality <span>review needed</span> before internal use</h2>')
+        for fragment in legitimate:
+            with self.subTest(fragment=fragment):
+                self.assertIsNone(v.find_internal_review_copy(v.Document('<html><body>' + fragment + '</body></html>')))
         editorial = ('<aside>Review needed</aside>',
                      '<small>L082 · Review needed</small>',
                      '<h2><strong>Review</strong> needed</h2>',

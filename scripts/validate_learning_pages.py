@@ -42,6 +42,7 @@ INTERNAL_REVIEW_COPY = re.compile(
     r'\breview[-\u2010-\u2015]+needed\b|'
     r'\b(?:publication|editorial)\s+review\s+needed\b|'
     r'\b(?:publication\s+)?status\s*:\s*review\s+needed\b|'
+    r'\b[A-Za-z]\d{3}\s*[\u00b7:\u2010-\u2015-]\s*review\s+needed\b|'
     r'\bprogramme[\s\u2010-\u2015-]+owner\s+review\b|'
     r'\bnoindex\b|\ball\s+pages\s+remain\s+staged\b', re.I)
 STANDALONE_REVIEW_STATUS = re.compile(
@@ -85,6 +86,7 @@ class Document(HTMLParser):
         self.title = normalise(''.join(self.title_parts))
         self.main_text = normalise(' '.join(self.main_parts))
         self.body_text = normalise(' '.join(self.body_parts))
+        self.review_blocks = ReviewStatusBlocks(text).blocks
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -176,14 +178,48 @@ class Document(HTMLParser):
             self.capture_parts.append(data)
 
 
+class ReviewStatusBlocks(HTMLParser):
+    """Collect complete text blocks, retaining context across inline markup."""
+    TAGS = {'p', 'li', 'dt', 'dd', 'td', 'th', 'caption', 'summary',
+            'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'aside', 'div', 'section',
+            'article', 'blockquote', 'label', 'legend', 'pre'}
+
+    def __init__(self, text):
+        super().__init__(convert_charrefs=True)
+        self.blocks, self.active = [], []
+        self.ignored = 0
+        self.feed(text)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        if tag in {'script', 'style'}:
+            self.ignored += 1
+        if not self.ignored and tag in self.TAGS:
+            self.active.append((tag, []))
+
+    def handle_endtag(self, tag):
+        if tag in {'script', 'style'}:
+            self.ignored = max(0, self.ignored - 1)
+        if tag in self.TAGS:
+            for index in range(len(self.active) - 1, -1, -1):
+                if self.active[index][0] == tag:
+                    self.blocks.append(normalise(' '.join(self.active[index][1])))
+                    del self.active[index:]
+                    break
+
+    def handle_data(self, data):
+        if not self.ignored:
+            for tag, parts in self.active:
+                parts.append(data)
+
+
 def find_internal_review_copy(document):
     """Find editorial markers without banning a learning task's quality review."""
     match = INTERNAL_REVIEW_COPY.search(document.body_text or document.main_text)
     if match:
         return match
-    # A bare status label is different from a sentence saying that quality or
-    # peer review is needed. Heading capture also covers labels split by markup.
-    parts = document.body_parts + [value for tag, value in document.headings]
+    # Inline emphasis must not detach 'review needed' from its full sentence.
+    parts = document.review_blocks + [document.body_text or document.main_text]
     for part in parts:
         match = STANDALONE_REVIEW_STATUS.fullmatch(normalise(part))
         if match:
