@@ -3,9 +3,10 @@ title: 'Community Power Compass: questions about freedom and control'
 date: 2026-11-26
 summary: 'John V Willshire’s 2022 guide offers questions about who can disagree, leave, reorganise, and exercise power in a community.'
 author: 'The Public Service Transformation Academy'
-channels: ''
+social: "John V Willshire’s Community Power Compass asks who can disagree, leave, and change the rules in a community. Read the PSTA’s note on his Smithery guide."
+channels: "The PSTA LinkedIn, The PSTA X / Twitter, RedQuadrant LinkedIn, RedQuadrant X / Twitter"
 newsletter: no
-distribute: no
+distribute: yes
 draft: false
 primary_link: 'https://smithery.com/2022/06/15/how-to-use-the-community-power-compass/'
 ---
