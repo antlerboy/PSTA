@@ -19,6 +19,17 @@ jobs:
       - name: Check learning publication boundaries
         run: python3 -m unittest discover -s tests -p test_learning_publication.py
 
+      - name: Use Node for Compass and library checks
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check existing latest selection and expiry
+        run: python3 -m unittest discover -s tests -p test_curated_latest.py
+      - name: Check library publication boundaries and deterministic output
+        run: python3 scripts/test_practice.py
+      - name: Check Compass and practical-question retrieval
+        run: node --test scripts/test_compass.cjs scripts/test_compass_reading.cjs scripts/test_practice_search.mjs
+
       - name: Run the existing assembly and audit without publishing
         shell: bash
         run: |
@@ -38,3 +49,6 @@ jobs:
               raise SystemExit('Expected full-site audit was not found; update this check')
           subprocess.run(['bash', '-euo', 'pipefail', '-c', script], check=True)
           PY
+
+      - name: Check bounded signed-out verification
+        run: python3 -m unittest discover -s tests -p test_verify_practice_live.py

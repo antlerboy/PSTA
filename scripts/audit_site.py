@@ -10,6 +10,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
+from practice_audit import approved_sources, cleared_external_legacy_links
 
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else "deploy").resolve()
@@ -142,6 +143,7 @@ def main() -> None:
     failures: list[str] = []
     html_paths = sorted(ROOT.rglob("*.html"))
     parsed: dict[Path, PageParser] = {path: parse_page(path) for path in html_paths}
+    approved_library_sources = approved_sources(ROOT)
 
     if len(list(ROOT.rglob("index.html"))) < 55:
         failures.append("fewer than 55 routed pages were produced")
@@ -161,7 +163,8 @@ def main() -> None:
         if banned_copy.search(markup):
             failures.append(f"{rel}: pre-release or migration-note copy remains public")
         if "wp-content/" in markup:
-            failures.append(f"{rel}: depends on a legacy WordPress asset")
+            if not rel.startswith('community/practice/') or not cleared_external_legacy_links(page.assets, page.links, approved_library_sources):
+                failures.append(f"{rel}: depends on a legacy WordPress asset or uncleared legacy source")
         if not page.lang:
             failures.append(f"{rel}: html language is missing")
         if not page.title:

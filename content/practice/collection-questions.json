@@ -1,0 +1,82 @@
+{
+  "commissioning-as-a-system": [
+    {
+      "id": "commissioning-assessment-disagreement",
+      "reason": "Use when separate assessments produce different accounts; it gives an immediate way to keep and discuss the differences."
+    },
+    {
+      "id": "commissioning-make-buy-decision",
+      "reason": "Use when a delivery model has been announced before a defensible options comparison."
+    }
+  ],
+  "place-and-neighbourhoods": [
+    {
+      "id": "unowned-partnership-decision",
+      "reason": "Follow a stalled place commitment through the separate bodies that hold authority and resources."
+    },
+    {
+      "id": "community-capacity-as-free-labour",
+      "reason": "Test whether the place plan mistakes existing community activity for available, funded capacity."
+    }
+  ],
+  "relationships-power-participation": [
+    {
+      "id": "codesign-decision-rights",
+      "reason": "Name a decision participants can actually alter before inviting another co-design process."
+    },
+    {
+      "id": "community-refuses-design-workshop",
+      "reason": "Investigate the experience behind non-attendance instead of treating another workshop format as the answer."
+    }
+  ],
+  "demand-flow-service-design": [
+    {
+      "id": "nobody-owns-end-to-end-journey",
+      "reason": "Start from one person’s route through handoffs and bring together people who can change the work."
+    },
+    {
+      "id": "systems-technology-and-real-work",
+      "reason": "Examine a digital specification alongside discretion, exceptions, workload, and staff concerns."
+    }
+  ],
+  "systems-leadership-convening": [
+    {
+      "id": "systems-credible-partnership-commitments",
+      "reason": "Distinguish sincere agreement from an authorised commitment another organisation can fulfil."
+    },
+    {
+      "id": "systems-leadership-training-system-change",
+      "reason": "Separate a change in personal understanding from a change in rules, budgets, or decision rights."
+    }
+  ],
+  "learning-experimentation-evaluation": [
+    {
+      "id": "case-study-as-proof",
+      "reason": "Turn an attractive case account into questions about sources, comparison, conditions, and transfer."
+    },
+    {
+      "id": "commissioning-scale-a-pilot",
+      "reason": "Decide what a promising pilot has established before committing to wider rollout."
+    }
+  ],
+  "markets-providers-contracting": [
+    {
+      "id": "commissioning-small-organisations-bid",
+      "reason": "Review a real entry condition and the wider burden on smaller organisations."
+    },
+    {
+      "id": "commissioning-provider-price-increase",
+      "reason": "Examine the provider’s cost and service evidence before negotiating a headline percentage."
+    }
+  ],
+  "building-transformation-capability": [
+    {
+      "id": "consultant-method-without-capability",
+      "reason": "Test whether people can use and continue a proposed specialist approach."
+    },
+    {
+      "id": "systems-capacity-for-change-work",
+      "reason": "Count the actual shared time and capability that several change projects depend on."
+    }
+  ]
+}
