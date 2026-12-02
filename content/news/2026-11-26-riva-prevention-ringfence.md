@@ -3,9 +3,10 @@ title: 'RIVA: making a prevention ringfence work across public services'
 date: 2026-11-26
 summary: 'Fiona Sheil examines how preventative funding can recognise violence against women and girls when costs, responsibilities, and benefits cross departmental boundaries.'
 author: 'The Public Service Transformation Academy'
-channels: ''
+social: "Who pays for prevention when the benefits fall elsewhere? Fiona Sheil at RIVA examines a prevention ringfence and violence against women and girls. Read the PSTA’s note."
+channels: "The PSTA LinkedIn, The PSTA X / Twitter, RedQuadrant LinkedIn, RedQuadrant X / Twitter"
 newsletter: no
-distribute: no
+distribute: yes
 draft: false
 primary_link: 'https://www.riva.org.uk/insights/blog-pdelandvawg'
 ---
