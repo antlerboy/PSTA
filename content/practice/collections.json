@@ -1,0 +1,282 @@
+[
+  {
+    "id": "commissioning-as-a-system",
+    "title": "Commissioning as a system",
+    "question": "What decision are we making, and how does the wider arrangement shape it?",
+    "argument": [
+      "A contract is one arrangement within commissioning. The Compass opens questions about relationships, capability, conditions, and whose purposes count. Begin with a decision people can act on and compare accounts from different positions before choosing an approach.",
+      "The original toolkit, current workspace, and later beta are different editions. Their scores and prompt counts are not interchangeable. A delivery-model comparison can help expose a mismatch, while a learning agreement makes clear what further inquiry must inform.",
+      "The integrated commissioning framework adds a health-and-care comparison, while the Green Book makes the options and their assumptions inspectable. They serve different purposes: a shared assessment can expose disagreement, and an appraisal can show how that disagreement affects a choice."
+    ],
+    "resources": [
+      "compass-explained",
+      "compass-using",
+      "compass-sources",
+      "commissioning-compass-original-assessment",
+      "integrated-commissioning-better-outcomes-2018",
+      "compass-v2-beta",
+      "official-green-book-2026",
+      "arms-lengthiness",
+      "systemic-consulting-learning"
+    ],
+    "reasons": [
+      "Clarify what the source means by commissioning before treating it as a procurement cycle.",
+      "Choose the decision, service, or place that gives the assessment a useful boundary.",
+      "Check the PSTA, RedQuadrant, CHIP/PCH, LGA/ADASS, and Fiona Fleming credits before comparing editions.",
+      "Use the detailed public workspace for separate views, evidence, actions, and review; keep answers in the existing workspace.",
+      "Compare the later joint health-and-care framework with the original self-assessment. Use its standards to question conditions and evidence; its 2018 NHS structures and ratings aren’t current law or an objective maturity scale.",
+      "Compare Benjamin’s working beta with the earlier assessment, including who defines, decides, acts, and learns.",
+      "Before choosing a delivery model, compare credible options, costs, distribution, risks, and assumptions. The 2026 appraisal guidance informs a decision; it neither chooses the policy purpose nor authorises the preferred option.",
+      "Examine control, freedoms, retained responsibilities, and model mismatches without reading profile fit as a success probability.",
+      "Specify the evidence, participation, and review decisions when commissioning an inquiry whose answer is not yet known."
+    ],
+    "next": "Name one live decision, ask participants to keep separate starting accounts, and arrange a conversation about the differences. Include someone who carries the consequences but is absent from the usual meeting."
+  },
+  {
+    "id": "place-and-neighbourhoods",
+    "title": "Place and neighbourhoods",
+    "question": "What makes living well difficult here, and who can change those conditions?",
+    "argument": [
+      "Place work needs an account of housing, transport, income, care, and mutual support as people experience them. It also needs a practical account of which organisations can alter which conditions. A shared geographic label does not supply shared authority or a common purpose.",
+      "The wellbeing approach proposes a long-term direction. The public Save the Children account offers a practitioner’s example of moving towards local systemic facilitation; it is not an independent impact evaluation. The fictional participation exercise tests whether the evidence excludes people who cannot use familiar routes.",
+      "The place-pilot review asks what survives a programme. Leeds makes the long-term support behind neighbourhood activity visible, and the housing toolkit brings material choices into the discussion. Reading them together should sharpen questions about time, money, and authority without assuming their settings are interchangeable."
+    ],
+    "resources": [
+      "compass-aspect-1-questions",
+      "compass-aspect-1-factors",
+      "compass-aspect-1-approach",
+      "lga-learning-place-pilots",
+      "case-save-the-children",
+      "lga-leeds-neighbourhood-networks",
+      "place-based-systems-care",
+      "scie-housing-older-adults-toolkit",
+      "practice-participative-inquiry",
+      "systems-leadership-action"
+    ],
+    "reasons": [
+      "Open the inquiry beyond one service to place-wide need, justice, prevention, and learning.",
+      "Examine the material and organisational conditions that could obstruct a proposed local change.",
+      "Consider community strengths and prevention while keeping present care and possible exclusions in view.",
+      "Read the history before proposing another place pilot. The review asks why repeated commitments to integration fail to survive funding and programme cycles; its interviews and workshops aren’t a comparative impact evaluation.",
+      "Read what boundary critique, mapping, and staff development looked like in the practitioner’s 2019 account.",
+      "Compare a practitioner’s change account with longstanding neighbourhood networks and continuing council support. Ask what makes local variety viable; the case doesn’t promise a universal saving or equal access by itself.",
+      "Compare the institutional proposition for shared resources and accountability in its original 2015 NHS context.",
+      "Bring housing supply, affordability, tenure, and people’s preferences into the place conversation. The toolkit offers a business-planning route; local forecasts and options still need scrutiny, and its templates haven’t been tested by this catalogue.",
+      "Use a fictional transport survey to rehearse how sampling and meeting arrangements can exclude relevant knowledge.",
+      "Follow a recurring difficulty to a specific rule, resource arrangement, or decision that someone can change."
+    ],
+    "next": "Choose one local condition with people affected by it. Identify the relevant decision-holder, what they can change, and what would show that the change helped rather than moved the difficulty elsewhere."
+  },
+  {
+    "id": "relationships-power-participation",
+    "title": "Relationships, power, and participation",
+    "question": "Who defines the outcome, and can affected people change the question or decision?",
+    "argument": [
+      "An invitation to contribute does not establish a right to decide. Participation has consequences only when people can understand what is open, challenge the framing, and influence what happens. Familiar contributors can otherwise become a misleading proxy for everyone affected.",
+      "The Compass examples are fictionalised teaching material. Boundary critique and the ethics exercise offer different ways to question beneficiaries, knowledge, authority, and the ability to challenge. The reflection on whole-system gatherings keeps the selected boundary and the organiser’s influence visible.",
+      "A first-person account and a survey can unsettle an organisation’s assurance that it already involves people. The engagement guide then offers choices about how to work differently. Keep the scope of each kind of evidence visible, and ask participants whether the resulting arrangement gives them influence they value."
+    ],
+    "resources": [
+      "compass-aspect-4-questions",
+      "scie-anne-co-production-influence",
+      "compass-aspect-4-cases",
+      "scie-co-production-survey-2023",
+      "practice-critical-systems-heuristics",
+      "systemic-consulting-inquiry",
+      "nef-commissioning-coproduction",
+      "lga-new-conversations",
+      "practice-ethics-and-power",
+      "whole-system-encounters"
+    ],
+    "reasons": [
+      "Ask whose account of a useful outcome shapes the work and whose need is missing.",
+      "Read a participant’s account of being counted without changing decisions before designing an invitation. It is one person’s experience, not a representative survey, and it makes a consequential question available: what changed because people took part?",
+      "Discuss commissioner-defined outcomes and unequal access without treating the fictionalised scenarios as evaluated cases.",
+      "Compare how people with lived experience and staff describe opportunities, resources, and barriers. Differences between respondents invite local inquiry; the web findings don’t establish population prevalence or causal effects.",
+      "Rehearse how a change in beneficiaries or knowledge changes the evidence and the decision that can be defended.",
+      "Compare the sponsor’s brief with other accounts and examine the consultant’s contribution to the situation.",
+      "Follow the publisher’s co-production model across insight, planning, delivery, and learning.",
+      "Turn the participation ambition into choices about trust, influence, timing, and organisational habits. Use selected engagement material alongside the earlier questions about authority; the refresh date is unresolved and its legal passages aren’t current advice.",
+      "Distinguish budget control, data authority, affectedness, and permission in an explicitly fictional proposal.",
+      "Examine what an encounter between different accounts can achieve without claiming to reveal an objective whole."
+    ],
+    "next": "Write down the decisions people can influence and what is already fixed. Check that description with the people being invited, including an accessible way to reject the framing or challenge the account."
+  },
+  {
+    "id": "demand-flow-service-design",
+    "title": "Demand, flow, and service design",
+    "question": "Where does the way we organise help create waiting, repeat contact, or unresolved need?",
+    "argument": [
+      "A person experiences the route to useful help; a service may count separate contacts, closures, and handovers. Follow the work far enough to see whether local improvements resolve need or pass effort and delay to someone else.",
+      "The practice exercises use fictional cases. They help distinguish demand classification, queue arithmetic, purposeful service design, and socio-technical redesign. Correct calculations or a new digital system cannot establish that the chosen boundary represents people’s experience.",
+      "The trusted-assessment case shows how work can repeat at organisational boundaries. Dorset’s housing account places a digital change among policy, communication, and workforce decisions. Both offer concrete questions about a local journey, while their reported benefits still need appraisal."
+    ],
+    "resources": [
+      "practice-service-systems",
+      "practice-system-dynamics",
+      "lga-north-yorkshire-trusted-assessment",
+      "compass-aspect-8-questions",
+      "compass-aspect-8-factors",
+      "compass-aspect-8-approach",
+      "practice-socio-technical-systems",
+      "lga-dorset-housing-transformation",
+      "compass-aspect-4-approach"
+    ],
+    "reasons": [
+      "Rehearse distinguishing new repair needs from contacts caused by missed visits or ineffective work, then trace resolution end to end.",
+      "Test accumulation, rates, capacity, delays, and reopened work before using a queue model to support a decision.",
+      "Compare the fictional exercises with an actual cross-service attempt to reduce repeated assessment. Examine the relationships and accountability behind trust; fewer assessments alone don’t establish a safer or better experience.",
+      "Look for journey failures and gaps between delivery arrangements, rather than starting with a preferred structure.",
+      "Check workforce, finance, supply chains, and digital capability behind the apparent process.",
+      "Connect everyday practice and citizen experience with changes to the delivery model.",
+      "Ask how work, discretion, and technology must change together; the exercise is not a complete participative design process.",
+      "Follow the work around a shared housing system: allocation policy, migration, communication, staff skills, and continuing improvement. This is the council’s account of a transition, rather than proof that its supplier or operating model will fit another service.",
+      "Test whether people received what they needed in their own terms, alongside activity and throughput measures."
+    ],
+    "next": "With appropriate permission, follow a small, deidentified sample of journeys with people and staff involved. State one proposed mechanism, an observation that would challenge it, and a bounded change to review."
+  },
+  {
+    "id": "systems-leadership-convening",
+    "title": "Systems leadership and convening",
+    "question": "How can people investigate and change recurring patterns across boundaries?",
+    "argument": [
+      "Systems leadership names several different activities. Better leadership within existing arrangements, facilitation of new action, and changing the arrangements themselves raise different questions about power and legitimacy. Compare the claims before selecting a development programme or convening process.",
+      "The public material includes an influential collective-leadership argument, Taylor’s critique and practice route, a practitioner account, and reflections on convening. They do not settle one definition. A useful gathering needs the knowledge, authority, preparation, and continuing relationships that its purpose requires.",
+      "These accounts place convening alongside budgets, emergency authority, and the time community organisations can give. They offer different observations of cross-boundary work. Compare what each account can see, whose experience is absent, and which arrangements someone could actually change."
+    ],
+    "resources": [
+      "six-ways-systems-leadership",
+      "dawn-system-leadership",
+      "where-are-the-systems",
+      "systems-leadership-action",
+      "lga-trusting-place",
+      "case-peterborough-cambridgeshire",
+      "scie-system-leadership-covid-case",
+      "whole-system-development-review",
+      "lga-bnssg-food-security",
+      "is-systems-convening-a-thing",
+      "large-group-processes"
+    ],
+    "reasons": [
+      "Distinguish six overlapping approaches and inspect the purpose and power each assumes.",
+      "Read Senge, Hamilton, and Kania’s original argument about catalysing collective leadership before accepting or criticising it.",
+      "Compare Taylor’s concern that development of leaders can leave the arrangements producing a problem intact.",
+      "Trace a recurring experience to a condition, decision-holder, action, and a way of revising the explanation.",
+      "Compare the proposed action with leaders’ accounts of budget boundaries, central-local power, citizen influence, and incentives. The report’s invited leadership networks don’t stand for all residents, and its recommendations aren’t demonstrated effects.",
+      "Read a practitioner account of cross-boundary action learning in health, care, and local government; the reported outcomes are not independently evaluated.",
+      "Read how four leaders described emergency coordination in Hertfordshire and West Essex. Ask what command arrangements enabled or displaced; SCIE presents these interviews as a conversation starter, not a comprehensive account of the system.",
+      "Use the review’s questions about differentiation, integration, boundaries, facilitation, and learning after the event.",
+      "Follow convening into food insecurity work with existing community organisations across three councils. Look at pace, small grants, and links with ordinary decisions; the case doesn’t claim measurable health change within its three-year programme.",
+      "Consider what recognition of contextual convening work enables and what codification might remove.",
+      "Compare plausible processes against actual decisions, participation, preparation, and follow-through; mention-only entries remain pointers."
+    ],
+    "next": "Bring one recurring cross-boundary difficulty to people who know and control different parts of it. Record competing accounts, the authority each party has, and one change they can review without pretending that disagreement has disappeared."
+  },
+  {
+    "id": "learning-experimentation-evaluation",
+    "title": "Learning, experimentation, and evaluation",
+    "question": "What has action taught us, and what evidence would make us change direction?",
+    "argument": [
+      "An inquiry needs a purpose, evidence, and a decision it can inform. Learning is more than producing a report or recording lessons. It can change an explanation, a decision, a routine, or the team’s ability to continue the work, and those claims need different evidence.",
+      "Scenarios, small probes, and evaluation perform different jobs. The fictional exercises make their distinctions inspectable: a recorded indicator can improve while difficult cases move elsewhere, and a promising result can still leave the governing assumption untouched. Agree review and stopping decisions before acting.",
+      "The Magenta Book offers evaluation choices; the East Sussex study shows what happens when a developing service and available data constrain them. SCIE’s co-production resource adds the question of who defines the difference being assessed. Match the claim to the evidence rather than making every study carry the same ambition."
+    ],
+    "resources": [
+      "systemic-consulting-learning",
+      "compass-aspect-5-questions",
+      "compass-aspect-5-approach",
+      "practice-futures-and-probes",
+      "official-magenta-book-2026",
+      "practice-evaluation-and-reflexivity",
+      "phirst-eswe-evaluation-2024",
+      "scie-co-production-impact",
+      "practice-critical-social-learning",
+      "compass-using"
+    ],
+    "reasons": [
+      "Agree what the inquiry will investigate, who participates, and which decisions its evidence must inform.",
+      "Expose gaps in data, unmet need, excluded knowledge, and the opportunity for external challenge.",
+      "Distinguish a values-led purpose from enthusiasm for innovation and examine the coalition and room to act.",
+      "Rehearse contrasting scenarios and separate bounded probes, with explicit sensing and stop or adaptation routes.",
+      "Choose evaluation questions and methods for the decision and stage of the work. The 2026 guidance and Test and Learn annex help distinguish monitoring, feasibility, and causal inquiry; they don’t turn a positive indicator into proof of impact.",
+      "Question causal and whole-service claims when measurement boundaries change or negative accounts are present.",
+      "Examine a real evaluation whose available data and evolving service changed what could be answered. Recruitment constraints and the absence of a comparative cost-effectiveness analysis limit conclusions; those limits help plan the next inquiry.",
+      "Ask people involved which difference to examine: their experience of participation, an early achievement, or a longer-term effect. The resource supports an agreed theory of change; its templates haven’t been fully inspected or tested here.",
+      "Test whether collective inquiry changes a governing assumption as well as adjusting an activity.",
+      "Keep the starting account and return to actions, evidence, and differences rather than replacing the record with a success story."
+    ],
+    "next": "Write an expectation, a credible alternative explanation, the evidence you will seek, and the person who can stop or alter the test. Include burdens and effects on people outside the immediate project."
+  },
+  {
+    "id": "markets-providers-contracting",
+    "title": "Markets, providers, and contracting",
+    "question": "What arrangements let providers offer useful support while responsibilities and risks remain clear?",
+    "argument": [
+      "Provider capability is shaped by price, contractual terms, dependencies, authority, and relationships. A procurement route cannot by itself establish that support will be useful or sustainable. Examine what each party controls, which commitments are credible, and what happens when delivery fails.",
+      "These sources serve different purposes. The market toolkit introduces work on smaller care providers, strategy and negotiation exercises use fictional cases, the arms-lengthiness tool compares illustrative profiles, and the NAO examines historical payment-by-results schemes. None supplies an automatic choice for the present decision.",
+      "Current participation guidance can expose unnecessary entry barriers, while risk-and-pricing guidance helps question the terms of the offer. The regional case then asks who acts when a provider spans boundaries. Check the applicable legal regime and present conditions separately from the historical case."
+    ],
+    "resources": [
+      "compass-aspect-7-factors",
+      "ipc-market-shaping",
+      "official-procurement-participation",
+      "official-risk-allocation-pricing",
+      "lga-east-midlands-market-risk",
+      "practice-patterns-of-strategy",
+      "practice-confrontation-analysis",
+      "arms-lengthiness",
+      "nao-payment-results",
+      "compass-aspect-6-approach"
+    ],
+    "reasons": [
+      "Identify how process, risk appetite, and permission help or obstruct a different arrangement.",
+      "Bring the smaller-provider perspective into care-market inquiry; the full download has not been reviewed by this catalogue.",
+      "Review one entry condition against the delivery risk it addresses before assuming smaller organisations lack capacity. The guidance distinguishes participation from tender evaluation; check the whole current procurement and applicable regime.",
+      "Trace a risk to the party that can manage it, then examine what the payment mechanism is likely to encourage. The guidance informs commercial design and doesn’t itself permit a change to an existing contract.",
+      "Consider how councils with shared providers could raise concerns and coordinate escalation. At publication the regional protocol still awaited implementation, so read it as a design account, not evidence that it prevented failure.",
+      "Test relative dependence, alternatives, and response time instead of equating organisational size with bargaining power.",
+      "Distinguish control, preference, announced intention, and evidence that a commitment can be fulfilled.",
+      "Compare freedoms and retained responsibilities, inspect mismatches, and retain an in-house comparator.",
+      "Question incentives, monitoring costs, retained risk, and claims of value in payment-by-results mechanisms.",
+      "Connect needs inquiry and specification with provider engagement and the time needed to learn through delivery."
+    ],
+    "next": "Choose one requirement or dependency that providers say obstructs useful support. Examine its purpose with procurement, operational staff, and affected people, then identify a lawful, bounded way to test an alternative."
+  },
+  {
+    "id": "building-transformation-capability",
+    "title": "Building transformation capability",
+    "question": "What must people be able and authorised to do after the programme or adviser has left?",
+    "argument": [
+      "Capability sits in residents, carers, civic groups, practitioners, and organisations. Training can contribute, but funding, time, authority, relationships, and usable routines determine whether people can exercise what they know. A strengths-based claim can conceal unsupported work transferred onto communities.",
+      "Technical exercises, rehearsal, practitioner accounts, and facilitated cohorts offer different kinds of support. The method pack is an alpha rehearsal resource, the cases report practice, and the Tool Shed is a commercial offer. None should be presented as proof of professional competence or a guaranteed result.",
+      "The capability framework describes one view of organisational development. Regional digital learning and Caring Plymouth show different forms of supporting infrastructure around practitioners and providers. Compare the resources, authority, and continuing work each requires before choosing a training response."
+    ],
+    "resources": [
+      "compass-aspect-3-cases",
+      "compass-aspect-3-factors",
+      "lga-transformation-capability",
+      "compass-aspect-3-approach",
+      "systems-methods-practice",
+      "systemic-consulting-situations",
+      "case-embedding-systems",
+      "lga-north-east-digital-workforce",
+      "four-team-dynamics",
+      "lga-caring-plymouth",
+      "toolshed"
+    ],
+    "reasons": [
+      "Use fictionalised examples to examine unequal capacity and the consequences of withdrawing support.",
+      "Map existing provision, costs, funding, local supply, civic organisations, and the workforce before specifying development.",
+      "Compare the capabilities needed for a specific task with the LGA’s framework. Its five-level index favours standardisation and optimisation; use that as a proposition to examine, rather than scoring an organisation into a universal maturity ranking.",
+      "Consider sustained support for community and provider capacity, including the investment and skills it requires.",
+      "Choose an alpha technical dry run, compare an attempt with its worked account, and identify support needed for real use.",
+      "Rehearse a difficult consulting moment with a colleague and examine the words, assumptions, and responsibilities involved.",
+      "Read the practitioner’s account of Regional Transformation Academies combining methods and inquiry; reported benefits are not independent evaluation.",
+      "Read how thirteen councils shared a training environment and investigated implementation difficulties. Separate reported confidence and referral changes from evidence that people received better support, and ask what continuing local capacity is needed.",
+      "Examine distinct capabilities, shared learning, individual judgement, and coordinated action as continuing organisational demands.",
+      "Look beyond courses to recruitment intelligence, advice, support, and partnerships in a local care workforce. Early employment activity doesn’t establish retention or care quality, and the case doesn’t confirm current funding availability.",
+      "If facilitated peer support is relevant, inspect the public cohort offer and agreed access arrangements; its private cases and materials are not library content."
+    ],
+    "next": "Choose one piece of work people already know how to improve. Identify the missing resource, decision right, relationship, or support, and agree what repeated practice would show that capability can continue."
+  }
+]

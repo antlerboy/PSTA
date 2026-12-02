@@ -128,6 +128,7 @@ jobs:
           python3 scripts/apply_useful_practice.py deploy
           python3 scripts/apply_compass_reading.py deploy
           python3 scripts/apply_visitor_edition.py deploy
+          python3 scripts/apply_practice_library.py deploy
           python3 scripts/audit_site.py deploy
 
           grep -q "A twelve-week programme for your team" deploy/index.html

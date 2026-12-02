@@ -16,6 +16,16 @@ jobs:
         uses: actions/checkout@v4
       - name: Check Python syntax
         run: python3 -m py_compile scripts/launch_service_change.py scripts/apply_november_cohort.py
+      - name: Use Node for existing Compass and library checks
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check existing latest selection and expiry
+        run: python3 -m unittest discover -s tests -p test_curated_latest.py
+      - name: Check library publication boundaries and deterministic output
+        run: python3 scripts/test_practice.py
+      - name: Check Compass and practical-question retrieval
+        run: node --test scripts/test_compass.cjs scripts/test_compass_reading.cjs scripts/test_practice_search.mjs
       - name: Run the existing assembly and audit without publishing
         shell: bash
         run: |
