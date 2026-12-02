@@ -104,6 +104,23 @@ class PublicationValidation(unittest.TestCase):
             with self.subTest(target=target.name), self.changed(target, lambda text: text.replace('</main>', '<aside><strong>Review</strong> copy – programme-owner review</aside></main>')):
                 self.assertIn('publication-review-copy', self.rules())
 
+    def test_quality_review_requirement_is_not_an_editorial_status(self):
+        outcome = 'Identify the materials, permissions, continuing support, and quality review needed before internal use.'
+        with self.changed(self.page, lambda text: text.replace('</main>', f'<p>{outcome}</p></main>')):
+            self.assertEqual(v.check(self.site.resolve(), self.records, publication=True)['errors'], [])
+        legitimate = '<p>Arrange the peer <strong>review</strong> needed for an internal teaching task.</p>'
+        self.assertIsNone(v.find_internal_review_copy(v.Document('<html><body>' + legitimate + '</body></html>')))
+        editorial = ('<aside>Review needed</aside>',
+                     '<small>L082 · Review needed</small>',
+                     '<h2><strong>Review</strong> needed</h2>',
+                     '<p>Status: review needed</p>',
+                     '<p>Editorial review needed before release</p>',
+                     '<p>review-needed</p>')
+        for fragment in editorial:
+            with self.subTest(fragment=fragment):
+                document = v.Document('<html><body>' + fragment + '</body></html>')
+                self.assertIsNotNone(v.find_internal_review_copy(document))
+
     def test_publication_rejects_robots_blocking_new_route_prefix(self):
         with self.changed(self.robots, lambda text: 'User-agent: *\nDisallow: /learning-and-capability/\n'):
             self.assertIn('publication-robots-route', self.rules())

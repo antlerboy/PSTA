@@ -80,7 +80,7 @@ def main_html(p, by_slug):
         section('Questions before you enquire', ''.join('<details><summary>' + esc(x['q']) + '</summary>' + paragraph(x['a']) + '</details>' for x in p['faqs'])),
         section('Related learning', '<ul>' + ''.join('<li><a href="' + route(by_slug[s]) + '">' + esc(by_slug[s]['title']) + '</a></li>' for s in p['related_slugs']) + '</ul>'),
         section('Work through a live case', paragraph('For a facilitated conversation around one case with colleagues, explore the PSTA case clinic format. Agree the scope, facilitator, dates, and fee before booking.') + '<p><a href="/community/case-clinics/">See the case clinic format</a> · <a href="/community/bring-a-case/">Prepare a clinic request</a></p>'),
-        section('Discuss the fit', paragraph('Tell '+name+' what you are trying to change, who needs to learn, the decision they need to make, and the time available. Ask for the appropriate programme or a written bespoke proposal. Include reference ' + p['id'] + ' so the enquiry can be attributed to this learning application.') + '<p><a class="button learning-enquiry" data-learning-id="' + esc(p['id']) + '" href="' + esc(enquiry) + '">Enquire about ' + esc(p['title'].lower()) + '</a></p>'),
+        section('Discuss the fit', paragraph('Tell '+name+' what you are trying to change, who needs to learn, the decision they need to make, and the time available. Ask for the appropriate programme or a written bespoke proposal. Include reference ' + p['id'] + ' so the enquiry can be attributed to this learning application.') + '<p><a class="button learning-enquiry" data-learning-id="' + esc(p['id']) + '" href="' + esc(enquiry) + '">Enquire about this learning</a></p>'),
         '</main>']
     return '\n'.join(blocks)
 

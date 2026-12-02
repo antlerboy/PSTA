@@ -39,8 +39,13 @@ REQUIRED_SECTIONS = {
 }
 INTERNAL_REVIEW_COPY = re.compile(
     r'\breview[\s-]+copy\b|\bstaged\s+for\s+review\b|'
-    r'\breview[\s-]+needed\b|\bprogramme[\s\u2010-\u2015-]+owner\s+review\b|'
+    r'\breview[-\u2010-\u2015]+needed\b|'
+    r'\b(?:publication|editorial)\s+review\s+needed\b|'
+    r'\b(?:publication\s+)?status\s*:\s*review\s+needed\b|'
+    r'\bprogramme[\s\u2010-\u2015-]+owner\s+review\b|'
     r'\bnoindex\b|\ball\s+pages\s+remain\s+staged\b', re.I)
+STANDALONE_REVIEW_STATUS = re.compile(
+    r'(?:(?:[A-Za-z]\d{3})\s*[\u00b7:\u2010-\u2015-]\s*)?review\s+needed[.!]?', re.I)
 
 
 def normalise(value):
@@ -171,6 +176,21 @@ class Document(HTMLParser):
             self.capture_parts.append(data)
 
 
+def find_internal_review_copy(document):
+    """Find editorial markers without banning a learning task's quality review."""
+    match = INTERNAL_REVIEW_COPY.search(document.body_text or document.main_text)
+    if match:
+        return match
+    # A bare status label is different from a sentence saying that quality or
+    # peer review is needed. Heading capture also covers labels split by markup.
+    parts = document.body_parts + [value for tag, value in document.headings]
+    for part in parts:
+        match = STANDALONE_REVIEW_STATUS.fullmatch(normalise(part))
+        if match:
+            return match
+    return None
+
+
 def load_records(filename):
     if filename.is_dir():
         return [json.loads(p.read_text(encoding='utf-8-sig')) for p in sorted(filename.glob('*.json'))]
@@ -211,7 +231,7 @@ def check(site, records_path, publication=False):
                       for value in items for t in re.split(r'[\s,]+', value.lower()) if t}
         if len(values) != 1 or not {'index', 'follow'} <= tokens or {'noindex', 'nofollow', 'none'} & bot_tokens:
             fail('publication-robots-meta', rel, values)
-        match = INTERNAL_REVIEW_COPY.search(document.body_text or document.main_text)
+        match = find_internal_review_copy(document)
         if match:
             fail('publication-review-copy', rel, match.group(0))
 

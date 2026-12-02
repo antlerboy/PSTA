@@ -22,7 +22,7 @@ python3 scripts/validate_learning_pages.py --site deploy --records content/learn
 python3 -m unittest discover -s tests -p test_learning_publication.py
 ```
 
-Publication validation checks the learning content and structure, indexing, canonicals, sitemap inclusion, absence of internal review notices, source links, and privacy rules. The nine synthetic acceptance tests exercise valid publication, protected native noindex content, and rejection of broken indexing, sitemap, review-copy, source-link, fragment, and privacy conditions. They also retain the separate review-mode requirements. These commands describe the checks to run; results belong in the actual build and test reports.
+Publication validation checks the learning content and structure, indexing, canonicals, sitemap inclusion, absence of internal review notices, source links, and privacy rules. The ten synthetic acceptance tests exercise valid publication, protected native noindex content, and rejection of broken indexing, sitemap, review-copy, source-link, fragment, and privacy conditions. They also retain the separate review-mode requirements. These commands describe the checks to run; results belong in the actual build and test reports.
 
 Generated canonicals retain the repository’s declared `https://www.publicservicetransformation.org` host. Effective public redirects to the host without `www` are a recorded estate discrepancy. This feature does not change domains, DNS, or the estate-wide canonical policy.
 

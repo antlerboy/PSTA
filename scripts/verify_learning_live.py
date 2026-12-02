@@ -29,6 +29,7 @@ _spec.loader.exec_module(_validator)
 Document = _validator.Document
 normalise = _validator.normalise
 INTERNAL_REVIEW_COPY = _validator.INTERNAL_REVIEW_COPY
+find_internal_review_copy = _validator.find_internal_review_copy
 
 CANONICAL = 'https://www.publicservicetransformation.org'
 PUBLIC_HOSTS = {'www.publicservicetransformation.org', 'publicservicetransformation.org'}
@@ -250,7 +251,7 @@ def verify_resource(base_url, resource, by_slug):
                           and urlsplit(href).scheme in ('', 'http', 'https')
                           and (not urlsplit(href).netloc or urlsplit(href).hostname in hosts | PUBLIC_HOSTS)}
         if kind in ('page', 'hub'):
-            internal_copy = INTERNAL_REVIEW_COPY.search(document.body_text or document.main_text)
+            internal_copy = find_internal_review_copy(document)
             require('No internal review copy', internal_copy is None,
                     internal_copy.group(0) if internal_copy else None)
         if kind == 'page':
