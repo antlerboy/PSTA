@@ -1,0 +1,16 @@
+.prevention-guide{--border:#c6cfe0;--ink:#17263b}
+.prevention-guide .practice-intro{margin-bottom:1.8rem}
+.prevention-guide section{margin:2rem 0}
+.prevention-guide h1{font-size:clamp(2rem,4.5vw,3.6rem);line-height:1.12;max-width:30ch}
+.prevention-guide h2{line-height:1.22}
+.guide-routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.guide-routes article{padding:1rem 1.25rem;border:1px solid var(--border);border-top:3px solid var(--psta-dark,#1719a2)}
+.guide-routes h3,.guide-routes p{margin:.3rem 0}
+.guide-toc,.guide-chapters,.guide-sources{padding-inline-start:1.4rem}
+.guide-chapters{columns:2;column-gap:2.5rem;max-width:62rem}
+.guide-chapters li{break-inside:avoid;padding:.3rem 0}
+.guide-sources li{margin-block:1.2rem}
+.guide-sources p{margin:.22rem 0}
+.guide-back{margin-block:.5rem 1.8rem}
+@media(max-width:660px){.guide-routes{grid-template-columns:1fr}.guide-chapters{columns:1}}
+@media print{.guide-back,.practice-crumb,.guide-toc{display:none}.guide-routes{display:block}.guide-routes article{break-inside:avoid}.guide-chapters{columns:1}}

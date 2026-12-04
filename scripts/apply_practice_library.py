@@ -19,7 +19,7 @@ e = html.escape
 def resource_link(r):
     return BASE + 'resources/' + r['id'] + '/'
 
-def render(root):
+def render(root, include_prevention=False):
     records = load(CONTENT / 'resources.json')
     collections = validate_collections(json.loads((CONTENT / 'collections.json').read_text(encoding='utf-8-sig')), records)
     by_id = {r['id']: r for r in records}
@@ -82,7 +82,8 @@ def render(root):
     saved = '''<section aria-labelledby="reading-heading"><h2 id="reading-heading">Your reading set</h2><p>Save a few links in this browser, then download or share the set. Clearing your browser data removes saved choices. Keep a downloaded copy if you want them elsewhere.</p><div class="practice-actions"><button id="export-reading" type="button">Download links</button><button id="share-reading" type="button">Copy set link</button><button id="clear-reading" type="button">Clear saved set</button></div><p id="reading-status" role="status"></p></section>'''
     recent = '<section><h2>Recently added to the catalogue</h2><p>Catalogue addition dates describe this edition, not when a source was written.</p><ul>' + ''.join('<li><a href="' + resource_link(r) + '">' + e(r['title']) + '</a> – added ' + e(r['added']) + '</li>' for r in sorted(records, key=lambda r: (r['added'], r['id']), reverse=True)[:6]) + '</ul></section>'
     qentry = '<section><h2>Practical answers</h2><p><a href="' + BASE + 'questions/">Find a practical answer</a>: time-pressed decisions, provider continuity, co-design, money, power, and the work that keeps coming back.</p></section>' if questions else ''
-    page(BASE, 'Public service practice', intro + qentry + routes + filters + saved + recent + contribution(), True)
+    guide_entry = '<section><h2><a href="/prevention/">Prevention and early intervention</a></h2><p>Choose an earlier intervention, test the financial case, or find evidence for a decision in your place. Includes a complete guide and editable workbook.</p></section>' if 'prevention-local-public-services' in by_id else ''
+    page(BASE, 'Public service practice', intro + guide_entry + qentry + routes + filters + saved + recent + contribution(), True)
     for r in records:
         related = [x for x in records if x['id'] != r['id'] and set(x['topics']) & set(r['topics'])][:4]
         links = ''
@@ -124,7 +125,7 @@ def render(root):
                 body += '<h2>Read with context and limits</h2><ul>' + ''.join('<li><a href="' + resource_link(r) + '">' + e(r['title']) + '</a></li>' for r in catalogue) + '</ul>'
             body += '<h2>Related situations</h2><ul>' + ''.join('<li><a href="' + BASE + 'questions/' + i + '/">' + e(by_question[i]['question']) + '</a></li>' for i in neighbours) + '</ul>' + practical_help(q['id']) + '<p><a href="' + BASE + 'contribute/">Correct this answer or suggest public practice evidence</a></p></article>'
             page(BASE + 'questions/' + q['id'] + '/', q['title'], body, description=q['answer'][0])
-    page(BASE + 'coverage/', 'About this edition', '<h1>About this edition</h1><p>This is an initial catalogue of ' + str(len(records)) + ' inspected public resources, with eight reading routes. It isn’t the full historic archive.</p>' + (CONTENT / 'coverage-public.html').read_text(encoding='utf-8'))
+    page(BASE + 'coverage/', 'About this edition', '<h1>About this edition</h1><p>This is an initial catalogue of ' + str(len(records)) + ' inspected public resources, with ' + str(len(collections)) + ' reading routes. It isn’t the full historic archive.</p>' + (CONTENT / 'coverage-public.html').read_text(encoding='utf-8'))
     # Add a discoverable route without replacing the existing community content.
     community = root / 'community/index.html'
     existing = community.read_text(encoding='utf-8')
@@ -139,6 +140,9 @@ def render(root):
         new_urls = [CANONICAL + '/' + p.parent.relative_to(root).as_posix() + '/' for p in (root / BASE.strip('/')).rglob('index.html')]
         xml = xml.replace('</urlset>', ''.join('<url><loc>' + u + '</loc></url>' for u in sorted(new_urls) if u not in existing_urls) + '</urlset>')
         sitemap.write_text(xml, encoding='utf-8')
+    if include_prevention:
+        from prevention_guide import render as render_prevention
+        render_prevention(root, page, records)
     print('Practice library: ' + str(len(records)) + ' resources; ' + str(len(collections)) + ' collections')
 
 def card(r):
@@ -158,6 +162,14 @@ def practical_help(question_id):
         'systems-leadership-training-system-change',
         'consultant-method-without-capability', 'systems-commissioning-an-inquiry',
     }
+    prevention = {
+        'asked-for-guaranteed-prevention-saving': 'financial-case',
+        'commissioning-prevention-six-month-savings': 'worked-housing-example',
+        'commissioning-cross-budget-benefits': 'joint-funding',
+        'business-case-savings-moved': 'reach-and-displacement',
+    }
+    if question_id in prevention:
+        return '<aside class="practice-contribute"><h2>Test the prevention case</h2><p><a href="/prevention/' + prevention[question_id] + '/">Use the corresponding prevention practice note</a> and the <a href="/prevention/#downloads">editable field workbook</a> with the people who hold the budgets.</p></aside>'
     if question_id in clinics:
         return '<aside class="practice-contribute" aria-labelledby="practice-help-heading"><h2 id="practice-help-heading">Work on this with colleagues</h2><p><a href="/community/case-clinics/">Read the case-clinic format and request process</a>. A case-holder brings a question they can act on, and colleagues examine the evidence and differing accounts. The page also has host and participant guides for your group.</p><p>A facilitated session needs an agreed scope, date, format, and fee. Its request route prepares an email for you to review and send. Leave identifying case details out of the enquiry.</p></aside>'
     if question_id in team_learning:
@@ -171,4 +183,4 @@ def contribution(full=False):
     return body + '<p><a href="' + BASE + 'coverage/">Source coverage and the limits of this edition</a></p></section>'
 
 if __name__ == '__main__':
-    render(Path(sys.argv[1]))
+    render(Path(sys.argv[1]), include_prevention=True)

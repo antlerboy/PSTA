@@ -51,7 +51,8 @@
       "place-based-systems-care",
       "scie-housing-older-adults-toolkit",
       "practice-participative-inquiry",
-      "systems-leadership-action"
+      "systems-leadership-action",
+      "prevention-local-public-services"
     ],
     "reasons": [
       "Open the inquiry beyond one service to place-wide need, justice, prevention, and learning.",
@@ -63,7 +64,8 @@
       "Compare the institutional proposition for shared resources and accountability in its original 2015 NHS context.",
       "Bring housing supply, affordability, tenure, and people’s preferences into the place conversation. The toolkit offers a business-planning route; local forecasts and options still need scrutiny, and its templates haven’t been tested by this catalogue.",
       "Use a fictional transport survey to rehearse how sampling and meeting arrangements can exclude relevant knowledge.",
-      "Follow a recurring difficulty to a specific rule, resource arrangement, or decision that someone can change."
+      "Follow a recurring difficulty to a specific rule, resource arrangement, or decision that someone can change.",
+      "Use the prevention library to compare earlier opportunities to act and investigate whether harm, cost, or work moved elsewhere."
     ],
     "next": "Choose one local condition with people affected by it. Identify the relevant decision-holder, what they can change, and what would show that the change helped rather than moved the difficulty elsewhere."
   },
@@ -120,7 +122,8 @@
       "compass-aspect-8-approach",
       "practice-socio-technical-systems",
       "lga-dorset-housing-transformation",
-      "compass-aspect-4-approach"
+      "compass-aspect-4-approach",
+      "prevention-local-public-services"
     ],
     "reasons": [
       "Rehearse distinguishing new repair needs from contacts caused by missed visits or ineffective work, then trace resolution end to end.",
@@ -131,7 +134,8 @@
       "Connect everyday practice and citizen experience with changes to the delivery model.",
       "Ask how work, discretion, and technology must change together; the exercise is not a complete participative design process.",
       "Follow the work around a shared housing system: allocation policy, migration, communication, staff skills, and continuing improvement. This is the council’s account of a transition, rather than proof that its supplier or operating model will fit another service.",
-      "Test whether people received what they needed in their own terms, alongside activity and throughput measures."
+      "Test whether people received what they needed in their own terms, alongside activity and throughput measures.",
+      "Use the prevention library to compare earlier opportunities to act and investigate whether harm, cost, or work moved elsewhere."
     ],
     "next": "With appropriate permission, follow a small, deidentified sample of journeys with people and staff involved. State one proposed mechanism, an observation that would challenge it, and a bounded change to review."
   },
@@ -278,5 +282,28 @@
       "If facilitated peer support is relevant, inspect the public cohort offer and agreed access arrangements; its private cases and materials are not library content."
     ],
     "next": "Choose one piece of work people already know how to improve. Identify the missing resource, decision right, relationship, or support, and agree what repeated practice would show that capability can continue."
+  },
+  {
+    "id": "prevention-and-early-intervention",
+    "title": "Prevention and early intervention",
+    "question": "Which harm can a place prevent, who can act sooner, and what evidence should change an investment decision?",
+    "argument": [
+      "Start with a specific harm and compare the account of someone who experienced it with what the service recorded. Look for a decision that could change the next case. Check who can act, who would pay, and whether a local test can distinguish a better outcome from an administrative change."
+    ],
+    "resources": [
+      "prevention-local-public-services",
+      "prevention-first-month",
+      "prevention-reach-and-displacement",
+      "prevention-worked-housing-example",
+      "prevention-archive-research"
+    ],
+    "reasons": [
+      "Browse the full library and get the field workbook.",
+      "Bring a small group together around an actual decision.",
+      "Find out whose circumstances improved and where work moved.",
+      "Examine how a change in activity translates into an invoice or available capacity.",
+      "Follow earlier local examples back to the underlying studies and accounts."
+    ],
+    "next": "Take one unresolved decision to a resident or representative, a front-line colleague, a partner, and a finance lead. Record what each sees and what evidence would change their mind."
   }
 ]

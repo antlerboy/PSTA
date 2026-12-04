@@ -87,7 +87,11 @@ def validate(records):
     return records
 
 def load(path):
-    return validate(json.loads(path.read_text(encoding='utf-8-sig')))
+    records = json.loads(path.read_text(encoding='utf-8-sig'))
+    if path.name == 'resources.json':
+        for supplement in sorted(path.parent.glob('resources-*.json')):
+            records.extend(json.loads(supplement.read_text(encoding='utf-8-sig')))
+    return validate(records)
 
 def validate_collections(values, records):
     ids = {r['id'] for r in records}

@@ -78,5 +78,15 @@
       "id": "systems-capacity-for-change-work",
       "reason": "Count the actual shared time and capability that several change projects depend on."
     }
+  ],
+  "prevention-and-early-intervention": [
+    {
+      "id": "asked-for-guaranteed-prevention-saving",
+      "reason": "Negotiate a realistic investment decision when a cash saving is requested."
+    },
+    {
+      "id": "commissioning-cross-budget-benefits",
+      "reason": "Identify the agreement needed when costs and benefits fall to different organisations."
+    }
   ]
 }
