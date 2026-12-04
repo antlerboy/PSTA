@@ -61,3 +61,15 @@ The current integration preserves the published learning pages from main `551a7f
 The source and editorial checks are agent reviews. Practitioner feedback and human editorial acceptance must be recorded separately; they must not be inferred from a passing build. The separate review packet contains unanswered real-work scenarios, not fabricated review responses.
 
 The Pages workflow performs bounded signed-out verification after deployment, including dataset byte hashes, all index cards, six practical answers, eight collections, and five static assets. The verification report is a workflow artifact; deployment and verification are distinct states.
+
+## Prevention and early intervention
+
+The library indexes the guide at `/prevention/`, its key chapters, and selected public sources using `content/practice/resources-prevention.json`. The complete web edition and PDF use `content/prevention/chapters.json`. In each chapter maintain the stable slug, decision question, scope of evidence, source links, and their limits. Update the related existing practice questions and collections when the advice they point to changes. Use the existing web-estate editorial review and corrections route.
+
+The website build renders the guide through the existing practice page shell. To refresh the tagged PDF and editable workbook with Python, python-docx, and LibreOffice available:
+
+```sh
+python scripts/build_prevention_downloads.py --guide content/prevention/chapters.json --workbook --out overrides/assets/prevention
+```
+
+For a new dated edition update the filenames, dates, page metadata, and download labels together. Retain dated downloads when replacing them so that circulated links continue to work. Keep source material in its original location and link to third-party work with attribution.
