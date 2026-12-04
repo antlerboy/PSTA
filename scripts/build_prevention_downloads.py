@@ -22,8 +22,8 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.shared import Cm, Mm, Pt, RGBColor
 
 PUBLISHER = 'The Public Service Transformation Academy'
-FIELDNAME = f'2026-12-04 {PUBLISHER} prevention and early intervention field workbook v0.01 BT.docx'
-GUIDENAME = f'2026-12-04 {PUBLISHER} prevention and early intervention practice guide v0.01 BT.pdf'
+FIELDNAME = f'2026-12-04 {PUBLISHER} prevention and early intervention field workbook v0.02 BT.docx'
+GUIDENAME = f'2026-12-04 {PUBLISHER} prevention and early intervention practice guide v0.02 BT.pdf'
 INK = '10111A'
 BLUE = '0D19A4'
 MUTED = '494D5B'
@@ -229,7 +229,7 @@ SHEETS = [
 ('Cash and capacity','Which invoice, shift, contract, or budget line would actually change?','Cash effect, capacity effect, decision owner, and timing…'),
 ('Uncertainty','Try a smaller effect, a delay, and lower take-up. Avoid valuing the same effect twice.','Break-even point, plausible range, and which assumption to check first…')
 ],
-'closing':'Record worthwhile outcomes even where nobody can release cash. Ask finance colleagues to sign only the type of financial claim the figures support.'
+'closing':'For a protected budget, record the original spend, the amount reclassified, new resources, and the change residents experienced. Enter future grant income only when confirmed.'
 },
 {
 'title':'Run a fair local test',
@@ -252,7 +252,7 @@ SHEETS = [
 ('Decision before us','Choose whether to fund, test, adapt, stop, or investigate. Name the alternative.','Decision sought, alternative use of resources, and why now…'),
 ('Grounds and uncertainty','Which claims are observed, estimated, or still open?','Findings, confidence, competing account, and important unknown…'),
 ('Distribution and dissent','Whose preferred outcome is at risk? Have those affected seen this account?','Resident and staff accounts, differences, and response…'),
-('Authority and commitment','Name responsible roles for money, delivery, exceptions, and learning.','Amount or capacity authorised, delegated authority, and owner…'),
+('Authority and commitment','Name responsible roles for money, delivery, exceptions, and learning.','Funding duration, delegated authority, resident influence, and owner…'),
 ('Return date','What must come back for a further decision?','Date, measures, evidence of harm, and decision-maker…')
 ],
 'closing':'After the meeting, tell people who contributed what was decided, what will happen next, and who can revisit an unresolved point.'
@@ -384,6 +384,50 @@ def build_guide(data_path, out_dir):
     return target
 
 
+def build_pdel(data_path, out_dir):
+    rows = {row['slug']: row for row in json.loads(data_path.read_text())}
+    policy = rows['preventative-del']
+    practice = rows['local-prevention-budget']
+    doc = make_doc('Preventative DEL and local decision making', 'Preventative DEL')
+    doc.add_paragraph('Preventative DEL and local decision making', 'Title')
+    doc.add_paragraph('A briefing for councils, place partnerships, and community organisations', 'Workbook lead')
+    doc.add_paragraph('Policy position at 4 December 2026. The implications and proposed tests below are the Academy’s analysis.', 'Detail line')
+    doc.add_heading('What has the Treasury committed to?', 2)
+    for para in [policy['opening'], *policy['paragraphs'][:2]]:
+        doc.add_paragraph(para)
+    doc.add_heading('Who controls the money?', 2)
+    for para in policy['paragraphs'][2:3]:
+        doc.add_paragraph(para)
+    heading_page(doc, 'Which funding arrangement reaches the place?')
+    for para in policy['paragraphs'][3:5]:
+        doc.add_paragraph(para)
+    doc.add_heading('What gets counted, and who decides?', 2)
+    for para in policy['paragraphs'][5:]:
+        doc.add_paragraph(para)
+    heading_page(doc, 'Follow the work across public services and households')
+    for para in [practice['opening'], *practice['paragraphs'][:2]]:
+        doc.add_paragraph(para)
+    doc.add_heading('Test the financial account against a life', 2)
+    for para in practice['paragraphs'][2:3]:
+        doc.add_paragraph(para)
+    heading_page(doc, 'What to take to the next budget discussion')
+    for para in practice['paragraphs'][3:]:
+        doc.add_paragraph(para)
+    doc.add_heading('Sources and status', 2)
+    sources = {r['url']: r for row in [policy, practice] for r in row['sources']}
+    for src in sources.values():
+        para = doc.add_paragraph(style='Reading entry')
+        link(para, src['title'], url=src['url'])
+        para.add_run('  ' + src['note'])
+    name = '2026-12-04 The Public Service Transformation Academy preventative DEL and local decision making v0.01 BT'
+    with tempfile.TemporaryDirectory(prefix='psta-policy-') as tmp:
+        scratch=Path(tmp)
+        source=scratch/(name+'.docx')
+        doc.save(source)
+        subprocess.run([shutil.which('soffice') or 'soffice','--headless',f'-env:UserInstallation={(scratch/"profile").as_uri()}', '--convert-to', 'pdf:writer_pdf_Export:{"UseTaggedPDF":{"type":"boolean","value":"true"},"ExportBookmarks":{"type":"boolean","value":"true"}}', '--outdir', str(out_dir), str(source)], check=True, capture_output=True)
+    return out_dir/(name+'.pdf')
+
+
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--guide',type=Path)
@@ -397,3 +441,4 @@ if __name__=='__main__':
         print(build_workbook(args.out.resolve()))
     if args.guide:
         print(build_guide(args.guide,args.out.resolve()))
+        print(build_pdel(args.guide,args.out.resolve()))

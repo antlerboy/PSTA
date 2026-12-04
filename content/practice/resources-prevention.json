@@ -504,5 +504,80 @@
     "access": "Free public resource. The original publisher sets reuse terms.",
     "publicationState": "approved-public-link",
     "relationships": []
+  },
+  {
+    "id": "prevention-pdel",
+    "title": "What does preventative DEL mean for a place?",
+    "url": "https://www.publicservicetransformation.org/prevention/preventative-del/",
+    "author": [
+      "The Public Service Transformation Academy"
+    ],
+    "organisation": "The Public Service Transformation Academy",
+    "published": "4 December 2026",
+    "type": "guidance",
+    "summary": "What the Treasury has committed to, what is still open, and what a place can decide under different funding arrangements.",
+    "use": "Bring finance, residents and commissioners together to test whether protection changes what can actually be offered.",
+    "limits": "Policy position at 4 December 2026. Check subsequent Spending Review rules, council settlements and grant agreements.",
+    "topics": [
+      "Prevention and early intervention",
+      "Place and neighbourhoods"
+    ],
+    "questions": [
+      "Where could earlier action prevent harm?",
+      "What evidence would support an investment decision?"
+    ],
+    "audience": [
+      "Commissioners",
+      "Local government and place partners",
+      "Practitioners"
+    ],
+    "setting": [
+      "Local government",
+      "Cross-organisational work"
+    ],
+    "verified": "2026-12-04",
+    "added": "2026-12-04",
+    "access": "Free public resource. The original publisher sets reuse terms.",
+    "publicationState": "approved-public-link",
+    "relationships": []
+  },
+  {
+    "id": "prevention-quality-improvement-healthcare",
+    "title": "NHS Institute for Innovation and Improvement, Quality Improvement: Theory and Practice in Healthcare",
+    "url": "https://www.england.nhs.uk/improvement-hub/wp-content/uploads/sites/44/2017/11/Quality-Improvement-Theory-and-Practice-in-Healthcare.pdf",
+    "author": [
+      "Ruth Boaden",
+      "Gill Harvey",
+      "Claire Moxham",
+      "Nathan Proudlove"
+    ],
+    "organisation": "NHS Institute for Innovation and Improvement",
+    "published": "2008",
+    "type": "guidance",
+    "summary": "Review of quality improvement approaches in health services, including the five focusing steps in Theory of Constraints.",
+    "use": "A summary of the five focusing steps in Theory of Constraints. Define the goal and test the constraint locally before transferring a healthcare example.",
+    "limits": "A practice review from 2008. It cannot identify a current local constraint or establish the effect of a proposed intervention.",
+    "topics": [
+      "Prevention and early intervention",
+      "Place and neighbourhoods"
+    ],
+    "questions": [
+      "Where could earlier action prevent harm?",
+      "What evidence would support an investment decision?"
+    ],
+    "audience": [
+      "Commissioners",
+      "Local government and place partners",
+      "Practitioners"
+    ],
+    "setting": [
+      "Local government",
+      "Cross-organisational work"
+    ],
+    "verified": "2026-12-04",
+    "added": "2026-12-04",
+    "access": "Free public resource. The original publisher sets reuse terms.",
+    "publicationState": "approved-public-link",
+    "relationships": []
   }
 ]

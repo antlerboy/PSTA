@@ -135,7 +135,9 @@
     "paragraphs": [
       "Compare an occasion when help arrived and one when it failed. Reconstruct which arrangement made the difference. A member of staff might have known a named colleague, interpreted an eligibility rule differently, or found money for a taxi. Ask whether the same option would be available to someone without those connections. Remove identifying details from any teaching account and keep the original records within the responsible service.",
       "Choose one decision that someone present can take. If an advice agency is referring into a service with no available appointments, a director might authorise time for joint appointments, or a commissioner might amend what the contract pays for. Where the decision is outside the meeting’s authority, give a named officer the question and a date to bring the answer back. Follow the next cases to see whether the new arrangement holds up.",
-      "At a November 2026 Academy webinar, Chrissie Gregory described bringing leaders together to examine the experiences of the same children across education, SEND, social care, and youth justice in Islington. Sharon Davidson described carrying accounts between frontline workers and senior leaders. Both spoke as experienced practitioners who had applied Commissioning Academy learning. Their account establishes a change in their practice. It leaves the effect on children, and whether earlier help became more available, open."
+      "At a November 2026 Academy webinar, Chrissie Gregory described bringing leaders together to examine the experiences of the same children across education, SEND, social care, and youth justice in Islington. Sharon Davidson described carrying accounts between frontline workers and senior leaders. Both spoke as experienced practitioners who had applied Commissioning Academy learning. Their account establishes a change in their practice. It leaves the effect on children, and whether earlier help became more available, open.",
+      "Compare services by the function people need. A short break can help a family keep going across childhood or old age. Giving notice before a home is lost and checking transport before college starts both create time to act. In each case, ask whether somebody could make a safe alternative available by the necessary date. A referral is a poor substitute for a confirmed start.",
+      "Apply the five steps of Theory of Constraints to the result residents want. Identify what is holding it up and check a rival explanation. Use the capacity already there, align other teams’ decisions to it, then add capacity or change a rule where necessary. Check what limits progress next. A faster assessment can lengthen the queue for provision. Measure time until help arrives and the burden carried during the wait."
     ],
     "sources": [
       {
@@ -152,6 +154,11 @@
         "title": "Relational public services: papers and related material",
         "url": "https://antlerboy.com/library/relational-public-services/",
         "note": "Includes Philip Boxer and Benjamin P Taylor on the demand side of public services and Taylor and Boxer on degrees of relationality. Conceptual papers and teaching material."
+      },
+      {
+        "title": "NHS Institute for Innovation and Improvement, Quality Improvement: Theory and Practice in Healthcare",
+        "url": "https://www.england.nhs.uk/improvement-hub/wp-content/uploads/sites/44/2017/11/Quality-Improvement-Theory-and-Practice-in-Healthcare.pdf",
+        "note": "A summary of the five focusing steps in Theory of Constraints. Define the goal and test the constraint locally before transferring a healthcare example."
       }
     ]
   },
@@ -340,7 +347,8 @@
       "Separate four entries. The first is the change in wellbeing, security, participation, or other public value. The second is capacity freed for another purpose, such as a worker’s time. The third is a future commitment that might otherwise have been made, such as opening extra provision. The fourth is expenditure that will actually leave a budget, such as a cancelled payable night. Explain which contract or staffing decision would turn any capacity gain into cash, who can make it, and when.",
       "Use local marginal costs and contract terms. Ten vacant nights in a block contract might change the invoice by £0. Ten fewer spot-purchased nights can reduce the bill if another household does not fill them and income or reimbursement does not fall by the same amount. A fee charged to another public body may be both cost and income within the wider partnership. Reconcile transfers and count a shared benefit once.",
       "Show the range. Change take-up, effectiveness, volume, and the unit cost that can actually move. Calculate the minimum delivery volume or effect needed to cover the extra spending. Include a scenario in which the work improves lives and raises expenditure by revealing eligible unmet need. For longer-term economic appraisal use the applicable discounting guidance, show important outcomes that cannot sensibly be priced, and keep the annual cash forecast visible.",
-      "Attach the finance lead’s assumptions, the evidence date, and the next decision. Where the social case is persuasive and the spending line cannot fall, show decision-makers what they would buy for the extra money and what else they could fund for the same amount. An honest cost per outcome can be more useful than a speculative return on investment."
+      "Attach the finance lead’s assumptions, the evidence date, and the next decision. Where the social case is persuasive and the spending line cannot fall, show decision-makers what they would buy for the extra money and what else they could fund for the same amount. An honest cost per outcome can be more useful than a speculative return on investment.",
+      "A prevention budget label records a purpose. Check whether spending has actually shifted since the baseline, which offer changed for residents, and whether any cash can be released. Model confirmed allocations and any prospective funding separately. The PDEL chapters explain the 2027 Spending Review announcement and its implications for a place."
     ],
     "sources": [
       {
@@ -398,6 +406,91 @@
         "title": "Ministry of Housing, Communities and Local Government. Place Based Budgets: the ten pilots (December 2026)",
         "url": "https://www.gov.uk/government/collections/place-based-budgets",
         "note": "Confirms the dates and lead authorities for both rounds. West Yorkshire’s partners include Bradford, Calderdale, Kirklees, Leeds, and Wakefield."
+      }
+    ]
+  },
+  {
+    "group": "Evidence, money, and the decision to invest",
+    "section": "decisions",
+    "slug": "preventative-del",
+    "title": "What does preventative DEL mean for a place?",
+    "opening": "Budget 2026 commits the government to introducing a protected category of departmental spending, preventative DEL (PDEL), at the 2027 Spending Review. The Treasury gives two reasons: to protect programmes whose benefits emerge over time, and to help different budget holders share resources and accountability. In November the Chancellor told the Treasury Committee it was too early to state how much spending would qualify or the criteria departments would use.",
+    "paragraphs": [
+      "For an English council preparing its medium-term financial plan, enter only income for which there is an allocation or agreement. Record PDEL as a policy development. The announcement supplies no amount for a council, entitlement to a grant, permission to pool funds, or rule obliging an NHS partner to reimburse the council. Check the settlement, grant conditions, local agreements, and each partner’s powers before making a commitment. A place in Scotland, Wales, or Northern Ireland also needs to trace the route through its own administration.",
+      "There are three decisions to keep apart: what Treasury will protect in a department’s settlement; what money, conditions and discretion reach local bodies; and what a resident can obtain when circumstances change. A favourable decision at the first level can coexist with an unchanged service at the third. Ask for evidence at each level.",
+      "A finance director facing an immediate placements overspend can move money from early support whose absence will show up much later. The following year, late help may produce more urgent purchases, making the same transfer look necessary again. A credible multi-year floor can interrupt this cycle. If staffing exits, grant expiry, or contract terms make the early offer undeliverable, protecting a ledger line achieves little. Track staffed days, access, and the help actually received.",
+      "If protection stays in Whitehall, a place can still compare partners’ spending and put a joint case to the department. It cannot commit future receipts. If a narrowly specified grant arrives, ask what locally valuable work it excludes, which existing money might be withdrawn, and how the offer survives its expiry. If a flexible multi-year allocation reaches partners, agree who can move a small amount at short notice, who hears a challenge, what each partner underwrites, and which elected body scrutinises the choices. These are alternative designs. None is promised by the announcement.",
+      "Protection has an opportunity cost. Keep an explicit minimum for safe crisis response and price the period when both services must run. Cutting the crisis rota on the strength of a forecast can remove the capacity needed to make an early alternative safe. Ask who covers nights, weekends, and the interval while a new provider recruits.",
+      "The Health Foundation calls for consistent definitions, a way to see whether investment has genuinely changed, and accountability where costs and benefits land in different services. The Institute for Government proposes starting at programme level and giving local services scope to act. Programme-level classification is relatively cheap. It can also hide that only some of a family hub’s work can plausibly prevent the particular harm being examined. The CIPFA and Health Foundation framework helps a council record mixed purposes and the enabling work that supports provision. It is a local mapping tool, not an announced Treasury eligibility rule.",
+      "Keep last year’s classifications and amounts alongside this year’s. For one mixed service, record the original purpose, share of activity, assumptions behind any split, reclassification, extra or displaced resource, and change in what was delivered. Publish the basis for the estimate and invite a frontline and resident challenge. Sample doubtful entries. Avoid asking every voluntary group to code every conversation.",
+      "A strict requirement for a three-year cash return favours frequent, easily invoiced events. A trusted youth worker, a library that helps someone remain connected, or a change in street design may protect people before any identifiable referral. Keep a route for longer-horizon, population-wide work, with observed intermediate changes and a stated uncertainty. Compare reach across neighbourhoods and listen to people who have stopped approaching services."
+    ],
+    "sources": [
+      {
+        "title": "HM Treasury, Budget 2026, section 3.4",
+        "url": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html",
+        "note": "The announcement and its stated purpose. It refers to the 2027 Spending Review. Local allocations and operating rules are not specified here."
+      },
+      {
+        "title": "House of Commons Treasury Committee, oral evidence on the Budget, 11 November 2026, question 373",
+        "url": "https://committees.parliament.uk/oralevidence/18279/html/",
+        "note": "The Chancellor explains the longer-term and cross-departmental purposes and says it is too early to specify the amount or criteria."
+      },
+      {
+        "title": "The Health Foundation, A new focus on prevention spend: what needs to happen next?",
+        "url": "https://www.health.org.uk/features-and-opinion/blogs/a-new-focus-on-prevention-spend-what-needs-to-happen-next",
+        "note": "Read its proposals on definition, genuine changes in investment, and accountability for costs and benefits across organisations."
+      },
+      {
+        "title": "Institute for Government, Protecting spending on prevention could be transformational, 29 October 2026",
+        "url": "https://www.instituteforgovernment.org.uk/comment/protecting-spending-prevention-transformational",
+        "note": "The authors argue for passing protection down to local services and for local discretion. These are design proposals."
+      },
+      {
+        "title": "CIPFA and the Health Foundation, Understanding preventative investment",
+        "url": "https://www.cipfa.org/-/media/files/policy-and-guidance/health-and-wellbeing/understanding-preventative-investment.pdf",
+        "note": "A way to map expenditure by purpose, including mixed and enabling activities. An accounting baseline alone cannot establish whether harm was prevented."
+      }
+    ]
+  },
+  {
+    "group": "Evidence, money, and the decision to invest",
+    "section": "decisions",
+    "slug": "local-prevention-budget",
+    "title": "Who can act on a protected prevention budget?",
+    "opening": "A housing team might pay a deposit or fund supported accommodation. A hospital may gain a usable bed, a family may recover paid working hours, and the council may still spend more. Ask which bill can change under which contract, and what happens to the capacity released. If another patient uses the bed, record the health benefit and the capacity available, with its timing. To share the financial risk, agree contributions, review dates, responsibility for overruns, and the evidence for a renewal before starting.",
+    "paragraphs": [
+      "Workers often know that a grant-funded referral will send someone back round the same services. Give a named practitioner authority to amend an offer within an agreed limit. Protect the time to follow it through. Pay local organisations for the conversations, interpretation, continuity, and follow-up on which delivery relies. Give the person receiving help a way to refuse, change their mind, or report that nobody turned up. Record what they decided and who can put a failure right.",
+      "A common financial incentive can also align agencies behind an outcome residents reject. Let a young person and a parent describe a good week separately. Report disagreement to the decision-maker. Keep an accessible route for people who do not want a nominated group or advocate to speak for them. Track unmet essential need and unpaid work even when the council’s own figures improve.",
+      "Take a fictional school leaver with an agreed college place. Funding an extra coordinator may bring plans to completion sooner. If suitable transport is the binding constraint, completed plans will accumulate while the young person remains at home and a parent loses shifts. Test the rival explanations using dates of approval, provider acceptance, accessible transport availability, first attendance, and the person’s account. If a slot already exists, give one person authority to confirm it and align the reviews. Buy additional capacity only once the evidence shows it is missing. When transport moves, check whether support at the destination becomes the constraint.",
+      "Make an initial rise in demand interpretable. A community partner that earns people’s trust may uncover need that services have never recorded. Count eligible people and who receives effective help. Pair activity with waiting time, repeat requests, resident-defined outcomes, and adverse effects. Agree in advance what would stop a test, including cost shifted to a family, loss of choice, or delayed urgent help. Examine cases that worked as well as breakdowns.",
+      "For the next budget discussion, ask each partner to bring one protected or potentially protected line, one service commitment it could change this year, and one cost carried by someone outside its accounts. Give finance the current contract, the staff lead a recent example, and a resident or trusted group a paid opportunity to correct the account. The record should distinguish money classified, extra resources committed, help delivered, resident outcome, and any cash released. A committee can then decide which assumption to test and who has authority to act."
+    ],
+    "sources": [
+      {
+        "title": "HM Treasury, Budget 2026, section 3.4",
+        "url": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html",
+        "note": "The announcement and its stated purpose. It refers to the 2027 Spending Review. Local allocations and operating rules are not specified here."
+      },
+      {
+        "title": "The Health Foundation, A new focus on prevention spend: what needs to happen next?",
+        "url": "https://www.health.org.uk/features-and-opinion/blogs/a-new-focus-on-prevention-spend-what-needs-to-happen-next",
+        "note": "Read its proposals on definition, genuine changes in investment, and accountability for costs and benefits across organisations."
+      },
+      {
+        "title": "Institute for Government, Protecting spending on prevention could be transformational, 29 October 2026",
+        "url": "https://www.instituteforgovernment.org.uk/comment/protecting-spending-prevention-transformational",
+        "note": "The authors argue for passing protection down to local services and for local discretion. These are design proposals."
+      },
+      {
+        "title": "CIPFA and the Health Foundation, Understanding preventative investment",
+        "url": "https://www.cipfa.org/-/media/files/policy-and-guidance/health-and-wellbeing/understanding-preventative-investment.pdf",
+        "note": "A way to map expenditure by purpose, including mixed and enabling activities. An accounting baseline alone cannot establish whether harm was prevented."
+      },
+      {
+        "title": "NHS Institute for Innovation and Improvement, Quality Improvement: Theory and Practice in Healthcare",
+        "url": "https://www.england.nhs.uk/improvement-hub/wp-content/uploads/sites/44/2017/11/Quality-Improvement-Theory-and-Practice-in-Healthcare.pdf",
+        "note": "A summary of the five focusing steps in Theory of Constraints. Define the goal and test the constraint locally before transferring a healthcare example."
       }
     ]
   },

@@ -12,7 +12,7 @@ RQ = 'https://redquadrant.com/prevention/'
 TITLE = 'Prevention and early intervention in local public services'
 DOWNLOAD = '/assets/prevention/'
 PREFIX = '2026-12-04 The Public Service Transformation Academy prevention and early intervention '
-SUFFIX = ' v0.01 BT'
+SUFFIX = ' v0.02 BT'
 GROUP_INTRO = {
     'start': 'Choose a harm, an opportunity to act, and the partners with the power to change it.',
     'methods': 'Practical ways to study demand, share decisions, and learn where a service loses sight of a resident.',
@@ -62,13 +62,14 @@ def render(root, page, records):
     crumbs = '<p class="guide-back">' + link(ROOT,'Prevention and early intervention') + '</p>'
     groupnav = '<nav aria-label="Guide contents"><ul class="guide-toc">' + ''.join('<li>'+link('#'+section,name)+'</li>' for section,name in groups) + '</ul></nav>'
     download_links = []
-    for label, filename in [('Download the complete practice guide (PDF)',PREFIX+'practice guide'+SUFFIX+'.pdf'),('Download the editable field workbook (Word)',PREFIX+'field workbook'+SUFFIX+'.docx')]:
+    for label, filename in [('Download the complete practice guide (PDF)',PREFIX+'practice guide'+SUFFIX+'.pdf'),('Download the editable field workbook (Word)',PREFIX+'field workbook'+SUFFIX+'.docx'),('Download the PDEL briefing (PDF)','2026-12-04 The Public Service Transformation Academy preventative DEL and local decision making v0.01 BT.pdf')]:
         if not (root / DOWNLOAD.strip('/') / filename).is_file():
             raise FileNotFoundError(filename)
         download_links.append('<a href="'+DOWNLOAD+quote(filename)+'" download="'+escape(filename,quote=True)+'">'+escape(label)+'</a>')
     header = '<header class="practice-intro"><p class="practice-kicker">The Public Service Transformation Academy · 4 December 2026</p><h1>'+TITLE+'</h1><p>Where could earlier action make a difference to people in your place? Find the evidence for a decision, a method to try with colleagues, and a way to tell whether it worked.</p></header>'
     entry = '<section><h2>Start with the decision you face</h2><div class="guide-routes">'
     for slug,label,detail in [
+        ('preventative-del','What does PDEL mean for us?','Check the Treasury commitment, local discretion, and what changes for residents.'),
         ('first-month','We need to choose where to start','Compare pressures and find an earlier decision someone can change.'),
         ('financial-case','We need to make the case for investment','Distinguish a benefit to residents, capacity released, and money available to spend.'),
         ('follow-a-request','People keep coming back for help','Trace one request across desks, services, and households.'),
@@ -91,7 +92,7 @@ def render(root, page, records):
             index.setdefault(key,{'source':src,'rows':[]})['rows'].append(row)
         heading='<header><p class="practice-kicker">'+link(ROOT+'#'+section,row['group'])+'</p><h1>'+escape(row['title'])+'</h1><p class="practice-lead">'+escape(row['opening'])+'</p></header>'
         evidence='<section><h2>Sources and how to use them</h2><ul class="guide-sources">'+''.join('<li>'+link(source_url(s['url']),s['title'])+'<p>'+escape(s['note'])+'</p></li>' for s in row['sources'])+'</ul></section>'
-        slugs=[s for s in RELATED[section] if s!=row['slug']]
+        slugs=[s for s in dict.fromkeys((['preventative-del', 'local-prevention-budget'] if section == 'decisions' else []) + RELATED[section]) if s!=row['slug']]
         adjacent='<section><h2>Use this with</h2>'+chapter_links(slugs)+'<p>'+link(ROOT+'#downloads','Download the guide and editable workbook')+'</p></section>'
         body=crumbs+'<article class="practice-resource">'+heading+''.join('<p>'+escape(p)+'</p>' for p in row['paragraphs'])+evidence+adjacent+'</article>'
         guide_page(route(row),row['title'],body,row['opening'])
