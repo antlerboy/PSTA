@@ -1,7 +1,8 @@
 const BASE = '/community/practice/';
 const STORAGE = 'psta-practice-reading-v1';
-const fields = ['q', 'topics', 'type', 'questions', 'author', 'sort'];
 const form = document.querySelector('#practice-filters');
+const filterKeys = Array.from(form.querySelectorAll('select[name]:not([name="sort"])'), control => control.name);
+const fields = ['q', ...filterKeys, 'sort'];
 const results = document.querySelector('#practice-results');
 const status = document.querySelector('#practice-status');
 const readingStatus = document.querySelector('#reading-status');
@@ -22,7 +23,8 @@ function persist() {
 function readUrl() {
   const params = new URLSearchParams(location.search);
   for (const key of fields) {
-    const value = params.get(key) || (key === 'sort' ? 'relevance' : '');
+    const parameter = params.get(key) || (key === 'sort' ? 'relevance' : '');
+    const value = key === 'audience' ? parameter.trim().toLowerCase() : parameter;
     if (key === 'q' || [...form.elements[key].options].some(o => o.value === value)) form.elements[key].value = value;
     else form.elements[key].value = '';
   }
@@ -66,11 +68,19 @@ function card(r) {
 }
 function render() {
   const query = normal(form.elements.q.value).trim().split(/\s+/).filter(Boolean);
+  const selected = filterKeys.filter(key => form.elements[key].value);
   const matches = records.map(r => {
     const haystack = normal([r.title, r.summary, r.use, r.limits, r.organisation, ...r.author, ...r.topics, ...r.questions, ...r.setting, ...r.audience].join(' '));
     const score = query.reduce((n, q) => n + (normal(r.title).includes(q) ? 5 : haystack.includes(q) ? 1 : 0), 0);
     return {r, score, haystack};
-  }).filter(({r, haystack}) => query.every(q => haystack.includes(q)) && (!onlySaved || saved.has(r.id)) && ['topics', 'type', 'questions', 'author'].every(k => !form.elements[k].value || (Array.isArray(r[k]) ? r[k].includes(form.elements[k].value) : r[k] === form.elements[k].value)));
+  }).filter(({r, haystack}) =>
+    query.every(q => haystack.includes(q)) && (!onlySaved || saved.has(r.id)) &&
+    selected.every(key => {
+      const value = form.elements[key].value;
+      if (key === 'audience') return r.audience.some(label => label.trim().toLowerCase() === value);
+      return Array.isArray(r[key]) ? r[key].includes(value) : r[key] === value;
+    })
+  );
   const sort = form.elements.sort.value;
   matches.sort((a, b) => (sort === 'recent' ? b.r.added.localeCompare(a.r.added) : sort === 'relevance' ? b.score - a.score : 0) || a.r.title.localeCompare(b.r.title, 'en-GB'));
   const frag = document.createDocumentFragment();

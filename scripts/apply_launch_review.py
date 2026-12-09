@@ -602,6 +602,23 @@ def append_launch_css() -> None:
 .section-blue .button-gold{color:var(--black)}
 .section-gold .eyebrow{color:var(--black)}
 @media(max-width:780px){.participant-grid{grid-template-columns:1fr}}
+.site-nav a[aria-current="location"] {
+  color: var(--psta-dark);
+  text-decoration: underline var(--psta-gold) 4px;
+  text-underline-offset: .55em;
+}
+@media (min-width: 1051px) {
+  .site-header .brand { flex-shrink: 1; min-width: 0; }
+  .site-nav { flex-shrink: 0; gap: clamp(.65rem, 1vw, 1rem); }
+  .site-nav a { white-space: nowrap; }
+}
+@media (max-width: 1050px) {
+  .site-nav.is-open {
+    max-height: calc(100dvh - 100% - 4.5rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
 '''
     path.write_text(css, encoding="utf-8")
 
