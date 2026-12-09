@@ -63,6 +63,16 @@ def assemble(source, route):
 def publication(route):
     return route.startswith(('news/', 'insights/', '2017/'))
 
+def add_knowledge_base_link(match):
+    menu = match.group()
+    if 'href="/community/practice/"' in menu:
+        return menu
+    return re.sub(
+        r'(<a\b[^>]*href="/tools/"[^>]*>Tools</a>)',
+        r'\1<a href="/community/practice/">Knowledge base</a>',
+        menu, count=1,
+    )
+
 
 for path in root.rglob('index.html'):
     route = path.parent.relative_to(root).as_posix().strip('.')
@@ -70,6 +80,7 @@ for path in root.rglob('index.html'):
     if '<main' not in source:
         continue
     # Shared navigation also appears around independently authored articles.
+    source = re.sub(r'<nav\b[^>]*class="site-nav"[^>]*>.*?</nav>', add_knowledge_base_link, source, count=1, flags=re.S)
     source = source.replace('National Commissioning Academy applications are open: Starting January 2027', 'National Commissioning Academy · January 2027 intake')
     source = source.replace('Practical development for people changing public services from inside the work.', 'Capability building for better outcomes in complex systems.')
     source = source.replace('href="/in-house/">In-house</a>', 'href="/in-house/">Bespoke</a>').replace('href="/contact/">Talk to us</a>', 'href="/contact/">Contact</a>')

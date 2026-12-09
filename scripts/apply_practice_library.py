@@ -35,6 +35,7 @@ def render(root, include_prevention=False):
             if set(link)!={'id','reason'} or link['id'] not in by_question:raise ValueError('Unknown or private collection question fields')
             text(link['reason'],'collection question reason')
     template = (root / 'community/index.html').read_text(encoding='utf-8')
+    template = template.replace('href="/community/" aria-current="page">Community', 'href="/community/">Community', 1)
     if not re.search(r'<main\b[^>]*>.*?</main>', template, re.S):
         raise ValueError('Existing community template is missing')
     # Own only this generated subtree. Remove withdrawn pages before rebuilding.
@@ -58,7 +59,8 @@ def render(root, include_prevention=False):
         (assets / 'questions.json').write_text(json.dumps(questions, ensure_ascii=False, sort_keys=True), encoding='utf-8')
     def page(route, title, body, script=False, description='Public resources, questions, and reading routes for public service practice.'):
         canonical = CANONICAL + route
-        out = template
+        current = 'page' if route == BASE else 'location'
+        out = template.replace(f'href="{BASE}">Knowledge base', f'href="{BASE}" aria-current="{current}">Knowledge base', 1)
         out = re.sub(r'<title>.*?</title>', '<title>' + e(title) + ' | the PSTA</title>', out, count=1, flags=re.S)
         out = re.sub(r'<link\b[^>]*rel=[\'"]canonical[\'"][^>]*>', '', out)
         out = re.sub(r'<meta\b[^>]*(?:property=[\'"]og:(?:url|title|description)[\'"]|name=[\'"]description[\'"])[^>]*>', '', out)
@@ -70,15 +72,36 @@ def render(root, include_prevention=False):
         crumb = '<nav class="practice-crumb" aria-label="Breadcrumb"><a href="/community/">Community</a> / <a href="' + BASE + '">Public service practice</a></nav>'
         out = re.sub(r'(<main\b[^>]*>).*?(</main>)', lambda m: m[1] + '<div class="practice-shell">' + crumb + body + '</div>' + m[2], out, count=1, flags=re.S)
         if script:
-            filename = 'questions.js' if script == 'questions' else 'library.js'
+            filename = 'questions.js' if script == 'questions' else 'library.js?v=audience'
             out = out.replace('</body>', '<script type="module" src="/assets/practice-library/' + filename + '"></script></body>')
         target = root / route.strip('/') / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(out, encoding='utf-8')
     intro = '''<header class="practice-intro"><p class="practice-kicker">The Public Service Transformation Academy</p><h1>Public service practice</h1><p>Bring a decision, a difficulty, or a question about the work. Find public tools and reading, examine the conditions they depend on, and compare different accounts of what is happening.</p><div class="practice-actions"><a href="#catalogue">Find a resource</a><a href="#collections">Follow a reading route</a><a href="/community/case-clinics/">Discuss a live case</a></div></header>'''
     routes = '<section id="collections"><h2>Start with your situation</h2><div class="practice-collections">' + ''.join('<article><h3><a href="' + BASE + 'collections/' + e(c['id']) + '/">' + e(c['title']) + '</a></h3><p>' + e(c['question']) + '</p></article>' for c in collections) + '</div></section>'
-    options = lambda field: '<option value="">All ' + {'type':'resource types','topics':'topics','questions':'questions','author':'authors and contributors'}[field] + '</option>' + ''.join('<option>' + e(v) + '</option>' for v in sorted({v for r in records for v in (r[field] if isinstance(r[field], list) else [r[field]])}))
-    filters = '<section id="catalogue"><h2>Find useful material</h2><form id="practice-filters" role="search"><div class="practice-filter-grid"><label>Search resources<input name="q" type="search" placeholder="Try power, demand, or commissioning" autocomplete="off"></label>' + ''.join('<label>' + label + '<select aria-label="' + label + '" name="' + key + '">' + options(key) + '</select></label>' for key, label in [('topics', 'Topic'), ('type', 'Resource type'), ('questions', 'Practical question'), ('author', 'Author or contributor')]) + '<label>Order<select name="sort"><option value="relevance">Relevance</option><option value="recent">Recently added</option><option value="title">Title</option></select></label></div><div class="practice-actions"><button type="submit">Search</button><button type="reset">Reset filters</button><button type="button" id="saved-only" aria-pressed="false">Show saved</button></div></form><p id="practice-status" role="status" aria-live="polite">' + str(len(records)) + ' public resources. Filters and saved lists need JavaScript; every resource remains readable below.</p><div id="practice-results">' + ''.join(card(r) for r in records) + '</div></section>'
+    def filter_select(field, label, plural):
+        values = {v for row in records for v in (row[field] if isinstance(row[field], list) else [row[field]])}
+        if field == 'audience':
+            # Historic records use both title case and lower case for the same role.
+            choices = {}
+            for value in sorted(values):
+                name = value.strip()
+                choices.setdefault(name.lower(), name[0].upper() + name[1:])
+        else:
+            choices = {v: v for v in values}
+        options = [f'<option value="">All {plural}</option>']
+        for value, name in sorted(choices.items()):
+            options.append(f'<option value="{e(value)}">{e(name)}</option>')
+        return f'<label>{label}<select name="{field}" aria-label="{label}">' + ''.join(options) + '</select></label>'
+
+    selects = ''.join(filter_select(*field) for field in (
+        ('topics', 'Topic', 'topics'),
+        ('audience', 'Audience', 'audiences'),
+        ('type', 'Resource type', 'resource types'),
+        ('questions', 'Practical question', 'questions'),
+        ('author', 'Author or contributor', 'authors and contributors'),
+    ))
+    filters = '<section id="catalogue"><h2>Find useful material</h2><form id="practice-filters" role="search"><div class="practice-filter-grid"><label>Search resources<input name="q" type="search" placeholder="Try power, demand, or commissioning" autocomplete="off"></label>' + selects + '<label>Order<select name="sort"><option value="relevance">Relevance</option><option value="recent">Recently added</option><option value="title">Title</option></select></label></div><div class="practice-actions"><button type="submit">Search</button><button type="reset">Reset filters</button><button type="button" id="saved-only" aria-pressed="false">Show saved</button></div></form><p id="practice-status" role="status" aria-live="polite">' + str(len(records)) + ' public resources. Filters and saved lists need JavaScript; every resource remains readable below.</p><div id="practice-results">' + ''.join(card(r) for r in records) + '</div></section>'
     saved = '''<section aria-labelledby="reading-heading"><h2 id="reading-heading">Your reading set</h2><p>Save a few links in this browser, then download or share the set. Clearing your browser data removes saved choices. Keep a downloaded copy if you want them elsewhere.</p><div class="practice-actions"><button id="export-reading" type="button">Download links</button><button id="share-reading" type="button">Copy set link</button><button id="clear-reading" type="button">Clear saved set</button></div><p id="reading-status" role="status"></p></section>'''
     recent = '<section><h2>Recently added to the catalogue</h2><p>Catalogue addition dates describe this edition, not when a source was written.</p><ul>' + ''.join('<li><a href="' + resource_link(r) + '">' + e(r['title']) + '</a> – added ' + e(r['added']) + '</li>' for r in sorted(records, key=lambda r: (r['added'], r['id']), reverse=True)[:6]) + '</ul></section>'
     qentry = '<section><h2>Practical answers</h2><p><a href="' + BASE + 'questions/">Find a practical answer</a>: time-pressed decisions, provider continuity, co-design, money, power, and the work that keeps coming back.</p></section>' if questions else ''
@@ -99,7 +122,10 @@ def render(root, include_prevention=False):
         body = '<article class="practice-resource"><p class="practice-kicker">' + e(r['type']) + '</p><h1>' + e(r['title']) + '</h1><p class="practice-lead">' + e(r['summary']) + '</p><p><a class="practice-source" href="' + e(r['url'], quote=True) + '">Read the original source</a></p><dl><dt>Author or credited contributor</dt><dd>' + e(', '.join(r['author'])) + '</dd><dt>Publisher or source organisation</dt><dd>' + e(r['organisation']) + '</dd><dt>Source publication or version</dt><dd>' + e(r['published'] or 'Not established from the inspected page') + '</dd><dt>Added to catalogue</dt><dd>' + e(r['added']) + '</dd><dt>Public link checked</dt><dd>' + e(r['verified']) + '</dd><dt>Access and reuse</dt><dd>' + e(r['access']) + ' The catalogue links to the source; reuse permissions remain with its owner.</dd></dl><h2>Use it when</h2><p>' + e(r['use']) + '</p><h2>Conditions and limits</h2><p>' + e(r['limits']) + '</p><h2>Questions it can help you explore</h2><ul>' + ''.join('<li><a href="' + BASE + '?questions=' + __import__('urllib.parse', fromlist=['quote']).quote(q) + '">' + e(q) + '</a></li>' for q in r['questions']) + '</ul><h2>Explore further</h2><p>' + ' · '.join('<a href="' + BASE + '?topics=' + __import__('urllib.parse', fromlist=['quote']).quote(t) + '">' + e(t) + '</a>' for t in r['topics']) + '</p>'
         if links:
             body += '<h2>Connections established by sources</h2><ul>' + links + '</ul>'
-        body += '<h2>People and setting</h2><p>Credited authors or contributors: ' + ', '.join('<a href="' + BASE + '?author=' + quote(a) + '">' + e(a) + '</a>' for a in r['author']) + '.</p><p>Intended readers: ' + e(', '.join(r['audience'])) + '. Setting: ' + e(', '.join(r['setting'])) + '.</p>'
+        audience_links = ', '.join(
+            f'<a href="{BASE}?audience={quote(a.strip().lower(), safe="")}#catalogue">{e(a)}</a>' for a in r['audience']
+        )
+        body += '<h2>People and setting</h2><p>Credited authors or contributors: ' + ', '.join('<a href="' + BASE + '?author=' + quote(a) + '">' + e(a) + '</a>' for a in r['author']) + '.</p><p>Intended readers: ' + audience_links + '. Setting: ' + e(', '.join(r['setting'])) + '.</p>'
         body += '<h2>Read alongside</h2><p>These items share a practical subject. This grouping doesn’t claim a common lineage or agreement.</p><ul>' + ''.join('<li><a href="' + resource_link(x) + '">' + e(x['title']) + '</a></li>' for x in related) + '</ul><p><a href="' + BASE + 'contribute/?resource=' + r['id'] + '">Suggest a correction or share public experience of using this resource</a></p></article>'
         page(resource_link(r), r['title'], body, description=r['summary'])
     for c in collections:

@@ -1,6 +1,6 @@
 # Public service practice
 
-This adds a public resource library at `/community/practice/` inside the existing site. It retains the existing page shell, typography, navigation, contact details, and hosting. The only change to `/community/` is an added link section after its existing content. `/resources/` continues to redirect to `/insights/`.
+The public resource library lives at `/community/practice/`. Visitors can reach it from the home-page introduction, the ‘Knowledge base’ link beside ‘Tools’ in the main menu, or the Community page. `/resources/` continues to redirect to `/insights/`.
 
 ## Build and preview
 
@@ -28,7 +28,7 @@ Use `python scripts/import_practice.py sources.json /private/review/destination 
 
 ## Search and reading sets
 
-The static page contains every resource link without JavaScript. The small search script loads the complete validated dataset, supports combined text/topic/type/question/author filters, and stores filters in the URL. Back/forward restores those filters. Reset clears them. Reading sets store only resource IDs in browser local storage; download creates a text file with public links. Shared set URLs contain public resource IDs and add them to the recipient's existing set. No server, AI service, account, or assessment answers are involved.
+The static page contains every resource link without JavaScript. Readers can combine text, topic, audience, resource type, practical question, and author. Audience options come from the records’ intended-reader tags, with capitalisation differences treated as the same role. Each resource links its intended readers back to that selection. The URL records the filters, browser history restores them, and Reset clears them. Reading sets store only resource IDs in browser local storage; download creates a text file with public links. Shared set URLs contain public resource IDs and add them to the recipient's existing set. No server, AI service, account, or assessment answers are involved.
 
 Library assets use `/assets/practice-library/`. The older `/assets/practice/` clinic downloads belong to the existing site and must remain untouched. A failed catalogue fetch leaves every static resource link readable and disables saved-set actions rather than implying success.
 

@@ -66,7 +66,16 @@ def render(root, page, records):
         if not (root / DOWNLOAD.strip('/') / filename).is_file():
             raise FileNotFoundError(filename)
         download_links.append('<a href="'+DOWNLOAD+quote(filename)+'" download="'+escape(filename,quote=True)+'">'+escape(label)+'</a>')
-    header = '<header class="practice-intro"><p class="practice-kicker">The Public Service Transformation Academy · 4 December 2026</p><h1>'+TITLE+'</h1><p>Where could earlier action make a difference to people in your place? Find the evidence for a decision, a method to try with colleagues, and a way to tell whether it worked.</p></header>'
+    header = (
+        '<header class="practice-intro"><p class="practice-kicker">The Public Service Transformation Academy · 4 December 2026</p>'
+        '<h1>' + TITLE + '</h1><p>Where could earlier action make a difference to people in your place? '
+        'Find the evidence for a decision, a method to try with colleagues, and a way to tell whether it worked.</p>'
+        '<p>We surveyed research reviews, evaluations, audit reports, government guidance, and accounts of local practice. '
+        'We also followed references from the PSTA’s WordPress archive back to the original work. '
+        'The ' + link(ROOT + 'sources/', 'annotated sources') + ' explain why each was useful and where its findings apply. '
+        'For related material on commissioning, demand, and service design, explore the '
+        + link(KNOWLEDGE, 'wider public service practice knowledge base') + '.</p></header>'
+    )
     entry = '<section><h2>Start with the decision you face</h2><div class="guide-routes">'
     for slug,label,detail in [
         ('preventative-del','What does PDEL mean for us?','Check the Treasury commitment, local discretion, and what changes for residents.'),
