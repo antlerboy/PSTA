@@ -22,13 +22,13 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.shared import Cm, Mm, Pt, RGBColor
 
 PUBLISHER = 'The Public Service Transformation Academy'
-FIELDNAME = f'2026-12-04 {PUBLISHER} prevention and early intervention field workbook v0.02 BT.docx'
-GUIDENAME = f'2026-12-04 {PUBLISHER} prevention and early intervention practice guide v0.02 BT.pdf'
+FIELDNAME = f'2026-12-12 {PUBLISHER} prevention and early intervention field workbook v0.03 BT.docx'
+GUIDENAME = f'2026-12-12 {PUBLISHER} prevention and early intervention practice guide v0.03 BT.pdf'
 INK = '10111A'
 BLUE = '0D19A4'
 MUTED = '494D5B'
 WASH = 'F3F6FF'
-DATE = '4 December 2026'
+DATE = '12 December 2026'
 
 
 def tag(element, **attributes):
@@ -220,16 +220,17 @@ SHEETS = [
 },
 {
 'title':'Follow the money and the work',
-'lead':'Name who spends, who benefits, when the effect appears, and which decision could release money from a budget.',
-'example':'Illustration only. A ten-week test costs £1,200 in additional paid hours. At £80 per extra shift actually purchased, 15 fewer shifts would cover that cost. Eight fewer shifts would offset £640, leaving £560. If staff on a fixed rota do other useful work instead, describe the hours released for that work separately.',
+'lead':'Who pays, who benefits, and when could a budget change?',
+'example':'A ten-week test costs £1,200. Cancelling 15 extra shifts at £80 each covers the cost. Cancelling eight leaves £560 to find. Record time freed on a fixed rota separately.',
 'fields':[
-('Cost of intervention','Separate setup, ongoing staff time, partner expenditure, and resident time.','Amount, period, resource, payer, and assumptions…'),
+('Cost of intervention','Include setup, staff time, partner costs, and residents’ time.','Amount, period, resource, payer, and assumptions…'),
 ('Marginal change','Which payment or use of time changes when one more event is prevented?','Units × changeable cost per unit, capacity threshold, and exceptions…'),
 ('Distribution','If one partner invests and another benefits, who will carry the gap?','Organisation or household, timing, and proposed agreement…'),
 ('Cash and capacity','Which invoice, shift, contract, or budget line would actually change?','Cash effect, capacity effect, decision owner, and timing…'),
-('Uncertainty','Try a smaller effect, a delay, and lower take-up. Avoid valuing the same effect twice.','Break-even point, plausible range, and which assumption to check first…')
+('Uncertainty','Try a smaller effect or a delay. Check for double counting.','Break-even point, plausible range, and which assumption to check first…'),
+('Debt recovery','What would each option collect after costs? Can the tenant pay this week’s rent?','Net receipts, fees for the household, rent paid, and any change to the temporary accommodation bill…')
 ],
-'closing':'For a protected budget, record the original spend, the amount reclassified, new resources, and the change residents experienced. Enter future grant income only when confirmed.'
+'closing':'For a protected budget, show previous spending, reclassified sums, new money, and what changed for residents. Count only confirmed grants.'
 },
 {
 'title':'Run a fair local test',
@@ -341,6 +342,7 @@ def build_guide(data_path, out_dir):
         run.append(field_text)
         field.append(run)
         p._p.append(field)
+    chapters = {topic['slug']: (i, topic['title']) for i, topic in enumerate(topics, 1) if 'slug' in topic}
     for n,t in enumerate(topics,1):
         h=doc.add_heading(t['title'],1)
         if n==1:
@@ -352,6 +354,11 @@ def build_guide(data_path, out_dir):
             for line in paragraph.split('\n'):
                 if line.strip():
                     doc.add_paragraph(line.strip())
+        for slug in t.get('related', []):
+            number, title = chapters[slug]
+            p = doc.add_paragraph(style='Reading entry')
+            p.add_run('See also ')
+            link(p, title, anchor=f'Topic{number}')
         if t.get('sources'):
             doc.add_heading('Sources and further reading',2)
         for src in t.get('sources',[]):

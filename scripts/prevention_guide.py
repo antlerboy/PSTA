@@ -11,8 +11,8 @@ SOURCE = Path(__file__).resolve().parents[1] / 'content' / 'prevention'
 RQ = 'https://redquadrant.com/prevention/'
 TITLE = 'Prevention and early intervention in local public services'
 DOWNLOAD = '/assets/prevention/'
-PREFIX = '2026-12-04 The Public Service Transformation Academy prevention and early intervention '
-SUFFIX = ' v0.02 BT'
+PREFIX = '2026-12-12 The Public Service Transformation Academy prevention and early intervention '
+SUFFIX = ' v0.03 BT'
 GROUP_INTRO = {
     'start': 'Choose a harm, an opportunity to act, and the partners with the power to change it.',
     'methods': 'Practical ways to study demand, share decisions, and learn where a service loses sight of a resident.',
@@ -67,7 +67,7 @@ def render(root, page, records):
             raise FileNotFoundError(filename)
         download_links.append('<a href="'+DOWNLOAD+quote(filename)+'" download="'+escape(filename,quote=True)+'">'+escape(label)+'</a>')
     header = (
-        '<header class="practice-intro"><p class="practice-kicker">The Public Service Transformation Academy · 4 December 2026</p>'
+        '<header class="practice-intro"><p class="practice-kicker">The Public Service Transformation Academy · Updated 12 December 2026</p>'
         '<h1>' + TITLE + '</h1><p>Where could earlier action make a difference to people in your place? '
         'Find the evidence for a decision, a method to try with colleagues, and a way to tell whether it worked.</p>'
         '<p>We surveyed research reviews, evaluations, audit reports, government guidance, and accounts of local practice. '
@@ -101,7 +101,7 @@ def render(root, page, records):
             index.setdefault(key,{'source':src,'rows':[]})['rows'].append(row)
         heading='<header><p class="practice-kicker">'+link(ROOT+'#'+section,row['group'])+'</p><h1>'+escape(row['title'])+'</h1><p class="practice-lead">'+escape(row['opening'])+'</p></header>'
         evidence='<section><h2>Sources and how to use them</h2><ul class="guide-sources">'+''.join('<li>'+link(source_url(s['url']),s['title'])+'<p>'+escape(s['note'])+'</p></li>' for s in row['sources'])+'</ul></section>'
-        slugs=[s for s in dict.fromkeys((['preventative-del', 'local-prevention-budget'] if section == 'decisions' else []) + RELATED[section]) if s!=row['slug']]
+        slugs=[s for s in dict.fromkeys(row.get('related', []) + (['preventative-del', 'local-prevention-budget'] if section == 'decisions' else []) + RELATED[section]) if s!=row['slug']]
         adjacent='<section><h2>Use this with</h2>'+chapter_links(slugs)+'<p>'+link(ROOT+'#downloads','Download the guide and editable workbook')+'</p></section>'
         body=crumbs+'<article class="practice-resource">'+heading+''.join('<p>'+escape(p)+'</p>' for p in row['paragraphs'])+evidence+adjacent+'</article>'
         guide_page(route(row),row['title'],body,row['opening'])

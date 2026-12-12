@@ -498,16 +498,30 @@
     "group": "Evidence, money, and the decision to invest",
     "section": "decisions",
     "slug": "worked-housing-example",
+    "related": ["income-and-debt", "homelessness"],
     "title": "Worked example: decide whether to extend housing support",
-    "opening": "This invented example uses round numbers to show the decision. It describes no council, contract, achieved outcome, or transferable unit cost.",
+    "opening": "Could the way a council collects arrears make it harder for a family to keep its home? This fictional example looks at two decisions, one before the landlord serves notice and one afterwards. All figures are illustrative.",
     "paragraphs": [
-      "A council wants to test an additional offer of housing support after a household receives a notice. The intended outcome is suitable, stable accommodation. For early financial modelling the council tracks entry into paid temporary accommodation within 90 days. It follows all eligible households in each period, including those it cannot reach, and checks housing suitability and stability at six months. Urgent assistance remains available throughout.",
+      "A council tenant can pay this week’s rent and has £10 left after essentials. The council asks for £30 towards rent arrears. If the tenant takes £20 from this week’s rent to make that payment, the total debt falls by £10. Agreeing a £10 instalment would bring in the same money and let the tenant pay this week’s rent in full.",
+      "Before serving notice, ask the tenant what they could keep paying when the next bills fall due. Check who owns each debt. Who can pause recovery, agree a different instalment, or consider a write-off? If staff say they can’t act, ask which rule applies and who has authority to review the decision. Check what a write-off would mean for the amount the tenant still owes.",
+      "Compare what the council would actually collect under each arrangement, less the cost of recovery. Record any fees the household incurs and check whether the tenancy lasts. To test a change at this stage, follow households from the first missed payment. Starting with those who receive notice would miss anyone for whom the change averted it.",
+      "Now suppose the council wants to test extra housing support for households that have already received notice. The intended outcome is suitable, stable accommodation. For early financial modelling the council tracks entry into paid temporary accommodation within 90 days. It follows all eligible households in each period, including those it cannot reach, and checks housing suitability and stability at six months. Urgent assistance remains available throughout.",
       "Suppose there are 200 eligible households in each area in each period. In the test area, 60 of 200 entered paid temporary accommodation before the new offer and 40 of 200 afterwards, a fall from 30% to 20%. In the comparison area, the figures were 50 of 200 and 40 of 200, a fall from 25% to 20%. The crude reduction in the test area is 20 entries. Allowing for the five-percentage-point improvement in the comparison area gives an illustrative difference of five percentage points, or 10 entries among 200 households.",
       "Those four counts do not establish causation. Examine several earlier periods, housing supply, other advice services, shifts in who received a notice, and movement between areas. Report uncertainty. Suppose, for modelling only, that each avoided entry saves 12 payable nights and the council’s net variable cost is £55 a night after relevant income. Ten avoided entries would then remove 120 nights, worth £6,600. If the offer costs an extra £8,400, the council spends £1,800 more over this period.",
       "At that price, covering £8,400 takes 153 payable nights, or 13 whole entries averaging 12 nights. At six avoided entries the net extra cost is £4,440. At 14, the modelled net saving is £840. If all the places are block-booked and the contract cannot change, the immediate saving on that contract is zero. If another household uses the room, record what that enables and check the actual invoice before claiming cash.",
       "Decide what evidence would support extending the work. If residents sustain a suitable home and the council can afford the net cost, extension might still be worth funding. If fewer people enter temporary accommodation because they stay somewhere unsafe, investigate immediately. If implementation varies or the effect estimate remains too uncertain, continue only on terms that resolve the uncertainty before a recurrent commitment."
     ],
     "sources": [
+      {
+        "title": "Ministry of Justice, Pre-action protocol for possession claims by social landlords",
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/protocol/pre-action-protocol-for-possession-claims-by-social-landlords",
+        "note": "For social housing in England, see paragraphs 2.1 and 2.2 on early contact, income and expenditure, and agreeing affordable repayments."
+      },
+      {
+        "title": "Darlington Borough Council, Housing Management Policy 2022–2026, page 11",
+        "url": "https://www.darlington.gov.uk/media/vt4ppixk/housing-services-management-policy-2022-2026.pdf#page=11",
+        "note": "This policy set different conditions for current and former tenants and required Cabinet approval for write-offs above £500. Check the current policy and who can decide locally."
+      },
       {
         "title": "HM Treasury. Magenta Book, Annex A: analytical methods (2026)",
         "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html",
@@ -739,10 +753,12 @@
     "group": "Housing, livelihoods, and the public realm",
     "section": "place",
     "slug": "income-and-debt",
+    "related": ["worked-housing-example", "homelessness"],
     "title": "Household income, debt, and the way public bodies collect money",
     "opening": "A council can fund independent debt advice while its own recovery process adds pressure to the same household. The first decision may concern a collection rule or an unpaid entitlement as much as the supply of advice.",
     "paragraphs": [
       "Select a recurring point at which a household’s position worsens. Examples include a missed council tax instalment followed by unaffordable recovery terms, or an unclaimed entitlement discovered only after rent arrears build up. Compare the dates on real correspondence with the dates money entered or left the household’s account. Ask residents whether they could understand the options, reach someone, and afford the agreement. The same person may be receiving calls from several creditors.",
+      "Ask what the household had to leave unpaid to meet the last demand. If the rent team and the council tax team have each agreed an affordable instalment, put both payments into the same week’s budget. Can the household afford both? The worked housing example shows how to compare repayment options before a landlord serves notice.",
       "In a controlled, non-randomised study in North London, people receiving welfare advice in GP settings reported lower financial strain relative to comparison sites. Researchers found no change in the three-month GP consultation rate. A separate randomised trial of home-based welfare advice for older people in North East England found no improvement in health-related quality of life at two years, although some participants gained entitlements. These findings give a partnership grounds to fund effective income advice on its own merits. Forecasting a reduction in appointments requires its own evidence.",
       "A billing authority and an independent advice service could test an offer of advice and a realistic repayment discussion at first missed payment. Agree who can adjust the payment plan, where independent advice is available confidentially, and how quickly an adviser can act. People who need help with language, paperwork, telephone calls, or digital forms should have an equivalent route. Include advice-service waiting times and the work the change creates.",
       "Report income actually received, sustainable repayment, charges incurred, repeat arrears, and the household’s account of what changed. Keep backdated lump sums separate from ongoing weekly income. A benefit award is income to a household and expenditure to the paying authority. Counting its full value again as a public-sector saving misstates both."
