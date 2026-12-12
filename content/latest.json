@@ -1,32 +1,32 @@
 [
   {
-    "topic": "public-service-talent-exchange",
-    "source": "Benjamin Taylor · The MJ · 8 September 2026",
-    "title": "One-way only won't work",
-    "summary": "Civil service secondments should become a reciprocal public service talent exchange, taking council expertise into Whitehall as well as national policy experience into places.",
-    "href": "https://antlerboy.com/library/one-way-only-wont-work/",
-    "link_label": "Read the author's version",
-    "reviewed_on": "2026-11-26",
+    "topic": "rent-arrears",
+    "source": "Worked example · 12 December 2026",
+    "title": "Where did the £30 come from?",
+    "summary": "A tenant pays £30 towards arrears by taking £20 out of this week’s rent. What would the council collect if it asked for £10 instead?",
+    "href": "/prevention/worked-housing-example/",
+    "link_label": "Work through the figures",
+    "reviewed_on": "2026-12-12",
     "evergreen": true
   },
   {
-    "topic": "formal-relational-contracting",
-    "source": "Practice resource · Government Outcomes Lab and Public Digital",
-    "title": "Contracts that leave room to learn",
-    "summary": "An evolving playbook on legal responsibilities, relationships, governance, and changing a service when the evidence changes.",
-    "href": "/news/formal-relational-contracting-playbook/",
-    "link_label": "Explore the playbook",
-    "reviewed_on": "2026-11-22",
+    "topic": "public-service-practice",
+    "source": "Public service practice library",
+    "title": "What have other commissioners tried?",
+    "summary": "Start with a decision you face. Search the library for ‘commissioning’, narrow the results by topic, and take a question back to the people who use the service.",
+    "href": "/community/practice/",
+    "link_label": "Search the library",
+    "reviewed_on": "2026-12-12",
     "evergreen": true
   },
   {
-    "topic": "social-impact-bonds",
-    "source": "Reading · 16 November 2026",
-    "title": "What survived the social impact bond experiment?",
-    "summary": "Two people who helped develop social impact bonds explain why bespoke deals were hard to sustain and what might still be useful for commissioning.",
-    "href": "/news/social-impact-bonds-what-survived/",
-    "link_label": "Read the analysis",
-    "reviewed_on": "2026-11-22",
+    "topic": "community-power-compass",
+    "source": "The PSTA · 26 November 2026",
+    "title": "Who’s free to disagree?",
+    "summary": "If people can turn down a proposal, can they also change the rules for deciding what happens next? Try John V Willshire’s Community Power Compass with a group you know.",
+    "href": "/news/community-power-compass/",
+    "link_label": "Read about the compass",
+    "reviewed_on": "2026-12-12",
     "evergreen": true
   }
 ]
