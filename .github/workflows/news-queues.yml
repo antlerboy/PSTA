@@ -5,6 +5,10 @@ on:
     branches: ["main"]
     paths:
       - "content/news/**"
+      - ".github/workflows/news-queues.yml"
+  workflow_run:
+    workflows: ["Publish PSTA news from an issue"]
+    types: [completed]
 
 permissions:
   contents: write
@@ -15,6 +19,7 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
