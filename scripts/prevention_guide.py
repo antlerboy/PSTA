@@ -67,7 +67,7 @@ def render(root, page, records):
             raise FileNotFoundError(filename)
         download_links.append('<a href="'+DOWNLOAD+quote(filename)+'" download="'+escape(filename,quote=True)+'">'+escape(label)+'</a>')
     header = (
-        '<header class="practice-intro"><p class="practice-kicker">The Public Service Transformation Academy · Updated 12 December 2026</p>'
+        '<header class="practice-intro"><p class="practice-kicker">The Public Service Transformation Academy · Updated 17 December 2026</p>'
         '<h1>' + TITLE + '</h1><p>Where could earlier action make a difference to people in your place? '
         'Find the evidence for a decision, a method to try with colleagues, and a way to tell whether it worked.</p>'
         '<p>We surveyed research reviews, evaluations, audit reports, government guidance, and accounts of local practice. '
@@ -78,6 +78,7 @@ def render(root, page, records):
     )
     entry = '<section><h2>Start with the decision you face</h2><div class="guide-routes">'
     for slug,label,detail in [
+        ('total-place','What could a Total Place Prevention Budget change?','Try a 45-minute exercise about a job offer, a home care visit, and who could pay to make both possible.'),
         ('preventative-del','What does PDEL mean for us?','Check the Treasury commitment, local discretion, and what changes for residents.'),
         ('first-month','We need to choose where to start','Compare pressures and find an earlier decision someone can change.'),
         ('financial-case','We need to make the case for investment','Distinguish a benefit to residents, capacity released, and money available to spend.'),
@@ -111,11 +112,44 @@ def render(root, page, records):
         source_list+='<li>'+link(source_url(s['url']),s['title'])+'<p>'+escape(s['note'])+'</p><p class="practice-meta">'+' · '.join(link(route(r),r['title']) for r in item['rows'])+'</p></li>'
     scope='<p>We began with the PSTA and RedQuadrant’s work on demand, commissioning, and place, and the PSTA’s preserved WordPress archive. We followed references to original publications and searched for evaluations, evidence reviews, audit reports, government guidance, and studies that tested competing explanations. Where several publications report the same programme, read them as accounts of the same work.</p><p>The selection is a practitioner evidence review. It includes trials and comparison studies, qualitative accounts, guidance, and proposals. Each source note says what the reader can use it for. Programme descriptions can establish what people attempted. Financial forecasts, changes in service use, and independently measured outcomes each answer different questions. The search was selective and carries no claim of systematic coverage or formal risk-of-bias grading.</p><p>RedQuadrant is the PSTA’s lead partner and provides paid support. Examples of its work identify the commissioning body and the origin of the account. The illustrative exercises use invented circumstances. The guide contains links to public source material, with rights retained by the original authors and publishers.</p>'
     guide_page(ROOT+'sources/','Sources and research notes',crumbs+'<article class="practice-resource"><h1>Sources and research notes</h1>'+scope+'<h2>Annotated sources</h2>'+source_list+'</ol></article>','Research method, source notes, and links to the original evidence used in the prevention practice guide.')
+    total_place = """<article class="practice-resource">
+<h1>What could a Total Place Prevention Budget change?</h1>
+<p>A 45-minute exercise for people who provide, commission, fund, or use local services. Try it at your next partnership meeting. You’ll need one person to keep the time and one to record what you decide.</p>
+<p>On page 195 of <a href="https://www.gov.uk/government/publications/hope-for-britain">Hope for Britain</a>, the government commits to pooling some national money for prevention in England at the next Spending Review. Councils will convene local public services to manage it, working with their strategic authority. Which decision would you want that to change?</p>
+<h2>Choose an example</h2>
+<p>Use this fictional one, or agree an anonymised example with the people concerned. For a live decision, invite the people affected to shape the question, agree how to pay them for their time, and find out how they want to hear what happens. If someone is absent, write down what you need to ask them. Leave their answers blank.</p>
+<p>Imagine you start work on Monday at nine. You need help getting up and must leave at 8.15. The care provider can guarantee a visit between nine and eleven. Your sister can help on Monday. She’s due at work herself on Tuesday.</p>
+<h2>First five minutes – agree the decision</h2>
+<p>By Friday lunchtime, who can guarantee the help you need to get to work, for as long as you need it? What would count as an acceptable arrangement for you? Who could put things right if the first visit were late?</p>
+<h2>Minutes 5–15 – reconstruct what happened</h2>
+<p>Give the person using support, the worker arranging the round, the employment adviser, and the commissioner a line each on a sheet of paper. Add anyone else who has to do something. Against each name write what they know, what they can change, and what their records would show on Monday. Now add Tuesday.</p>
+<p>Find the last point at which the people involved could have made a different decision. Was the barrier a contract term, a shortage of paid time, a local convention, or something else? Who can check?</p>
+<h2>Minutes 15–25 – cost two alternatives</h2>
+<p>First see whether staff can rearrange the round with the agreement of everyone affected. Check who might have to wait, and how travel time is paid. Then price extra capacity. Assume ten paid hours a week including travel at an illustrative £30 per hour. That’s £300 a week, or £1,800 for six weeks. Who covers week seven?</p>
+<p>Record separately what a public body would pay, what would change for the person starting work, and what it would cost the sister to go on helping. If you claim a saving, name the bill that will fall and when. A vacancy filled and an hour of staff time released are both worth recording.</p>
+<h2>Minutes 25–35 – change one rule</h2>
+<p>Try the decision with your current arrangements. Now imagine the partners can draw on a common budget, with every other condition unchanged. Who can still say no? Ask that person what responsibility they would retain and what assurance they would need to delegate the decision.</p>
+<p>If both rounds end the same way, identify the next thing to test. It may be a roster, the supply of care workers, a contract, or the terms of a national programme. If you think it’s a national requirement, find the wording before you ask anyone to change it.</p>
+<h2>Last ten minutes – leave a record someone can use</h2>
+<p>Complete the following together. Record any disagreement in the words of the person who disagrees.</p>
+<ul>
+<li>We need a decision on … by … . The person most affected will judge it by … .</li>
+<li>We can already … . The person with authority to agree the next step is … .</li>
+<li>The additional cost is … over … . It falls to … . The next person who might lose out is … .</li>
+<li>If the arrangement fails, … will put it right by … . The person affected can challenge the decision by … .</li>
+<li>On … we’ll check what happened with … . We’ll continue, change, or stop the arrangement if … .</li>
+<li>Before the next case, … needs to change … . We’ll know that has happened when … .</li>
+</ul>
+<p>For example, a partnership might ask the provider to check capacity today and the council’s contract manager to confirm by Friday whether the earlier visit can be agreed. The first check with the person is on Monday. At six weeks, find out whether the arrangement held, whether anyone else waited longer, and whether staff can make the same decision again.</p>
+<h2>Use it in your own place</h2>
+<p>Use the <a href="/prevention/#downloads">free practice guide and editable field workbook</a> or read <a href="/prevention/financial-case/">how to assess the financial case</a>. For a decision involving several budgets, <a href="https://redquadrant.com/total-place/">RedQuadrant and the Public Service Transformation Academy offer two working sessions, costed options, and a six-week review</a>.</p>
+</article>"""
+    guide_page(ROOT+'total-place/', 'What could a Total Place Prevention Budget change?', crumbs+total_place, 'A 45-minute exercise to test how different funding and decision-making powers could affect a local service, the people who use it, and others who rely on it.')
     # These pages sit outside the knowledge-base subtree and have their own canonical route.
     sitemap=root/'sitemap.xml'
     xml=sitemap.read_text()
     import re
     domain='https://www.publicservicetransformation.org'
     xml=re.sub(r'<url>\s*<loc>'+re.escape(domain+ROOT)+r'.*?</url>', '', xml, flags=re.S)
-    urls=[ROOT,ROOT+'sources/']+[route(r) for r in rows]
+    urls=[ROOT,ROOT+'sources/',ROOT+'total-place/']+[route(r) for r in rows]
     sitemap.write_text(xml.replace('</urlset>',''.join('<url><loc>'+domain+u+'</loc></url>' for u in urls)+'</urlset>'))
