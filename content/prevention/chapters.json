@@ -498,7 +498,10 @@
     "group": "Evidence, money, and the decision to invest",
     "section": "decisions",
     "slug": "worked-housing-example",
-    "related": ["income-and-debt", "homelessness"],
+    "related": [
+      "income-and-debt",
+      "homelessness"
+    ],
     "title": "Worked example: decide whether to extend housing support",
     "opening": "Could the way a council collects arrears make it harder for a family to keep its home? This fictional example looks at two decisions, one before the landlord serves notice and one afterwards. All figures are illustrative.",
     "paragraphs": [
@@ -729,7 +732,9 @@
       "Start with households losing accommodation for one recurring reason. With residents and housing workers, reconstruct when the risk first became visible, when the household wanted help, when advice or money actually arrived, and what accommodation was available. Include people who stayed safely, people who moved, people who never reached housing options, and people the service lost touch with. A landlord willing to hold action while a benefit error is corrected presents a different problem from rent which will remain unaffordable.",
       "England’s Homelessness Prevention Trailblazers tested measures including specialist advice, landlord liaison, and earlier identification. Newcastle involved Jobcentre Plus. The national evaluation found changes in some recorded outcomes in areas working with imminent housing loss. It could detect no change in national homelessness indicators for areas working further upstream during the period studied. Referral counts demonstrated that partners could find people earlier. What happened to those households is a separate question.",
       "A Welsh evaluation found that much work described as prevention supported people who had already experienced homelessness to avoid a recurrence. That distinction affects the population, timing, and measure. Housing First offers settled accommodation and ongoing support to people who have experienced homelessness and multiple disadvantages. England’s three regional pilots offer material on sustaining tenancies and securing a supply of homes. A commissioner trying to prevent first loss of a private tenancy needs different evidence.",
-      "Test one change, such as giving a housing adviser and a landlord contact responsibility for resolving benefit or arrears issues while a tenancy is still viable. Check what each household regards as a safe solution. Staying put can expose someone to abuse, disrepair, or another unpayable bill. At an agreed follow-up, record safe and settled housing, further approaches, moves away from support networks, and nights in temporary accommodation. Show separately any change in invoiced expenditure."
+      "Test one change, such as giving a housing adviser and a landlord contact responsibility for resolving benefit or arrears issues while a tenancy is still viable. Check what each household regards as a safe solution. Staying put can expose someone to abuse, disrepair, or another unpayable bill. At an agreed follow-up, record safe and settled housing, further approaches, moves away from support networks, and nights in temporary accommodation. Show separately any change in invoiced expenditure.",
+      "For England’s 2026–27 funding, check Annex A, paragraph 6(d), of MHCLG grant determination 31/8380 and supporting guidance 4.16–4.17. The Homelessness, Rough Sleeping and Domestic Abuse Grant generally excludes direct temporary-accommodation costs: net accommodation costs, rent, subsidy loss, bad debt, routine maintenance, arrears, incentives, deposits, and rent in advance. The exceptions cover continuing accommodation already provided under sections 189B or 190(2) of the Housing Act 1996 for 1 April 2026 to 31 March 2027; supported housing, Housing First, and housing-led pathways out of homelessness and rough sleeping; improvements to temporary accommodation and inspection of standards; and up to £1,000 per authority for the stated Stamp Duty Land Tax relief purpose. The guidance makes clear that the transitional exception excludes new placements from 1 April 2026. Check the conditions for the particular activity and funding year before committing expenditure.",
+      "When a temporary-accommodation budget line changes, ask three separate questions. Are fewer households entering or remaining in temporary accommodation, with suitable and stable alternatives? Has the paying service’s cost changed through fewer payable nights, different prices, or a contract change? Or is the same accommodation now paid for from a different funding source? Reconcile household outcomes, gross service costs, income and reimbursement, and the funding source against the same period and population. Moving a cost between grants and the general fund can change a budget line without changing residents’ circumstances or the cost of provision. The grant conditions establish permitted spending; they do not establish a local allocation, a prevention effect, or a saving. Sources checked 18 December 2026."
     ],
     "sources": [
       {
@@ -746,6 +751,16 @@
         "title": "MHCLG, National evaluation of the Housing First pilots (final synthesis 2024, England)",
         "url": "https://www.gov.uk/government/publications/housing-first-pilot-national-evaluation-reports",
         "note": "Implementation, outcomes, tenancy sustainment, and cost–benefit work in Greater Manchester, Liverpool City Region, and the West Midlands. The target population has already experienced homelessness."
+      },
+      {
+        "title": "MHCLG, Homelessness, Rough Sleeping and Domestic Abuse Grant determination 2026–27, no. 31/8380",
+        "url": "https://www.gov.uk/government/publications/homelessness-rough-sleeping-and-domestic-abuse-grant-determination-2026-to-2027/homelessness-rough-sleeping-and-domestic-abuse-grant-determination-2026-to-2027",
+        "note": "England. Annex A, paragraph 6(d), specifies the direct temporary-accommodation cost exclusion and four exceptions. Conditions for the 2026–27 funding year, checked 18 December 2026; not evidence of an outcome or a new local allocation."
+      },
+      {
+        "title": "MHCLG, Homelessness, Rough Sleeping and Domestic Abuse Grant supporting guidance",
+        "url": "https://www.gov.uk/government/publications/homelessness-rough-sleeping-and-domestic-abuse-grant-supporting-guidance/homelessness-rough-sleeping-and-domestic-abuse-grant-supporting-guidance",
+        "note": "England. Paragraphs 4.16–4.17 explain the exclusions, the transitional restriction to people already accommodated, supported-housing pathways, and quality improvements. Read alongside the determination and check the applicable funding year. Checked 18 December 2026."
       }
     ]
   },
@@ -753,7 +768,10 @@
     "group": "Housing, livelihoods, and the public realm",
     "section": "place",
     "slug": "income-and-debt",
-    "related": ["worked-housing-example", "homelessness"],
+    "related": [
+      "worked-housing-example",
+      "homelessness"
+    ],
     "title": "Household income, debt, and the way public bodies collect money",
     "opening": "A council can fund independent debt advice while its own recovery process adds pressure to the same household. The first decision may concern a collection rule or an unpaid entitlement as much as the supply of advice.",
     "paragraphs": [
