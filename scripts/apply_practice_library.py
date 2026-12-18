@@ -4,6 +4,7 @@ import html
 import json
 import os
 from pathlib import Path
+from editorial_fit import check_practice
 import re
 import shutil
 import sys
@@ -26,6 +27,7 @@ def render(root, include_prevention=False):
     by_url = {source_key(r['url']): r for r in records}
     question_path = CONTENT / 'questions.json'
     questions = validate_questions(json.loads(question_path.read_text(encoding='utf-8-sig')), records) if question_path.exists() else []
+    check_practice(records, questions)
     by_question = {q['id']:q for q in questions}
     collection_question_path=CONTENT/'collection-questions.json'
     collection_questions=json.loads(collection_question_path.read_text(encoding='utf-8')) if collection_question_path.exists() else {}

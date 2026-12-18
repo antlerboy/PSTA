@@ -9,6 +9,8 @@ from pathlib import Path
 import re
 import time
 from urllib.parse import quote, unquote
+from urllib.error import HTTPError
+from editorial_fit import read
 from urllib.request import Request, urlopen
 
 from build_news import load_items
@@ -56,6 +58,33 @@ def run(base, site_dir=None):
 
     with ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(check_page, jobs))
+    # A successful build alone cannot show that stale pages have disappeared.
+    withdrawals = read('psta-withdrawals.json')
+    routes = ['/news/' + x['slug'] + '/' for x in withdrawals['withdrawn_news']]
+    routes += ['/community/practice/resources/' + x['id'] + '/'
+               for x in withdrawals['withdrawn_resources']]
+    for index in ('/news/', '/news/feed.xml', '/sitemap.xml', '/community/practice/'):
+        data = fetch(index).decode('utf-8')
+        if any(path in data for path in routes):
+            raise ValueError('Withdrawn route still listed in ' + index)
+        results.append({'path': index, 'status': 'withdrawals absent'})
+
+    def check_absent(path):
+        try:
+            fetch(path)
+        except FileNotFoundError:
+            if not site_dir:
+                raise
+        except HTTPError as exc:
+            if exc.code not in (404, 410):
+                raise
+        else:
+            raise ValueError('Withdrawn page remains accessible: ' + path)
+        return {'path': path, 'status': 'withdrawn'}
+
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        results.extend(pool.map(check_absent, routes))
+    print(f'Confirmed {len(routes)} withdrawals and four public indexes', flush=True)
     teaching = json.loads((REPO / 'content/compass/reading/course-teaching-2026-11.json').read_text(encoding='utf-8'))
     downloads = [asset for asset in teaching['assets'] if asset['type'] in ('xlsx', 'pdf')]
     assert len(downloads) == 4
@@ -82,7 +111,7 @@ def main():
     for attempt in range(args.attempts):
         try:
             results = run(args.base, args.site_dir.resolve() if args.site_dir else None)
-            args.report.write_text(json.dumps({'status': 'pass', 'scope': '48 source-backed news pages, full SCOA discovery and four byte-identical downloads', 'checks': results}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+            args.report.write_text(json.dumps({'status': 'pass', 'scope': 'Published news, withdrawn news and practice routes, public indexes, full SCOA discovery and four byte-identical downloads', 'checks': results}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
             print(f'Feedback acceptance passed: {len(results)} checks')
             return
         except Exception as exc:

@@ -13,6 +13,7 @@ import json
 import os
 import subprocess
 from pathlib import Path
+from editorial_fit import check_news
 from typing import Dict, List
 from urllib.request import Request, urlopen
 
@@ -83,6 +84,7 @@ def main() -> None:
             continue
         if meta.get("draft", "false").lower() in {"true", "yes", "1"}:
             continue
+        check_news(path, meta, body)
         slug = slugify(path.name)
         channels = [part.strip() for part in meta.get("channels", "").split(",") if part.strip()]
         newsletter = meta.get("newsletter", "yes").lower() in {"yes", "true", "1"}

@@ -2350,42 +2350,6 @@
     "relationships": []
   },
   {
-    "id": "systems-complexity-cybernetics",
-    "title": "What the hell is systems | complexity | cybernetics anyway?",
-    "url": "https://chosen-path.org/2022/06/13/what-the-hell-is-systems-complexity-cybernetics-anyway/",
-    "author": [
-      "Benjamin P Taylor"
-    ],
-    "organisation": "Chosen Path",
-    "published": "2022-06-13",
-    "type": "argument",
-    "summary": "An introduction links systems practice with convening through framing, partial control, purpose, legitimacy, power, feedback, and people’s agency.",
-    "use": "Ask what a chosen way of seeing makes discussable, what it excludes, and how unexpected consequences could change the framing.",
-    "limits": "This is the author’s concise statement accompanying a historic session, not a comprehensive definition of three fields or a tested intervention protocol.",
-    "topics": [
-      "Systems leadership",
-      "Relationships and power",
-      "Learning and evaluation"
-    ],
-    "questions": [
-      "How does our way of seeing shape what we can do and learn?"
-    ],
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "verified": "2026-12-01",
-    "added": "2026-12-01",
-    "access": "Public original; follow link. No reproduction permission inferred.",
-    "publicationState": "approved-public-link",
-    "relationships": []
-  },
-  {
     "id": "systems-change-errors",
     "title": "What can systems thinking and change learn to become?",
     "url": "https://chosen-path.org/wp-content/uploads/2026/04/benjamin_taylor_what_can_systems_change_learn_to_become_appendix_from_understanding_systems_to_change_the_world.pdf",
@@ -2420,52 +2384,6 @@
     "access": "Public original; follow link. No reproduction permission inferred.",
     "publicationState": "approved-public-link",
     "relationships": []
-  },
-  {
-    "id": "systems-leadership-scio-talk",
-    "title": "Systems leadership, change, theory, and practice – 2022 SCiO session",
-    "url": "https://www.systemspractice.org/resources/systems-leadership-change-theory-and-practice",
-    "author": [
-      "Benjamin P Taylor"
-    ],
-    "organisation": "SCiO",
-    "published": "2022-07",
-    "type": "reading guide",
-    "summary": "The SCiO resource page introduces Taylor’s July 2022 session and links its recording and presentation, developed from his two 2021 leadership essays.",
-    "use": "Use the page as the original host route for the talk, with the companion essays available for a shorter comparison of purposes and assumptions.",
-    "limits": "The listing and its description were inspected; the complete recording was not watched. Historic event details are not current invitations.",
-    "topics": [
-      "Systems leadership",
-      "Transformation capability"
-    ],
-    "questions": [
-      "Where can we follow the author’s spoken development of the 2021 schema?"
-    ],
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "verified": "2026-12-01",
-    "added": "2026-12-01",
-    "access": "Public original; follow link. No reproduction permission inferred.",
-    "publicationState": "approved-public-link",
-    "relationships": [
-      {
-        "kind": "developed from",
-        "target": "https://i2insights.org/2021/06/22/systems-leadership/",
-        "evidence": "https://systemspractice.org/resources/systems-leadership-change-theory-and-practice"
-      },
-      {
-        "kind": "developed from",
-        "target": "https://stream.syscoi.com/2021/06/21/a-schema-for-better-understanding-systems-leadership-and-systems-change/",
-        "evidence": "https://systemspractice.org/resources/systems-leadership-change-theory-and-practice"
-      }
-    ]
   },
   {
     "id": "systems-practice-case-studies",
@@ -2531,47 +2449,6 @@
     "setting": [
       "Organisational culture",
       "Organisations"
-    ],
-    "verified": "2026-12-01",
-    "added": "2026-12-01",
-    "access": "Public original; follow link. No reproduction permission inferred.",
-    "publicationState": "approved-public-link",
-    "relationships": [
-      {
-        "kind": "used in",
-        "target": "https://antlerboy.com/library/systems-practice-case-studies/",
-        "evidence": "https://antlerboy.com/library/systems-practice-case-studies/"
-      }
-    ]
-  },
-  {
-    "id": "case-entrepreneurs-vsm",
-    "title": "Coaching entrepreneurs using VSM and systems patterns",
-    "url": "https://systemspractice.org/resources/coaching-entrepreneurs-using-vsm-and-systems-patterns",
-    "author": [
-      "Benjamin P Taylor"
-    ],
-    "organisation": "SCiO",
-    "published": "2024-01",
-    "type": "case",
-    "summary": "A public practitioner account describes using VSM and Patterns of Strategy with growing businesses during 2019–2024 to examine autonomy, coordination, identity, and strategic options.",
-    "use": "Compare the two methods’ different questions about internal organisation and external relationships before considering transfer into a public-service setting.",
-    "limits": "This is a brief first-person account in a business context. Reported confidence and role clarity are not independent evidence of sustained organisational outcomes.",
-    "topics": [
-      "Transformation capability",
-      "Markets and providers"
-    ],
-    "questions": [
-      "How can organisational and strategic inquiry inform one another?"
-    ],
-    "audience": [
-      "Business founders",
-      "Coaches",
-      "Transformation practitioners"
-    ],
-    "setting": [
-      "Entrepreneurship",
-      "Growing businesses"
     ],
     "verified": "2026-12-01",
     "added": "2026-12-01",
@@ -22805,76 +22682,6 @@
     "author": [
       "RedQuadrant"
     ],
-    "title": "Drawing systems; a primer",
-    "topics": [
-      "Systems methods",
-      "Learning and evaluation"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "A one-page primer explains causal-loop diagrams, reinforcing and balancing feedback, and delays.",
-    "use": "Introduce the notation before drawing and challenging a causal account.",
-    "type": "reading guide",
-    "id": "public-archive-lib26-7226bda527a8de25",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "An introductory diagramming aid; a causal-loop drawing alone does not establish a causal relationship. Inspection covered the title page and opening argument or contents; the whole document was not read.",
-    "published": null,
-    "verified": "2026-12-01",
-    "access": "Public original; follow link. No reproduction permission inferred.",
-    "url": "https://antlerboy.com/library/files/reference/drawing-systems-primer.pdf",
-    "organisation": "RedQuadrant",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we introduce the notation before drawing and challenging a causal account?"
-    ]
-  },
-  {
-    "author": [
-      "RedQuadrant"
-    ],
-    "title": "Systems archetypes; a primer",
-    "topics": [
-      "Systems methods",
-      "Learning and evaluation"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "A short primer describes recurring feedback patterns, including delays, limits to growth, burden shifting, escalation, and fixes that fail.",
-    "use": "Generate hypotheses about a pattern that has persisted despite repeated interventions.",
-    "type": "reading guide",
-    "id": "public-archive-lib26-e13ca61704da5f24",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "Archetypes are candidate explanations; local evidence and mechanisms still need to be established. Inspection covered the title page and opening argument or contents; the whole document was not read.",
-    "published": null,
-    "verified": "2026-12-01",
-    "access": "Public original; follow link. No reproduction permission inferred.",
-    "url": "https://antlerboy.com/library/files/reference/systems-archetypes-primer.pdf",
-    "organisation": "RedQuadrant",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we generate hypotheses about a pattern that has persisted despite repeated interventions?"
-    ]
-  },
-  {
-    "author": [
-      "RedQuadrant"
-    ],
     "title": "Demand management sampler",
     "topics": [
       "Demand and flow",
@@ -23975,40 +23782,6 @@
     "author": [
       "Benjamin P Taylor"
     ],
-    "title": "Why you need spoopy consulting and how to do it",
-    "topics": [
-      "Learning and evaluation"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "The author introduces the Yak Collective's post-crisis work and his interest in organising for human needs and continual adaptation.",
-    "use": "Find an example of a learning community producing a shared public contribution.",
-    "type": "argument",
-    "id": "public-archive-lib26-ecf9ec845ae3e6a1",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "The author's argument or account, not independent evidence of effectiveness. Linked material and factual or numerical claims were not separately verified in this check.",
-    "published": "2020-08-28",
-    "verified": "2026-12-01",
-    "access": "Public original or author-posted version; follow link. No reproduction permission inferred.",
-    "url": "https://chosen-path.org/2020/08/28/why-you-need-spoopy-consulting-and-how-to-do-it/",
-    "organisation": "Chosen Path",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we find an example of a learning community producing a shared public contribution?"
-    ]
-  },
-  {
-    "author": [
-      "Benjamin P Taylor"
-    ],
     "title": "Look on the local government fees and charges, ye Open Data people, and despair!",
     "topics": [
       "Digital and data"
@@ -24109,147 +23882,6 @@
   },
   {
     "author": [
-      "Benjamin Taylor"
-    ],
-    "title": "Systemic consulting: rethinking the consultant’s role",
-    "topics": [
-      "Systems leadership",
-      "Transformation capability"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "A workshop account explores the consultant's role as a participant in change, drawing on Peter Block and experiential activity.",
-    "use": "Review how an assignment distributes expertise, responsibility, and learning.",
-    "type": "talk description",
-    "id": "public-archive-lib26-c64e37093c633700",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "A practitioner or publisher account. Reported results have not been independently verified; consult the original context before applying the approach. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2025-09",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/systemic-consulting-rethinking-consultants-role-workshop-sysprac25",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we review how an assignment distributes expertise, responsibility, and learning?"
-    ]
-  },
-  {
-    "author": [
-      "Niki Jobson",
-      "Benjamin Taylor"
-    ],
-    "title": "Metaphor",
-    "topics": [
-      "Systems methods",
-      "Learning and evaluation"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "A joint development session examines how metaphors frame problems and how alternative metaphors can expose different possibilities.",
-    "use": "Surface a metaphor that is shaping a team's understanding of a problem.",
-    "type": "talk description",
-    "id": "public-archive-lib26-69299f345838e176",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "A practitioner or publisher account. Reported results have not been independently verified; consult the original context before applying the approach. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2021-04",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/metaphor-presented-scio-development-event",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we surface a metaphor that is shaping a team's understanding of a problem?"
-    ]
-  },
-  {
-    "author": [
-      "Benjamin Taylor"
-    ],
-    "title": "The four quadrants of thinking threats",
-    "topics": [
-      "Systems methods",
-      "Power and participation"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "The author proposes four thinking threats as a way to examine risks in claims to see or know more through systems thinking.",
-    "use": "Challenge the certainty and responsibility attached to a systems account.",
-    "type": "talk description",
-    "id": "public-archive-lib26-e2e580dd0f49865a",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "A practitioner or publisher account. Reported results have not been independently verified; consult the original context before applying the approach. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2021-01",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/four-quadrants-thinking-threats",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we challenge the certainty and responsibility attached to a systems account?"
-    ]
-  },
-  {
-    "author": [
-      "Doug Belshaw"
-    ],
-    "title": "Introducing OrgLens, a systems-based health check for organisations",
-    "topics": [
-      "Systems methods",
-      "Organisation design"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "The author describes a tool that compares several colleagues' accounts through VSM, feedback patterns, and boundary questions.",
-    "use": "Consider how separately gathered perspectives might reveal differences hidden in an organisation-wide average.",
-    "type": "talk description",
-    "id": "public-archive-www-systemspractice-org-resources-introducing-orglens-systems-based-health-check-organisations",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "The page describes the tool's claimed operation. Its software, privacy arrangements, AI behaviour, and diagnostic validity were not tested. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2026-10",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/introducing-orglens-systems-based-health-check-organisations",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we consider how separately gathered perspectives might reveal differences hidden in an organisation-wide average?"
-    ]
-  },
-  {
-    "author": [
       "Jon Elphick"
     ],
     "title": "Mind the Gap…. in Weltanschauung",
@@ -24281,41 +23913,6 @@
     "publicationState": "approved-public-link",
     "questions": [
       "How can we examine how conflicting purposes and railway governance affect an infrastructure problem?"
-    ]
-  },
-  {
-    "author": [
-      "Roelien Goede"
-    ],
-    "title": "Reporting of a CSH Project",
-    "topics": [
-      "Power and participation",
-      "Learning and evaluation"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "A talk description addresses how to report a Critical Systems Heuristics study while representing minority and majority perspectives.",
-    "use": "Plan how an inquiry will document whose views were heard and how its process shaped the account.",
-    "type": "talk description",
-    "id": "public-archive-www-systemspractice-org-resources-reporting-csh-project",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "The public description was read. The recording and presentation were not reviewed; SCiO marks the resource 'Contact the Author'. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2026-09",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/reporting-csh-project",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we plan how an inquiry will document whose views were heard and how its process shaped the account?"
     ]
   },
   {
@@ -24422,41 +24019,6 @@
     "publicationState": "approved-public-link",
     "questions": [
       "How can we explore what an organisation must learn to adapt a service while remaining answerable to its outcomes?"
-    ]
-  },
-  {
-    "author": [
-      "Martin Günther"
-    ],
-    "title": "From Complexity Theory to Interaction Design: Designing for Emergence with Liberating Structures",
-    "topics": [
-      "Power and participation",
-      "Systems methods"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "A workshop examines Liberating Structures as choices about constraints, participation, and collective sense-making.",
-    "use": "Discuss how a meeting's interaction design changes who can contribute and what can emerge.",
-    "type": "talk description",
-    "id": "public-archive-www-systemspractice-org-resources-complexity-theory-interaction-design-designing-emergence-liberating-structures",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "A public workshop description was read; the attached material and workshop outcomes were not assessed. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2026-09",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/complexity-theory-interaction-design-designing-emergence-liberating-structures",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we discuss how a meeting's interaction design changes who can contribute and what can emerge?"
     ]
   },
   {
@@ -24889,41 +24451,6 @@
     "author": [
       "Anne Gambles"
     ],
-    "title": "Cross-institutional Community of Practice of Communities of Practice (CoP of CoPs)",
-    "topics": [
-      "Learning and evaluation",
-      "Transformation capability"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "A public session account considers how a systems-practice community at The Open University might extend learning across institutional boundaries.",
-    "use": "Examine how an existing community could share learning without requiring a single organisation to own it.",
-    "type": "talk description",
-    "id": "public-archive-www-systemspractice-org-resources-cross-institutional-community-practice-communities-practice-cop-cops",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "The public source description was read. Claims, recordings, slides, and any effectiveness conclusions were not independently reviewed. Reuse terms for attached material must be checked with SCiO and the author. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2026-05",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/cross-institutional-community-practice-communities-practice-cop-cops",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we examine how an existing community could share learning without requiring a single organisation to own it?"
-    ]
-  },
-  {
-    "author": [
-      "Anne Gambles"
-    ],
     "title": "Thinking Differently Together: A Long-Lived Systemic Inquiry into Growing Colleagues’ Systems Thinking in Practice at The Open University",
     "topics": [
       "Learning and evaluation",
@@ -24953,78 +24480,6 @@
     "publicationState": "approved-public-link",
     "questions": [
       "How can we consider how a learning community could investigate its purpose, outcomes, and development through its own practice?"
-    ]
-  },
-  {
-    "author": [
-      "Simon MacCormac",
-      "John Rogers"
-    ],
-    "title": "Getting into the Mess",
-    "topics": [
-      "Systems inquiry",
-      "Method choice"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "The speakers examine the tension between apprentices demonstrating formal methods and adapting to contested, constrained work situations.",
-    "use": "Discuss what a beginner needs to preserve when adapting a method, and what support makes that judgement possible.",
-    "type": "talk description",
-    "id": "public-archive-www-systemspractice-org-resources-getting-mess",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "The public source description was read. Claims, recordings, slides, and any effectiveness conclusions were not independently reviewed. Reuse terms for attached material must be checked with SCiO and the author. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2026-09",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/getting-mess",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we discuss what a beginner needs to preserve when adapting a method, and what support makes that judgement possible?"
-    ]
-  },
-  {
-    "author": [
-      "Timo Hämäläinen",
-      "Janne J. Korhonen"
-    ],
-    "title": "Complexity Governance: Structural and Cognitive Underpinnings of Adaptive Institutions",
-    "topics": [
-      "Governance",
-      "Systems leadership"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "A talk proposes using requisite variety to examine the gap between institutional capabilities and the complexity of what they face.",
-    "use": "Compare governance capacity with the diversity and uncertainty of the work to be governed.",
-    "type": "talk description",
-    "id": "public-archive-www-systemspractice-org-resources-complexity-governance-structural-and-cognitive-underpinnings-adaptive-institutions",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "The public source description was read. Claims, recordings, slides, and any effectiveness conclusions were not independently reviewed. Reuse terms for attached material must be checked with SCiO and the author. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2025-09",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/complexity-governance-structural-and-cognitive-underpinnings-adaptive-institutions",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we compare governance capacity with the diversity and uncertainty of the work to be governed?"
     ]
   },
   {
@@ -25060,77 +24515,6 @@
     "publicationState": "approved-public-link",
     "questions": [
       "How can we use the interpretation to examine how a safety inquiry handles purpose, power, knowledge, and legitimacy?"
-    ]
-  },
-  {
-    "author": [
-      "Simon MacCormac",
-      "Ken Carroll"
-    ],
-    "title": "Complexity and Collaboration - workshop at SysPrac25",
-    "topics": [
-      "Systems inquiry",
-      "Power and participation"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "A workshop description addresses when collaborative inquiry is needed, its enabling conditions, direction, and communication.",
-    "use": "Discuss what participants need to agree before beginning an inquiry across organisational boundaries.",
-    "type": "talk description",
-    "id": "public-archive-www-systemspractice-org-resources-complexity-and-collaboration-workshop-sysprac25",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "The public source description was read. Claims, recordings, slides, and any effectiveness conclusions were not independently reviewed. Reuse terms for attached material must be checked with SCiO and the author. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2025-09",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/complexity-and-collaboration-workshop-sysprac25",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we discuss what participants need to agree before beginning an inquiry across organisational boundaries?"
-    ]
-  },
-  {
-    "author": [
-      "Steve Whitla"
-    ],
-    "title": "Systems, purpose and the pursuit of shared meaning",
-    "topics": [
-      "Systems inquiry",
-      "Service design"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "The speaker questions how diagrams and words convey meaning to people outside the inquiry that produced them.",
-    "use": "Test whether a representation communicates the same understanding to different people affected by a change.",
-    "type": "talk description",
-    "id": "public-archive-www-systemspractice-org-resources-systems-purpose-and-pursuit-shared-meaning",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "The public source description was read. Claims, recordings, slides, and any effectiveness conclusions were not independently reviewed. Reuse terms for attached material must be checked with SCiO and the author. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2026-09",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/systems-purpose-and-pursuit-shared-meaning",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we test whether a representation communicates the same understanding to different people affected by a change?"
     ]
   },
   {
@@ -25201,111 +24585,6 @@
     "publicationState": "approved-public-link",
     "questions": [
       "How can we explore whether governance measures isolated outputs or the relationships needed to maintain future capability?"
-    ]
-  },
-  {
-    "author": [
-      "Sacha Girling"
-    ],
-    "title": "Square Pegs, Round Holes, and Rich Pictures: Following the Situation Rather than the Method",
-    "topics": [
-      "Method choice",
-      "Systems inquiry"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "An apprentice reflects on beginning with a team's rich picture and choosing further methods as understanding of the situation develops.",
-    "use": "Discuss how the next method choice follows from an inquiry rather than from a requirement to demonstrate a technique.",
-    "type": "talk description",
-    "id": "public-archive-www-systemspractice-org-resources-square-pegs-round-holes-and-rich-pictures-following-situation-rather-method",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "The public source description was read. Claims, recordings, slides, and any effectiveness conclusions were not independently reviewed. Reuse terms for attached material must be checked with SCiO and the author. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2026-09",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/square-pegs-round-holes-and-rich-pictures-following-situation-rather-method",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we discuss how the next method choice follows from an inquiry rather than from a requirement to demonstrate a technique?"
-    ]
-  },
-  {
-    "author": [
-      "Steve Whitla"
-    ],
-    "title": "Creating shared meaning for systemic change",
-    "topics": [
-      "Systems inquiry",
-      "Learning and evaluation"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "A talk examines differences in organisational language and asks how models can become meaningful to the people affected by them.",
-    "use": "Review a change diagram with its intended audience, looking for assumptions that its authors take for granted.",
-    "type": "talk description",
-    "id": "public-archive-www-systemspractice-org-resources-creating-shared-meaning-systemic-change",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "The public source description was read. Claims, recordings, slides, and any effectiveness conclusions were not independently reviewed. Reuse terms for attached material must be checked with SCiO and the author. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2020-09",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/creating-shared-meaning-systemic-change",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we review a change diagram with its intended audience, looking for assumptions that its authors take for granted?"
-    ]
-  },
-  {
-    "author": [
-      "Steve Whitla"
-    ],
-    "title": "Making more meaningful models: A hands-on guide",
-    "topics": [
-      "Systems inquiry",
-      "Service design"
-    ],
-    "relationships": [],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "summary": "A practical workshop description treats a model's meaning to other people as a condition of its usefulness.",
-    "use": "Improve a systems representation or a design brief by testing whether another reader can use it.",
-    "type": "talk description",
-    "id": "public-archive-www-systemspractice-org-resources-making-more-meaningful-models-hands-guide",
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "limits": "The public source description was read. Claims, recordings, slides, and any effectiveness conclusions were not independently reviewed. Reuse terms for attached material must be checked with SCiO and the author. The public written description was inspected; the recording, slides, and underlying evidence were not reviewed.",
-    "published": "2017-10",
-    "verified": "2026-12-01",
-    "access": "Public resource page; follow link. Third-party attachments retain their own access and reuse terms.",
-    "url": "https://www.systemspractice.org/resources/making-more-meaningful-models-hands-guide",
-    "organisation": "SCiO – Systems and Complexity in Organisation",
-    "added": "2026-12-01",
-    "publicationState": "approved-public-link",
-    "questions": [
-      "How can we improve a systems representation or a design brief by testing whether another reader can use it?"
     ]
   },
   {
@@ -39301,42 +38580,6 @@
     "relationships": []
   },
   {
-    "id": "syscoi-followon-weir-relationships",
-    "title": "Systems Leadership: it’s all about relationships",
-    "url": "https://systemsleadership.wordpress.com/2024/04/17/systems-leadership-its-all-about-relationships/",
-    "author": [
-      "bweir2013"
-    ],
-    "organisation": "Systems Leadership blog",
-    "published": "2024-04-17",
-    "type": "argument",
-    "summary": "Describes purposeful networking, weak ties, and brokering relationships across different social spheres, including people outside familiar networks.",
-    "use": "Review whose relationships a partnership relies on and whose voices its networks miss.",
-    "limits": "Personal practitioner argument, not a validated relationship or leadership measure. The displayed author is the account 'bweir2013'; the full name was not independently established.",
-    "topics": [
-      "Systems leadership",
-      "Relationships",
-      "Partnerships"
-    ],
-    "questions": [
-      "How can we review whose relationships a partnership relies on and whose voices its networks miss?"
-    ],
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "verified": "2026-12-02",
-    "added": "2026-12-02",
-    "access": "Public source; follow link. Third-party link-only. No reproduction permission inferred. Inspection scope: Title/byline and described abstract, opening argument, or overview.",
-    "publicationState": "approved-public-link",
-    "relationships": []
-  },
-  {
     "id": "syscoi-followon-fitzpatrick-pluralism",
     "title": "Methodological Pluralism in Practice: A systemic design approach for place-based sustainability transformations",
     "url": "https://systemic-design.org/contexts/vol2/v2003/",
@@ -41207,42 +40450,6 @@
     "verified": "2026-12-02",
     "added": "2026-12-02",
     "access": "Public original or publisher-hosted copy. Third-party link-only reuse; no reproduction permission inferred. Public web reader returned the article body; a fresh automated check was blocked. Access may vary. Automated HEAD check returned HTTP 403 on 2 December 2026; it did not confirm current access. The earlier public-body inspection is recorded separately.",
-    "publicationState": "approved-public-link",
-    "relationships": []
-  },
-  {
-    "id": "psta-history-warm-data",
-    "title": "Warm Data",
-    "url": "https://norabateson.wordpress.com/2017/05/28/warm-data/",
-    "author": [
-      "Nora Bateson"
-    ],
-    "organisation": "Nora Bateson / International Bateson Institute",
-    "published": "2017-05-28",
-    "type": "argument",
-    "summary": "Proposes a category of contextual and relational information for studying interdependencies that are lost when subjects are examined in isolation.",
-    "use": "Examine what a commissioning evidence set misses when it separates a person's life from relationships and context.",
-    "limits": "A conceptual argument. The author explicitly says this essay does not explain how to produce Warm Data or turn it into action; it is not a validated operational data method.",
-    "topics": [
-      "Relational evidence",
-      "Systems thinking",
-      "Context"
-    ],
-    "questions": [
-      "What is lost when evidence separates someone’s life from its relationships and context?"
-    ],
-    "audience": [
-      "Commissioners",
-      "Transformation practitioners",
-      "Public-service partners"
-    ],
-    "setting": [
-      "Public services",
-      "Cross-organisational work"
-    ],
-    "verified": "2026-12-02",
-    "added": "2026-12-02",
-    "access": "Public original or publisher-hosted copy. Third-party link-only reuse; no reproduction permission inferred.",
     "publicationState": "approved-public-link",
     "relationships": []
   },

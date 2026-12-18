@@ -7,6 +7,7 @@ import json
 import os
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from editorial_fit import check_source
 from urllib.parse import urlparse
 
 REQUIRED = ("topic", "source", "title", "summary", "href", "link_label", "reviewed_on")
@@ -35,6 +36,7 @@ def validate(items: list, label: str, fallback: bool = False) -> list[dict]:
         topic, link = item["topic"].casefold(), item["href"].casefold()
         if topic in topics or link in links:
             raise ValueError(f"{label}: items must have distinct topics and links")
+        check_source(item["title"], item["href"], item["summary"])
         parsed = urlparse(item["href"])
         if not ((parsed.scheme == "https" and parsed.netloc) or (item["href"].startswith("/") and not item["href"].startswith("//"))):
             raise ValueError(f"{label}: links must be HTTPS or root-relative")

@@ -12,6 +12,24 @@ For browser checks, install or use an existing Playwright runtime, set `PLAYWRIG
 
 Preview with `python -m http.server 8769 --bind 127.0.0.1 --directory deploy`, then visit `http://127.0.0.1:8769/community/practice/`. This is a local preview, not a deployment. Stop the server with Ctrl+C. Existing JavaScript tests can still be run with the repository's established Node commands.
 
+## Which sources to include
+
+Apply the public service decision and evidence test in [the publishing guide](NEWS_AND_SOCIAL_PUBLISHING.md#what-belongs-on-the-psta-site) to each source, including material found through another site, an archive import, or a reference list. Follow the argument or exercise far enough to establish what it contributes. Check the withdrawals register first. A website listing is evidence of what the listing says, not the contents of a recording.
+
+For a new resource or changed source URL, add an entry keyed by resource ID in `editorial/practice-reviews.json` in the same change. Use the exact source URL. Give two distinct descriptions of at least five words each. Use only public information. Example format:
+
+```json
+{
+  "example-repayments": {
+    "url": "https://example.org/housing-repayments/",
+    "service_decision": "Housing officers agreeing an affordable weekly payment with a tenant.",
+    "source_evidence": "The worked example shows how paying off arrears can displace current rent."
+  }
+}
+```
+
+Keep this review outside the public search data. Recheck any substantive revision. When withdrawing a source, inspect related records, collections, answers, and the home page before building. Check the generated search file, static routes, and sitemap after deployment.
+
 ## Public content contract
 
 `content/practice/resources.json` contains only approved public-link records. `scripts/practice_schema.py` rejects unknown fields, uncleared publication states, duplicate IDs and canonical URLs, unsafe URLs, and private filesystem paths. It validates before any catalogue data reaches HTML or the public search asset. All source-derived text is escaped in generated HTML; the browser search creates text nodes.

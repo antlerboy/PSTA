@@ -1,6 +1,35 @@
 # Publishing PSTA news, social posts, and newsletter items
 
-The repository now has one low-friction route for approved news. It is designed so David does not need to edit HTML, run a site generator, or understand Git.
+## What belongs on the PSTA site
+
+Identify the decision facing someone who commissions, runs, uses, or changes a public service. Find the passage, result, case, or worked exercise that helps them make it. Record both before publication. For a programme, event, consultation, or funding opportunity, name the people who can act and what the announcement enables them to do.
+
+For systems reading, use one of the following grounds.
+
+* The source examines a public service, public policy, or community setting and shows a specific consequence for people, practice, funding, or accountability.
+* The source gives a way of doing a specific part of transformation work. A commissioner, practitioner, or community partner could use it to make an identifiable choice. An example is deciding how to evaluate change when several agencies contribute.
+* An original analysis actually applies the ideas to a service problem. It explains the circumstances, works through a decision, and distinguishes the author's analysis from the source evidence.
+
+Try removing the introduction and the last paragraph. If the connection disappears, leave the item off the PSTA site. Questions appended for commissioners, a presenter's employer, a subject tag, and a general claim that the idea might transfer carry no weight. A talk description can support only what it actually describes. Hold uncertain candidates outside publication and distribution until there is evidence.
+
+### Examples from the December review
+
+* Keep the review of 46 guides. Funders can examine whether a proposed change method says how progress will be evaluated. Keep the disaster risk paper because it examines bushfire response and European aid across institutions.
+* Keep the emergency response account of warm data. It considers what an evacuation plan misses when it treats a neighbourhood as one population. Omit the introductory definition of warm data on its own.
+* Omit the paper about reflexive systems practice and engineering standards. The added questions about a commissioning brief supply the entire application. A worked redesign of a real brief would be a separate piece to assess.
+* Keep the exercise on a service backlog. Omit an isolated diagram key or a business coaching example that asks readers to imagine a transfer.
+
+Assess each destination separately. The Systems Community of Inquiry and The Necessary Tangle require a demonstrable contribution to systems thinking, cybernetics, or complexity. An item can pass both tests, either test, or neither. There is no quota. Apply the PSTA decision to news, the practice catalogue, homepage selections, RSS, and all PSTA promotion, including retries, archive recovery, and newsletter reuse.
+
+### How the check works
+
+The form asks for **Service decision** and **Source evidence**. Use a short sentence for each, at least five words. Use only public facts. The answers remain in the public repository, outside the published article and distribution copy. Direct submissions use the same headings with three leading hash signs in the issue body, or the fields `service_decision` and `source_evidence` in news front matter. Complete these for new and materially revised stories, including backdated ones. For changes to existing copy, recheck the original and retain the established distribution controls.
+
+The editor decides whether the evidence warrants inclusion. The form parser, news build, and webhook check for a recorded decision, reject obvious placeholders, and block known withdrawals. The practice build also checks catalogue links, relationships, and answer citations. The homepage checks both selections and fallbacks for withdrawn items. The programme cannot determine the truth of an editor's account.
+
+The December audit in `editorial/psta-withdrawals.json` records withdrawn public sources, aliases, reasons, and the earlier version for recovery. Never treat an exclusion as missing coverage. Match the underlying work, including alternative publishers, PDFs, and shortened links. Do not resubmit the same source under another title. If an exclusion is reconsidered, make an explicit editorial decision and update the register in the same reviewed change. Do not replace the dated baseline in `editorial/psta-baseline.json`. It holds SHA-256 fingerprints of the retained news copy and resource identities. New practice links use the separate reviews described in `docs/PRACTICE_LIBRARY.md`.
+
+After publication, check the live indexes, individual pages, RSS, and both generated queues. Check actual delivery separately. The live verification checks withdrawn routes, sitemap, news, catalogue, and feed. Run `python3 -m unittest discover -s tests -p test_editorial_fit.py` for the editorial checks.
 
 ## Publish one item
 
@@ -8,7 +37,7 @@ The repository now has one low-friction route for approved news. It is designed 
 2. Select **New issue**.
 3. Choose **Publish a PSTA news item**.
 4. Add the public headline, short summary, full story, publication date, and optional link.
-5. Tick the social channels and choose whether the item belongs in the newsletter queue.
+5. Complete Service decision and Source evidence, then tick the social channels and choose whether the item belongs in the newsletter queue.
 6. Submit the issue.
 
 The automation checks that the submitter has write access to the repository. It then:
@@ -30,7 +59,7 @@ The repository produces editorial queues. A queue entry is a request for distrib
 
 ### Cloud polling through the connected Buffer account
 
-The existing daily Buffer management task can read the repository through the GitHub connector and create posts through the authenticated Buffer connector. This route does not require an open browser, the user's computer, a new API key, or a separate paid automation service.
+The existing distribution task and daily Buffer management task can read the repository through the GitHub connector and create posts through the authenticated Buffer connector. This route does not require an open browser, the user's computer, a new API key, or a separate paid automation service.
 
 Read `editorial/social-queue.json` from `antlerboy/PSTA` on `main`. The GitHub `fetch_file` operation returns the JSON in `structuredContent.content`. The file is also available at:
 

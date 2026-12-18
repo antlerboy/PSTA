@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
+from editorial_fit import check_news
 from typing import Dict, Iterable, List
 from urllib.parse import quote
 
@@ -134,6 +135,7 @@ def load_items(source_dir: Path) -> List[NewsItem]:
         meta, body = parse_front_matter(path)
         if meta.get("draft", "false").lower() in {"true", "yes", "1"}:
             continue
+        check_news(path, meta, body)
         title = meta.get("title", "").strip()
         published = meta.get("date", "").strip()
         summary = meta.get("summary", "").strip()

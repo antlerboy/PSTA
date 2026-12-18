@@ -18,6 +18,8 @@ Resolve each instruction, or store its exact scope, reason it remains unfinished
 
 Keep the public positioning grounded in the PSTA's core thinking and documents: capability building for people trying to achieve better outcomes in complex systems – commissioning, leading, and systems change for citizens and communities. Use ‘bespoke’ for tailored organisational programmes, preserving established URLs.
 
+Apply the [public service editorial test](docs/NEWS_AND_SOCIAL_PUBLISHING.md#what-belongs-on-the-psta-site) to news, the practice library, and distribution. Record the service decision and its source evidence. Check [previous withdrawals](editorial/psta-withdrawals.json) before any import or catch-up.
+
 Use the **Publish a PSTA news item** issue form for approved news. A permitted submission creates the website item, updates RSS, refreshes the social and newsletter queues, and invokes the optional Buffer/newsletter webhook.
 
 Detailed instructions:

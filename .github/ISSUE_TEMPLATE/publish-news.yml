@@ -28,6 +28,26 @@ body:
       description: Use plain Markdown. Write for the public, not as an internal note.
     validations:
       required: true
+  - type: markdown
+    attributes:
+      value: |
+        Check each destination separately. For a systems item, identify a real public service setting and decision, or a worked method for changing a service. Leave it out if the connection depends on a question you have added. These answers are public in GitHub. They stay out of the article, RSS, and social copy.
+  - type: input
+    id: service_decision
+    attributes:
+      label: Service decision
+      description: Who can do what differently, for whom? For an announcement, name the opportunity and who can act. Use at least five words.
+      placeholder: Council housing teams deciding what repayment a tenant can sustain.
+    validations:
+      required: true
+  - type: input
+    id: source_evidence
+    attributes:
+      label: Source evidence
+      description: Identify the section, case, finding, or exercise that supports this decision. Use at least five words. An audience label is insufficient.
+      placeholder: The worked example traces how an arrears payment can displace current rent.
+    validations:
+      required: true
   - type: input
     id: primary_link
     attributes:

@@ -1,0 +1,160 @@
+{
+  "reviewed": "2026-12-18",
+  "source_commit": "b2343f025a3800c9d5bb9dea7b624d9e9b1de04f",
+  "scope": {
+    "news": 60,
+    "practice": 1165,
+    "prevention": 16,
+    "questions": 100,
+    "collections": 9
+  },
+  "withdrawn_news": [
+    {
+      "slug": "who-defines-the-system-a-paper-on-reflexive-systems-practice",
+      "title": "Who defines the system? A paper on reflexive systems practice",
+      "source_title": "Restricted versus general complexity: epistemological foundations for reflexive systems practice",
+      "url": "https://doi.org/10.1108/K-02-2026-0394",
+      "aliases": [
+        "https://www.emerald.com/k/article/55/13/127/1385962/Restricted-versus-general-complexity",
+        "https://www.emerald.com/k/article-pdf/55/13/127/11734387/k-02-2026-0394en.pdf",
+        "https://stream.syscoi.com/2026/12/14/restricted-versus-general-complexity-leal-ascencio-2026/",
+        "https://www.sciencedirect.com/org/science/article/pii/S0368492X2600071X"
+      ],
+      "reason": "The worked example is systems engineering. Questions added about a commissioning brief supply the only service application."
+    }
+  ],
+  "withdrawn_resources": [
+    {
+      "id": "systems-complexity-cybernetics",
+      "title": "What the hell is systems | complexity | cybernetics anyway?",
+      "url": "https://chosen-path.org/2022/06/13/what-the-hell-is-systems-complexity-cybernetics-anyway/",
+      "reason": "The introduction explains complexity and observer perspectives. The hosting event supplies the health connection."
+    },
+    {
+      "id": "systems-leadership-scio-talk",
+      "title": "Systems leadership, change, theory, and practice – 2022 SCiO session",
+      "url": "https://www.systemspractice.org/resources/systems-leadership-change-theory-and-practice",
+      "reason": "The listing points to a talk and two essays. Its description gives no service decision or method to use in a change project."
+    },
+    {
+      "id": "case-entrepreneurs-vsm",
+      "title": "Coaching entrepreneurs using VSM and systems patterns",
+      "url": "https://systemspractice.org/resources/coaching-entrepreneurs-using-vsm-and-systems-patterns",
+      "reason": "Coaching business founders on company growth. The catalogue only suggests considering transfer."
+    },
+    {
+      "id": "public-archive-lib26-7226bda527a8de25",
+      "title": "Drawing systems; a primer",
+      "url": "https://antlerboy.com/library/files/reference/drawing-systems-primer.pdf",
+      "reason": "Diagram notation illustrated by anxiety and mistakes at work. No service application in the entry."
+    },
+    {
+      "id": "public-archive-lib26-e13ca61704da5f24",
+      "title": "Systems archetypes; a primer",
+      "url": "https://antlerboy.com/library/files/reference/systems-archetypes-primer.pdf",
+      "reason": "A glossary of feedback patterns and everyday analogies. No worked service change."
+    },
+    {
+      "id": "public-archive-lib26-ecf9ec845ae3e6a1",
+      "title": "Why you need spoopy consulting and how to do it",
+      "url": "https://chosen-path.org/2020/08/28/why-you-need-spoopy-consulting-and-how-to-do-it/",
+      "reason": "Introduces a consulting collective and its post-crisis work. No application to changing a service."
+    },
+    {
+      "id": "public-archive-lib26-c64e37093c633700",
+      "title": "Systemic consulting: rethinking the consultant’s role",
+      "url": "https://www.systemspractice.org/resources/systemic-consulting-rethinking-consultants-role-workshop-sysprac25",
+      "reason": "A workshop description on the consultant’s stance. A reference to public sector clients gives no example of a change decision."
+    },
+    {
+      "id": "public-archive-lib26-69299f345838e176",
+      "title": "Metaphor",
+      "url": "https://www.systemspractice.org/resources/metaphor-presented-scio-development-event",
+      "reason": "Framing problems through metaphor. The session description provides no applied change case."
+    },
+    {
+      "id": "public-archive-lib26-e2e580dd0f49865a",
+      "title": "The four quadrants of thinking threats",
+      "url": "https://www.systemspractice.org/resources/four-quadrants-thinking-threats",
+      "reason": "Examines the risks of claims made for systems thinking. The speaker’s public service background was the only link."
+    },
+    {
+      "id": "public-archive-www-systemspractice-org-resources-introducing-orglens-systems-based-health-check-organisations",
+      "title": "Introducing OrgLens, a systems-based health check for organisations",
+      "url": "https://www.systemspractice.org/resources/introducing-orglens-systems-based-health-check-organisations",
+      "reason": "A general organisational diagnostic. Neither the listing nor its catalogue entry shows it informing a service change."
+    },
+    {
+      "id": "public-archive-www-systemspractice-org-resources-reporting-csh-project",
+      "title": "Reporting of a CSH Project",
+      "url": "https://www.systemspractice.org/resources/reporting-csh-project",
+      "reason": "Reporting a boundary critique study. No named service problem or concrete transformation decision in the available description."
+    },
+    {
+      "id": "public-archive-www-systemspractice-org-resources-complexity-theory-interaction-design-designing-emergence-liberating-structures",
+      "title": "From Complexity Theory to Interaction Design: Designing for Emergence with Liberating Structures",
+      "url": "https://www.systemspractice.org/resources/complexity-theory-interaction-design-designing-emergence-liberating-structures",
+      "reason": "Workshop on interaction design. No stated change in a service or in how a public decision is made."
+    },
+    {
+      "id": "public-archive-www-systemspractice-org-resources-cross-institutional-community-practice-communities-practice-cop-cops",
+      "title": "Cross-institutional Community of Practice of Communities of Practice (CoP of CoPs)",
+      "url": "https://www.systemspractice.org/resources/cross-institutional-community-practice-communities-practice-cop-cops",
+      "reason": "Proposal for networking systems practice groups. The description stops at extending the network."
+    },
+    {
+      "id": "public-archive-www-systemspractice-org-resources-getting-mess",
+      "title": "Getting into the Mess",
+      "url": "https://www.systemspractice.org/resources/getting-mess",
+      "reason": "Discusses using methods while meeting apprenticeship requirements. No specific service intervention in the listing."
+    },
+    {
+      "id": "public-archive-www-systemspractice-org-resources-complexity-governance-structural-and-cognitive-underpinnings-adaptive-institutions",
+      "title": "Complexity Governance: Structural and Cognitive Underpinnings of Adaptive Institutions",
+      "url": "https://www.systemspractice.org/resources/complexity-governance-structural-and-cognitive-underpinnings-adaptive-institutions",
+      "reason": "General theory about institutional complexity. Listing governments among institutions supplies no worked governance decision."
+    },
+    {
+      "id": "public-archive-www-systemspractice-org-resources-complexity-and-collaboration-workshop-sysprac25",
+      "title": "Complexity and Collaboration - workshop at SysPrac25",
+      "url": "https://www.systemspractice.org/resources/complexity-and-collaboration-workshop-sysprac25",
+      "reason": "Workshop prospectus on conducting collaborative enquiry. No applied service decision or demonstrated change process."
+    },
+    {
+      "id": "public-archive-www-systemspractice-org-resources-systems-purpose-and-pursuit-shared-meaning",
+      "title": "Systems, purpose and the pursuit of shared meaning",
+      "url": "https://www.systemspractice.org/resources/systems-purpose-and-pursuit-shared-meaning",
+      "reason": "General communication of systems diagrams. No specific service application."
+    },
+    {
+      "id": "public-archive-www-systemspractice-org-resources-square-pegs-round-holes-and-rich-pictures-following-situation-rather-method",
+      "title": "Square Pegs, Round Holes, and Rich Pictures: Following the Situation Rather than the Method",
+      "url": "https://www.systemspractice.org/resources/square-pegs-round-holes-and-rich-pictures-following-situation-rather-method",
+      "reason": "Reflection on choosing systems methods during an apprenticeship. The workplace problem remains unspecified."
+    },
+    {
+      "id": "public-archive-www-systemspractice-org-resources-creating-shared-meaning-systemic-change",
+      "title": "Creating shared meaning for systemic change",
+      "url": "https://www.systemspractice.org/resources/creating-shared-meaning-systemic-change",
+      "reason": "Questions about shared language and modelling. No example of changing a service decision or a worked procedure."
+    },
+    {
+      "id": "public-archive-www-systemspractice-org-resources-making-more-meaningful-models-hands-guide",
+      "title": "Making more meaningful models: A hands-on guide",
+      "url": "https://www.systemspractice.org/resources/making-more-meaningful-models-hands-guide",
+      "reason": "Visual representation and communicating models. The description offers no service redesign example."
+    },
+    {
+      "id": "syscoi-followon-weir-relationships",
+      "title": "Systems Leadership: it’s all about relationships",
+      "url": "https://systemsleadership.wordpress.com/2024/04/17/systems-leadership-its-all-about-relationships/",
+      "reason": "Networking and weak ties, illustrated through personal contacts. No service or transformation decision evidenced."
+    },
+    {
+      "id": "psta-history-warm-data",
+      "title": "Warm Data",
+      "url": "https://norabateson.wordpress.com/2017/05/28/warm-data/",
+      "reason": "The introductory essay defines a type of information. The later essay on emergency response shows the practical application."
+    }
+  ]
+}

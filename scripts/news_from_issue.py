@@ -8,6 +8,7 @@ import re
 import sys
 from datetime import date
 from pathlib import Path
+from editorial_fit import check_news
 from typing import Dict
 
 
@@ -78,8 +79,13 @@ def main() -> None:
     target = Path("content/news") / f"{publication_date}-{slug}.md"
     if target.exists():
         target = Path("content/news") / f"{publication_date}-{slug}-{issue.get('number', 'item')}.md"
-    target.parent.mkdir(parents=True, exist_ok=True)
 
+    review = {
+        "service_decision": field(fields, "Service decision"),
+        "source_evidence": field(fields, "Source evidence"),
+    }
+    check_news(target, dict(review, title=title, summary=summary,
+                             primary_link=primary_link, social=social), story)
     front_matter = [
         "---",
         f"title: {yaml_quote(title)}",
@@ -91,9 +97,11 @@ def main() -> None:
         f"newsletter: {newsletter}",
         "draft: false",
     ]
+    front_matter.extend(f"{key}: {yaml_quote(value)}" for key, value in review.items())
     if primary_link and primary_link.lower() not in {"_no response_", "none", "n/a"}:
         front_matter.append(f"primary_link: {yaml_quote(primary_link)}")
     front_matter.extend(["---", "", story.strip(), ""])
+    target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text("\n".join(front_matter), encoding="utf-8")
     Path("/tmp/psta-news-path.txt").write_text(str(target), encoding="utf-8")
     print(target)
