@@ -11,8 +11,8 @@ SOURCE = Path(__file__).resolve().parents[1] / 'content' / 'prevention'
 RQ = 'https://redquadrant.com/prevention/'
 TITLE = 'Prevention and early intervention in local public services'
 DOWNLOAD = '/assets/prevention/'
-PREFIX = '2026-12-12 The Public Service Transformation Academy prevention and early intervention '
-SUFFIX = ' v0.03 BT'
+PREFIX = '2026-12-18 The Public Service Transformation Academy prevention and early intervention '
+SUFFIX = ' v0.04 BT'
 GROUP_INTRO = {
     'start': 'Choose a harm, an opportunity to act, and the partners with the power to change it.',
     'methods': 'Practical ways to study demand, share decisions, and learn where a service loses sight of a resident.',
@@ -67,7 +67,7 @@ def render(root, page, records):
             raise FileNotFoundError(filename)
         download_links.append('<a href="'+DOWNLOAD+quote(filename)+'" download="'+escape(filename,quote=True)+'">'+escape(label)+'</a>')
     header = (
-        '<header class="practice-intro"><p class="practice-kicker">The Public Service Transformation Academy · Updated 17 December 2026</p>'
+        '<header class="practice-intro"><p class="practice-kicker">The Public Service Transformation Academy · Updated 18 December 2026</p>'
         '<h1>' + TITLE + '</h1><p>Where could earlier action make a difference to people in your place? '
         'Find the evidence for a decision, a method to try with colleagues, and a way to tell whether it worked.</p>'
         '<p>We surveyed research reviews, evaluations, audit reports, government guidance, and accounts of local practice. '
@@ -78,6 +78,7 @@ def render(root, page, records):
     )
     entry = '<section><h2>Start with the decision you face</h2><div class="guide-routes">'
     for slug,label,detail in [
+        ('circles-of-customer-need','Why couldn’t someone take up an offer?','Revisit the Chorley housing case and try the Circles of Customer Need worksheet.'),
         ('total-place','What could a Total Place Prevention Budget change?','Try a 45-minute exercise about a job offer, a home care visit, and who could pay to make both possible.'),
         ('preventative-del','What does PDEL mean for us?','Check the Treasury commitment, local discretion, and what changes for residents.'),
         ('first-month','We need to choose where to start','Compare pressures and find an earlier decision someone can change.'),
@@ -86,7 +87,7 @@ def render(root, page, records):
         ('reach-and-displacement','We need to know who benefited','Check access, outcomes, and work carried by residents, carers, and community organisations.')]:
         entry+='<article><h3>'+link(ROOT+slug+'/',label)+'</h3><p>'+escape(detail)+'</p></article>'
     entry+='</div></section>'
-    downloads='<section id="downloads"><h2>Take it into a meeting</h2><p>The complete guide has a linked contents page and sources for each chapter. The separate field workbook has six editable sheets and a worked example. Use it to record a choice, the evidence behind it, who will act, and when the decision comes back for review.</p><div class="practice-actions">'+' '.join(download_links)+'</div></section>'
+    downloads='<section id="downloads"><h2>Take it into a meeting</h2><p>The complete guide has a linked contents page and sources for each chapter. The separate field workbook has seven editable sheets, including a Circles of Customer Need exercise. Use it to record a choice, the evidence behind it, who will act, and when the decision comes back for review.</p><div class="practice-actions">'+' '.join(download_links)+'</div></section>'
     contents=''
     for (section,name),members in groups.items():
         contents+='<section id="'+section+'"><h2>'+escape(name)+'</h2><p>'+escape(GROUP_INTRO[section])+'</p><ul class="guide-chapters">'+''.join('<li>'+link(route(r),r['title'])+'</li>' for r in members)+'</ul></section>'
@@ -142,6 +143,7 @@ def render(root, page, records):
 </ul>
 <p>For example, a partnership might ask the provider to check capacity today and the council’s contract manager to confirm by Friday whether the earlier visit can be agreed. The first check with the person is on Monday. At six weeks, find out whether the arrangement held, whether anyone else waited longer, and whether staff can make the same decision again.</p>
 <h2>Use it in your own place</h2>
+<p>Try <a href="/prevention/circles-of-customer-need/">Circles of Customer Need</a> with two people offered the same visit. What does each want to be able to do? If a relative changes shifts to make the visit work, cost the option where they can’t. Ask who could change the contract if the same obstacle recurs.</p>
 <p>Use the <a href="/prevention/#downloads">free practice guide and editable field workbook</a> or read <a href="/prevention/financial-case/">how to assess the financial case</a>. For a decision involving several budgets, <a href="https://redquadrant.com/total-place/">RedQuadrant and the Public Service Transformation Academy offer two working sessions, costed options, and a six-week review</a>.</p>
 </article>"""
     guide_page(ROOT+'total-place/', 'What could a Total Place Prevention Budget change?', crumbs+total_place, 'A 45-minute exercise to test how different funding and decision-making powers could affect a local service, the people who use it, and others who rely on it.')

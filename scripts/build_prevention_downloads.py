@@ -22,13 +22,13 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.shared import Cm, Mm, Pt, RGBColor
 
 PUBLISHER = 'The Public Service Transformation Academy'
-FIELDNAME = f'2026-12-12 {PUBLISHER} prevention and early intervention field workbook v0.03 BT.docx'
-GUIDENAME = f'2026-12-12 {PUBLISHER} prevention and early intervention practice guide v0.03 BT.pdf'
+FIELDNAME = f'2026-12-18 {PUBLISHER} prevention and early intervention field workbook v0.04 BT.docx'
+GUIDENAME = f'2026-12-18 {PUBLISHER} prevention and early intervention practice guide v0.04 BT.pdf'
 INK = '10111A'
 BLUE = '0D19A4'
 MUTED = '494D5B'
 WASH = 'F3F6FF'
-DATE = '12 December 2026'
+DATE = '18 December 2026'
 
 
 def tag(element, **attributes):
@@ -261,6 +261,21 @@ SHEETS = [
 ]
 
 
+SHEETS.insert(2, {
+    'title':'Circles of Customer Need',
+    'lead':'Compare two requests filed under the same heading. Ask each person what they wanted to make possible. Check any connection you think you see.',
+    'example':'In Chorley, a resident welcomed new heating. A grant for larger works left her a shortfall, and she wanted to avoid moving out. Damp remained. Would a different way of doing the work have helped? We don’t know.',
+    'fields':[
+        ('Request and purpose','What did each person ask for? What did they want to keep or change?','A …   B …   What did we assume?'),
+        ('Connections','What else mattered to them? Which links have they ruled out?','A …   B …   What remains uncertain?'),
+        ('Purpose of the offer','What can the provider do? On what terms would that help here?','Offer …   condition …   missing option …'),
+        ('Who carries the work?','What did people choose? What still needs attention?','Result …   unpaid work …   check back on …'),
+        ('Change for the next person','What could the team, provider, or commissioner change if this recurs?','Decision …   owner …   date …   tell residents how …')
+    ],
+    'closing':'Did our last successful referral conceal a gap? Compare what happened with the original requests. See the guide for Jane Searles’s work with Chorley and the account by Searles and Bob Snowdon.'
+})
+
+
 def build_workbook(out_dir):
     doc=make_doc('Prevention and early intervention field workbook','Prevention field workbook')
     doc.add_paragraph('Prevention and early intervention', 'Title')
@@ -274,7 +289,7 @@ def build_workbook(out_dir):
     ],1)
     doc.add_heading('Using the sheets',2)
     doc.add_paragraph('Work through the sheets in order, or go straight to the decision you face. Type in the answer column or print a page for discussion. Duplicate sheets for different options, groups, or partner organisations. In each answer, distinguish what someone observed from what you infer.')
-    doc.add_paragraph('The school-leaving illustrations are fictional. Add anonymised patterns and decisions to your shared working copy. Keep names, individual case histories, and sensitive records in the appropriate local system.')
+    doc.add_paragraph('The school-leaving illustrations are fictional. The Chorley case is drawn from the LGA’s 2011 account. Add anonymised patterns and decisions to your shared working copy. Keep names, individual case histories, and sensitive records in the appropriate local system.')
     doc.add_paragraph('UK public-service practice. Responsibilities, entitlements, and funding arrangements vary by nation and locality. Identify the body with authority for the particular decision.','Detail line')
     for n,s in enumerate(SHEETS,2):
         heading_page(doc,s['title'])

@@ -7,9 +7,9 @@
       "The Public Service Transformation Academy"
     ],
     "organisation": "The Public Service Transformation Academy",
-    "published": "Updated 12 December 2026",
+    "published": "Updated 18 December 2026",
     "type": "reading guide",
-    "summary": "Decision guides, evaluated interventions, public case accounts, a downloadable practice guide, and an editable workbook for councils and their partners.",
+    "summary": "Find evidence for a local decision and test it with residents. Includes the Chorley Circles of Customer Need case, a practice guide, and an editable workbook.",
     "use": "Use it to select a local prevention question and decide what to test, who can act, and what would count as a result.",
     "limits": "UK scope, with many England-specific sources. Check jurisdiction, implementation conditions, and the strength of the evidence for each decision.",
     "topics": [
@@ -29,8 +29,44 @@
       "Local government",
       "Cross-organisational work"
     ],
-    "verified": "2026-12-12",
+    "verified": "2026-12-18",
     "added": "2026-12-04",
+    "access": "Free public resource. The original publisher sets reuse terms.",
+    "publicationState": "approved-public-link",
+    "relationships": []
+  },
+  {
+    "id": "prevention-circles-of-customer-need",
+    "title": "Circles of Customer Need – what would make the offer work?",
+    "url": "https://www.publicservicetransformation.org/prevention/circles-of-customer-need/",
+    "author": [
+      "The Public Service Transformation Academy"
+    ],
+    "organisation": "The Public Service Transformation Academy",
+    "published": "18 December 2026",
+    "type": "reading guide",
+    "summary": "A housing grant, a heating installation, and damp that persisted. Use Jane Searles’s work with Chorley Council to examine why an offer may only partly address what a resident wants.",
+    "use": "Compare two apparently similar requests. Identify the terms that made help possible or ruled it out, then decide which term to test changing.",
+    "limits": "A historical case and a practice exercise. The project’s contact cost estimates do not establish prevented illness or cash savings.",
+    "topics": [
+      "Prevention and early intervention",
+      "Place and neighbourhoods"
+    ],
+    "questions": [
+      "Where could earlier action prevent harm?",
+      "What evidence would support an investment decision?"
+    ],
+    "audience": [
+      "Commissioners",
+      "Local government and place partners",
+      "Practitioners"
+    ],
+    "setting": [
+      "Local government",
+      "Cross-organisational work"
+    ],
+    "verified": "2026-12-18",
+    "added": "2026-12-18",
     "access": "Free public resource. The original publisher sets reuse terms.",
     "publicationState": "approved-public-link",
     "relationships": []

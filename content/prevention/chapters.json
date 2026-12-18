@@ -124,6 +124,65 @@
         "url": "https://www.leadershipcentre.org.uk/wp-content/uploads/2016/06/Demand_Management_and_Behaviour_Change.pdf",
         "note": "Henry Kippin, Anna Randle, and Seth Thévoz, 2015. A practitioner manual from Collaborate and the Leadership Centre. Useful for considering action beyond an individual service."
       }
+    ],
+    "related": [
+      "circles-of-customer-need"
+    ]
+  },
+  {
+    "group": "Methods for working across services",
+    "section": "methods",
+    "slug": "circles-of-customer-need",
+    "title": "Circles of Customer Need – what would make the offer work?",
+    "opening": "If a resident can’t afford her share of the cost of a repair, would a larger grant solve the problem? In Chorley, the work would also have meant moving out of her home. She didn’t want to do that.",
+    "paragraphs": [
+      "She was pleased with the central heating she got through another scheme. She decided against more extensive work. The house was still damp. All three belong in the account of what happened. The caseworker had a view about which obstacle mattered more. Only the resident could say whether a different offer would have suited her.",
+      "Chorley Council, its partners, and residents explored connections between needs. Jane Searles and Bob Snowdon describe how staff could start anywhere in that pattern. Someone might ask about a bill, a repair, or neither. Workshops suggested that few people would approach a contact centre to report ‘fuel poverty’. That changed where to start looking. People already visiting homes could offer a conversation, and staff had a directory organised around related needs. The authors worried that what people had told them would shrink to an index entry. They included four examples against each need to keep some of the variety visible.",
+      "Try this with two recent requests that staff filed under the same heading. Write down what each person asked for before anyone translated it into a service. Agree with them what they wanted to be different. Deal promptly with a straightforward request. Ask before exploring anything else. Draw a line between two concerns only if the person recognises the connection. Keep your own guesses separate.",
+      "Beside the person’s purpose, write what the service can offer, on what terms, and what it expects to achieve. Ask what would have to be true for that offer to help here. For the housing team, could the work be done in stages while the resident stays at home? That’s a possibility to investigate. We don’t know whether it was feasible, or what she’d have chosen.",
+      "Record the condition that made the difference, including a refusal, a failed match, or an alternative the person devised. Check back on the problem they wanted solved and any harm still present. If similar cases recur, ask the commissioner to test a change to the specification. Who can authorise it? When will residents hear the answer? Check whether it works for the next household without special pleading."
+    ],
+    "sources": [
+      {
+        "title": "Chorley Council – collecting information on needs in the round",
+        "url": "https://www.local.gov.uk/sites/default/files/documents/find-out-more-information-51c.pdf",
+        "note": "LGA summary. For the case see Meeting the critical needs of older people, December 2011, project 19/58, p. 13, figure 1. The estimated contact savings tell us nothing about subsequent damp or illness."
+      },
+      {
+        "title": "Circles of Customer Need",
+        "url": "https://doi.org/10.1007/978-1-4614-1972-3_30",
+        "note": "Jane Searles and Bob Snowdon, Case Studies in Service Innovation, 2012, pp. 151–165. The chapter describes a pilot. Full text may require access."
+      }
+    ],
+    "related": [
+      "learning-from-chorley"
+    ]
+  },
+  {
+    "group": "Methods for working across services",
+    "section": "methods",
+    "slug": "learning-from-chorley",
+    "title": "Who can change what the directory offers?",
+    "opening": "A directory can get better at finding services and worse at telling a council what’s missing. What happens to the original request once the search succeeds?",
+    "paragraphs": [
+      "In 2014 Jane Searles developed the Chorley work in five short pieces under the heading Customer Centric Action on Need. She was imagining how a place might organise itself. Here’s our reading of them, with a question to test each idea locally.",
+      "The starting point. A budget cut can leave a task for someone else, at a different time and at greater cost. Take one withdrawn service. Who now does the work, and what happens where nobody can?",
+      "The design. Jane proposed that a guide to local help should grow out of what people actually manage to arrange together. Compare the last ten offers with the directory. Which ones depended on a condition, a person, or a piece of practical knowledge the entry leaves out?",
+      "The citizen. People may know what they want to preserve long before they know which service to ask for. Ask what they would leave alone. A quick answer can be exactly right. Giving a personal history shouldn’t be the price of getting it.",
+      "The community. The people doing most of the unpaid work may have the least time to influence the plan. Who has the power to decline a task the partnership has quietly counted on them to perform? Cost a version that doesn’t assume they’ll do it.",
+      "The providers. If several agencies can each report success while the same problem persists, who can alter the terms on which they work together? Give that person a decision date and agree how those affected can challenge the answer.",
+      "In a later Bristol exercise Jane suggested that practitioners compare anonymised accounts across organisations and use what they found to revise local plans. Try it with the offers people couldn’t take up. Keep personal details out of the directory. Change an entry where information was missing. If the service itself needs to change, take the pattern to whoever sets the terms and follow the decision back into practice."
+    ],
+    "sources": [
+      {
+        "title": "Searles and Snowdon on the Chorley pilot",
+        "url": "https://doi.org/10.1007/978-1-4614-1972-3_30",
+        "note": "The authors distinguish Aperia’s business process work, Circles of Need, from the council’s systems work with Jane. The five perspectives above draw on her July 2014 articles and her 2015 Bristol teaching. They are proposals, with new questions for teams to try."
+      }
+    ],
+    "related": [
+      "circles-of-customer-need",
+      "change-a-recurring-barrier"
     ]
   },
   {
@@ -160,6 +219,9 @@
         "url": "https://www.england.nhs.uk/improvement-hub/wp-content/uploads/sites/44/2017/11/Quality-Improvement-Theory-and-Practice-in-Healthcare.pdf",
         "note": "A summary of the five focusing steps in Theory of Constraints. Define the goal and test the constraint locally before transferring a healthcare example."
       }
+    ],
+    "related": [
+      "learning-from-chorley"
     ]
   },
   {
@@ -242,6 +304,9 @@
         "url": "https://redquadrant.com/practice-evidence/savvi-learning-about-scale/",
         "note": "Public practice record distinguishing the coaching role, council-led development, and programme evaluation."
       }
+    ],
+    "related": [
+      "learning-from-chorley"
     ]
   },
   {
@@ -492,6 +557,9 @@
         "url": "https://www.england.nhs.uk/improvement-hub/wp-content/uploads/sites/44/2017/11/Quality-Improvement-Theory-and-Practice-in-Healthcare.pdf",
         "note": "A summary of the five focusing steps in Theory of Constraints. Define the goal and test the constraint locally before transferring a healthcare example."
       }
+    ],
+    "related": [
+      "learning-from-chorley"
     ]
   },
   {
@@ -695,6 +763,9 @@
         "url": "https://publicservicetransformation.org/tools/adult-social-care-options-appraisal/",
         "note": "Free tool commissioned by the Local Government Association. The historical question sheet supports a team discussion alongside current requirements."
       }
+    ],
+    "related": [
+      "circles-of-customer-need"
     ]
   },
   {
@@ -942,6 +1013,9 @@
         "url": "https://cdn.forestresearch.gov.uk/2022/02/160329_pbeck_boxing_day_2015_final.pdf",
         "note": "Pickering event analysis, rainfall and antecedent conditions, and modelled contributions of different measures. A local event estimate cannot be transferred directly."
       }
+    ],
+    "related": [
+      "circles-of-customer-need"
     ]
   },
   {
